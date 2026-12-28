@@ -19,17 +19,27 @@
       ],
       "rewards": {
         "items": [
-          { "id": "star", "count": 1 },
-          { "id": "coffee", "count": 1 }
+          {
+            "id": "star",
+            "count": 1
+          },
+          {
+            "id": "coffee",
+            "count": 1
+          },
+          {
+            "id": "gift",
+            "count": 4
+          }
         ],
         "xp": 150,
         "unlocksZone": "frozen_lake"
       },
       "prerequisites": [],
       "startText": "Почни з малого й теплого: знайди десять загублених подарунків серед засніжених ялинок, і дорога на Крижане Озеро відчиниться.",
-      "startAudio": "/audio/voice/story/q_lost_gifts_start.wav",
+      "startAudio": "/audio/voice/story/q_lost_gifts_start.mp3",
       "completeText": "Десять подарунків знайдено! Кожен із них зігрів ліс новими вогниками — тепер шлях до Крижаного Озера відкрито.",
-      "completeAudio": "/audio/voice/story/q_lost_gifts_complete.wav"
+      "completeAudio": "/audio/voice/story/q_lost_gifts_complete.mp3"
     },
     {
       "id": "q_frozen_path",
@@ -56,17 +66,29 @@
       ],
       "rewards": {
         "items": [
-          { "id": "star", "count": 1 },
-          { "id": "crystal", "count": 3 }
+          {
+            "id": "star",
+            "count": 1
+          },
+          {
+            "id": "crystal",
+            "count": 3
+          },
+          {
+            "id": "gift",
+            "count": 4
+          }
         ],
         "xp": 220,
         "unlocksZone": "abandoned_camp"
       },
-      "prerequisites": ["q_lost_gifts"],
+      "prerequisites": [
+        "q_lost_gifts"
+      ],
       "startText": "Крига під ногами сяє, як дзеркало. Запали три дороговказні ліхтарі, щоб упевнено перетнути озеро та відкрити дорогу до табору.",
-      "startAudio": "/audio/voice/story/q_frozen_path_start.wav",
+      "startAudio": "/audio/voice/story/q_frozen_path_start.mp3",
       "completeText": "Крижану стежку прокладено! Північні вогні сяють рівним золотом, а дорога до Покинутого Табору вільна.",
-      "completeAudio": "/audio/voice/story/q_frozen_path_complete.wav"
+      "completeAudio": "/audio/voice/story/q_frozen_path_complete.mp3"
     },
     {
       "id": "q_backup_protocol",
@@ -93,17 +115,29 @@
       ],
       "rewards": {
         "items": [
-          { "id": "root_key", "count": 1 },
-          { "id": "crystal", "count": 4 }
+          {
+            "id": "root_key",
+            "count": 1
+          },
+          {
+            "id": "crystal",
+            "count": 4
+          },
+          {
+            "id": "gift",
+            "count": 4
+          }
         ],
         "xp": 300,
         "unlocksZone": "ice_fortress"
       },
-      "prerequisites": ["q_frozen_path"],
+      "prerequisites": [
+        "q_frozen_path"
+      ],
       "startText": "Хуртовина розсипала три бекап-диски по табору. Збереш їх і піднімеш сервер біля вогнища — відкриєш Крижану Фортецю й отримаєш Root-ключ!",
-      "startAudio": "/audio/voice/story/q_backup_protocol_start.wav",
+      "startAudio": "/audio/voice/story/q_backup_protocol_start.mp3",
       "completeText": "Аптайм відновлено! Усі дані цілі, Root-ключ у твоїй кишені, а велична брама Крижаної Фортеці відчинена.",
-      "completeAudio": "/audio/voice/story/q_backup_protocol_complete.wav"
+      "completeAudio": "/audio/voice/story/q_backup_protocol_complete.mp3"
     },
     {
       "id": "q_hackathon_pitch",
@@ -130,17 +164,29 @@
       ],
       "rewards": {
         "items": [
-          { "id": "ice_key", "count": 1 },
-          { "id": "star", "count": 1 }
+          {
+            "id": "ice_key",
+            "count": 1
+          },
+          {
+            "id": "star",
+            "count": 1
+          },
+          {
+            "id": "gift",
+            "count": 4
+          }
         ],
         "xp": 340,
         "unlocksZone": null
       },
-      "prerequisites": ["q_backup_protocol"],
+      "prerequisites": [
+        "q_backup_protocol"
+      ],
       "startText": "Збери три слайди для свого пітчу й виходь на сцену фортеці. Журі вже зачекалося на свіжі ідеї та впевнену подачу!",
-      "startAudio": "/audio/voice/story/q_hackathon_pitch_start.wav",
+      "startAudio": "/audio/voice/story/q_hackathon_pitch_start.mp3",
       "completeText": "Чиста перемога! Твоя ідея підкорила всю залу, і Крижаний ключ урочисто переходить до тебе.",
-      "completeAudio": "/audio/voice/story/q_hackathon_pitch_complete.wav"
+      "completeAudio": "/audio/voice/story/q_hackathon_pitch_complete.mp3"
     },
     {
       "id": "q_session_trial",
@@ -160,17 +206,29 @@
       ],
       "rewards": {
         "items": [
-          { "id": "star", "count": 2 },
-          { "id": "crystal", "count": 5 }
+          {
+            "id": "star",
+            "count": 2
+          },
+          {
+            "id": "crystal",
+            "count": 5
+          },
+          {
+            "id": "gift",
+            "count": 4
+          }
         ],
         "xp": 500,
         "unlocksZone": null
       },
-      "prerequisites": ["q_hackathon_pitch"],
+      "prerequisites": [
+        "q_hackathon_pitch"
+      ],
       "startText": "Настав час фінального випробування! Зустрінь Session у головній залі фортеці й покажи, що наполегливість сильніша за будь-які дедлайни.",
-      "startAudio": "/audio/voice/story/q_session_trial_start.wav",
+      "startAudio": "/audio/voice/story/q_session_trial_start.mp3",
       "completeText": "Session здалася під натиском твоєї впевненості! Попереду лишився останній крок до Святкової Галявини.",
-      "completeAudio": "/audio/voice/story/q_session_trial_complete.wav"
+      "completeAudio": "/audio/voice/story/q_session_trial_complete.mp3"
     },
     {
       "id": "q_final_preparation",
@@ -218,16 +276,26 @@
       ],
       "rewards": {
         "items": [
-          { "id": "birthday_cake_slice", "count": 1 }
+          {
+            "id": "birthday_cake_slice",
+            "count": 1
+          },
+          {
+            "id": "gift",
+            "count": 4
+          }
         ],
         "xp": 600,
         "unlocksZone": "birthday_clearing"
       },
-      "prerequisites": ["q_session_trial", "q_hearth_lanterns"],
+      "prerequisites": [
+        "q_session_trial",
+        "q_hearth_lanterns"
+      ],
       "startText": "Коли двадцять подарунків, п'ять зірок і три ключові реліквії зійдуться разом, брама Святкової Галявини відчиниться для тебе, Максиме!",
-      "startAudio": "/audio/voice/story/q_final_preparation_start.wav",
+      "startAudio": "/audio/voice/story/q_final_preparation_start.mp3",
       "completeText": "Усе готово! Золоті ліхтарі спалахують, лунає святкова музика — ласкаво просимо на твою Святкову Галявину!",
-      "completeAudio": "/audio/voice/story/q_final_preparation_complete.wav"
+      "completeAudio": "/audio/voice/story/q_final_preparation_complete.mp3"
     },
     {
       "id": "q_bug_hunter",
@@ -247,16 +315,25 @@
       ],
       "rewards": {
         "items": [
-          { "id": "debug_hammer", "count": 1 }
+          {
+            "id": "debug_hammer",
+            "count": 1
+          },
+          {
+            "id": "gift",
+            "count": 3
+          }
         ],
         "xp": 200,
         "unlocksZone": null
       },
-      "prerequisites": ["q_frozen_path"],
+      "prerequisites": [
+        "q_frozen_path"
+      ],
       "startText": "Баги знову прорвалися в табір повз тести! Почисти п'ять штук — отримаєш мій найкращий Дебаг-молот.",
-      "startAudio": "/audio/voice/story/q_bug_hunter_start.wav",
+      "startAudio": "/audio/voice/story/q_bug_hunter_start.mp3",
       "completeText": "Жодного багу в логах! Тримай Дебаг-молот — проти нього не встоїть навіть найхитріший глітч.",
-      "completeAudio": "/audio/voice/story/q_bug_hunter_complete.wav"
+      "completeAudio": "/audio/voice/story/q_bug_hunter_complete.mp3"
     },
     {
       "id": "q_treasure_hunter",
@@ -276,16 +353,25 @@
       ],
       "rewards": {
         "items": [
-          { "id": "crystal", "count": 10 }
+          {
+            "id": "crystal",
+            "count": 10
+          },
+          {
+            "id": "gift",
+            "count": 3
+          }
         ],
         "xp": 240,
         "unlocksZone": null
       },
-      "prerequisites": ["q_frozen_path"],
+      "prerequisites": [
+        "q_frozen_path"
+      ],
       "startText": "Озброюйся інтуїцією лутера! П'ять скринь чекають на тебе по всій мапі — приходь за жменею кристалів.",
-      "startAudio": "/audio/voice/story/q_treasure_hunter_start.wav",
+      "startAudio": "/audio/voice/story/q_treasure_hunter_start.mp3",
       "completeText": "Оце так фарм! Усі п'ять скринь відкриті, і твій рюкзак сяє новенькими кристалами.",
-      "completeAudio": "/audio/voice/story/q_treasure_hunter_complete.wav"
+      "completeAudio": "/audio/voice/story/q_treasure_hunter_complete.mp3"
     },
     {
       "id": "q_study_notes",
@@ -305,17 +391,29 @@
       ],
       "rewards": {
         "items": [
-          { "id": "star", "count": 1 },
-          { "id": "coffee", "count": 2 }
+          {
+            "id": "star",
+            "count": 1
+          },
+          {
+            "id": "coffee",
+            "count": 2
+          },
+          {
+            "id": "gift",
+            "count": 3
+          }
         ],
         "xp": 180,
         "unlocksZone": null
       },
-      "prerequisites": ["q_lost_gifts"],
+      "prerequisites": [
+        "q_lost_gifts"
+      ],
       "startText": "Мої найкращі конспекти до лаби полетіли прямо на кригу! Допоможеш знайти чотири сторінки, поки не здуло остаточно?",
-      "startAudio": "/audio/voice/story/q_study_notes_start.wav",
+      "startAudio": "/audio/voice/story/q_study_notes_start.mp3",
       "completeText": "Ура, всі формули й графіки на місці! Тримай зірочку й дві порції гарячого какао за швидкий порятунок.",
-      "completeAudio": "/audio/voice/story/q_study_notes_complete.wav"
+      "completeAudio": "/audio/voice/story/q_study_notes_complete.mp3"
     },
     {
       "id": "q_research_sprint",
@@ -335,17 +433,29 @@
       ],
       "rewards": {
         "items": [
-          { "id": "crystal", "count": 5 },
-          { "id": "star", "count": 1 }
+          {
+            "id": "crystal",
+            "count": 5
+          },
+          {
+            "id": "star",
+            "count": 1
+          },
+          {
+            "id": "gift",
+            "count": 3
+          }
         ],
         "xp": 210,
         "unlocksZone": null
       },
-      "prerequisites": ["q_study_notes"],
+      "prerequisites": [
+        "q_study_notes"
+      ],
       "startText": "Потрібні точні заміри з трьох наукових маяків на озері. Із твоїми даними наш диплом засяє краще за північне сяйво!",
-      "startAudio": "/audio/voice/story/q_research_sprint_start.wav",
+      "startAudio": "/audio/voice/story/q_research_sprint_start.mp3",
       "completeText": "Усі заміри зійшлися до сотих! Дякую, співавторе — це буде найкрутіший захист року.",
-      "completeAudio": "/audio/voice/story/q_research_sprint_complete.wav"
+      "completeAudio": "/audio/voice/story/q_research_sprint_complete.mp3"
     },
     {
       "id": "q_gamer_loot",
@@ -365,17 +475,29 @@
       ],
       "rewards": {
         "items": [
-          { "id": "golden_keyboard", "count": 1 },
-          { "id": "crystal", "count": 6 }
+          {
+            "id": "golden_keyboard",
+            "count": 1
+          },
+          {
+            "id": "crystal",
+            "count": 6
+          },
+          {
+            "id": "gift",
+            "count": 3
+          }
         ],
         "xp": 260,
         "unlocksZone": null
       },
-      "prerequisites": ["q_treasure_hunter"],
+      "prerequisites": [
+        "q_treasure_hunter"
+      ],
       "startText": "За густими соснами на північному сході захована секретка. Знайдеш прохід — отримаєш легендарну золоту клавіатуру!",
-      "startAudio": "/audio/voice/story/q_gamer_loot_start.wav",
+      "startAudio": "/audio/voice/story/q_gamer_loot_start.mp3",
       "completeText": "От це знахідка! Ти офіційно розблокував таємне досягнення й топ-лут цієї зими.",
-      "completeAudio": "/audio/voice/story/q_gamer_loot_complete.wav"
+      "completeAudio": "/audio/voice/story/q_gamer_loot_complete.mp3"
     },
     {
       "id": "q_hearth_lanterns",
@@ -395,18 +517,33 @@
       ],
       "rewards": {
         "items": [
-          { "id": "peace_amulet", "count": 1 },
-          { "id": "lantern", "count": 1 },
-          { "id": "warm_scarf", "count": 1 }
+          {
+            "id": "peace_amulet",
+            "count": 1
+          },
+          {
+            "id": "lantern",
+            "count": 1
+          },
+          {
+            "id": "warm_scarf",
+            "count": 1
+          },
+          {
+            "id": "gift",
+            "count": 3
+          }
         ],
         "xp": 250,
         "unlocksZone": null
       },
-      "prerequisites": ["q_lost_gifts"],
+      "prerequisites": [
+        "q_lost_gifts"
+      ],
       "startText": "Запали, синку, чотири тихі ліхтарики біля узлісся — нехай їхнє м'яке золото береже мир, здоров'я й тепло для всіх дорогих тобі людей.",
-      "startAudio": "/audio/voice/story/q_hearth_lanterns_start.wav",
+      "startAudio": "/audio/voice/story/q_hearth_lanterns_start.mp3",
       "completeText": "Ось і засвітився наш затишний берег. Тримай Амулет миру — нехай у твоєму житті завжди панують світло, любов і спокій.",
-      "completeAudio": "/audio/voice/story/q_hearth_lanterns_complete.wav"
+      "completeAudio": "/audio/voice/story/q_hearth_lanterns_complete.mp3"
     }
   ]
 }

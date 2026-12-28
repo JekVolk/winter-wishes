@@ -9,7 +9,7 @@
       "trigger": "on_zone_first_enter",
       "probability": 1.0,
       "text": "Над Крижаним Озером розлилася тиха бірюзова стрічка сяйва, і дзеркальний лід відбив її разом із вогниками ліхтарів. Це добрий знак: дорога сьогодні буде світлою!",
-      "audio": "/audio/voice/story/ev_aurora_sky.wav",
+      "audio": "/audio/voice/story/ev_aurora_sky.mp3",
       "effects": {
         "weatherOverride": "aurora_calm",
         "ambientTint": "#8AD2F0",
@@ -24,7 +24,7 @@
       "trigger": "on_explore_step",
       "probability": 0.22,
       "text": "Під засніженою лавкою знайшовся затишний термос із гарячою кавою. Поруч записка: «Грійся й усміхайся — найкращі дні народження пахнуть кавою і хвоєю».",
-      "audio": "/audio/voice/story/ev_cocoa_thermos.wav",
+      "audio": "/audio/voice/story/ev_cocoa_thermos.mp3",
       "effects": {
         "healPercent": 40,
         "grantItem": { "id": "coffee", "count": 1 }
@@ -38,7 +38,7 @@
       "trigger": "on_explore_step",
       "probability": 0.2,
       "text": "Із-під снігу виблискує записка на жовтому стікері: «git stash pop — усе працює!». Настрій одразу піднявся, ніби хтось знайшов забутий рядок коду, що все лагодить.",
-      "audio": "/audio/voice/story/ev_git_stash_snow.wav",
+      "audio": "/audio/voice/story/ev_git_stash_snow.mp3",
       "effects": {
         "xpBonus": 45,
         "buff": { "id": "focus", "durationSec": 45 }
@@ -52,7 +52,7 @@
       "trigger": "on_explore_step",
       "probability": 0.18,
       "text": "Знявся поривчастий сніг — Тарас би сказав, що світ вирішив на мить увімкнути трасування променів на максимум. Прикрий обличчя від вітру, зараз знову стане чітко й плавно!",
-      "audio": "/audio/voice/story/ev_fps_drop_blizzard.wav",
+      "audio": "/audio/voice/story/ev_fps_drop_blizzard.mp3",
       "effects": {
         "weatherOverride": "heavy_snow_gust",
         "durationSec": 18,
@@ -67,7 +67,7 @@
       "trigger": "on_explore_step",
       "probability": 0.16,
       "text": "Раптом зловилися повні чотири поділки мережі з назвою «Pine_5G_Birthday». На екран прилетіло коротке повідомлення: «Ми поруч, рухайся вперед — попереду сюрприз!»",
-      "audio": "/audio/voice/story/ev_wifi_pine.wav",
+      "audio": "/audio/voice/story/ev_wifi_pine.mp3",
       "effects": {
         "revealFogRadius": 6,
         "xpBonus": 30
@@ -81,7 +81,7 @@
       "trigger": "on_quest_complete:q_study_notes",
       "probability": 1.0,
       "text": "Над озером промайнуло легке світло — здається, сама доля поставила тобі «відмінно» авансом за старанність, розум і вміння допомагати іншим.",
-      "audio": "/audio/voice/story/ev_exam_whisper.wav",
+      "audio": "/audio/voice/story/ev_exam_whisper.mp3",
       "effects": {
         "xpBonus": 60,
         "buff": { "id": "clarity", "durationSec": 60 }
@@ -95,7 +95,7 @@
       "trigger": "on_zone_first_enter",
       "probability": 1.0,
       "text": "Крижані склепіння фортеці заграли теплими відблисками — тут витає енергія безсонних креативних вечорів, командних перемог і геніальних рішень за п'ять хвилин до демо.",
-      "audio": "/audio/voice/story/ev_hackathon_spark.wav",
+      "audio": "/audio/voice/story/ev_hackathon_spark.mp3",
       "effects": {
         "buff": { "id": "inspiration", "durationSec": 60 },
         "grantItem": { "id": "crystal", "count": 2 }
@@ -109,7 +109,7 @@
       "trigger": "on_explore_step",
       "probability": 0.2,
       "text": "За стінами фортеці на мить спалахнув далекий золотий феєрверк. Це друзі вже готують Святкову Галявину й рахують хвилини до твого приходу!",
-      "audio": "/audio/voice/story/ev_secret_fireworks.wav",
+      "audio": "/audio/voice/story/ev_secret_fireworks.mp3",
       "effects": {
         "sparksBurst": true,
         "warmLightBoost": 0.25
@@ -123,7 +123,7 @@
       "trigger": "on_explore_step",
       "probability": 0.2,
       "text": "Біля старого ліхтарика тихо падає сніг, і на серці стає дивовижно спокійно. Найбільші скарби не ховаються в скринях — вони у мирі, здоров'ї та теплих обіймах рідних.",
-      "audio": "/audio/voice/story/ev_warm_scarf.wav",
+      "audio": "/audio/voice/story/ev_warm_scarf.mp3",
       "effects": {
         "healPercent": 100,
         "buff": { "id": "warmth", "durationSec": 90 }
@@ -137,7 +137,7 @@
       "trigger": "on_quest_start:q_session_trial",
       "probability": 1.0,
       "text": "Вогні головної зали зблиснули синім сяйвом: попереду постала Session — строга, але чесна перевірка твоєї сили духу. Зроби глибокий вдих і покажи свій найкращий результат!",
-      "audio": "/audio/voice/story/ev_session_awakens.wav",
+      "audio": "/audio/voice/story/ev_session_awakens.mp3",
       "effects": {
         "spawnBoss": "session",
         "musicSwitch": "boss_session_theme",
@@ -150,7 +150,7 @@
     "title": "Святкова Галявина Максима",
     "zone": "birthday_clearing",
     "celebrant": "Максим",
-    "audio": "/audio/voice/story/ending_greeting.wav",
+    "audio": "/audio/voice/story/ending_greeting.mp3",
     "stages": [
       {
         "id": "stage_1_preparation",
@@ -159,7 +159,7 @@
         "description": "Подарунки зібрано, зірки спалахнули в рюкзаку, а три ключові реліквії — Root-ключ, Крижаний ключ та Амулет миру — висвітлили дорогу до фінального рубежу.",
         "visualCue": "collect_relics_shimmer",
         "music": "/audio/music/ending_prelude.mp3",
-        "audio": "/audio/voice/story/ending_stage_1.wav",
+        "audio": "/audio/voice/story/ending_stage_1.mp3",
         "text": "Усі ключі, подарунки й добрі слова нарешті зібрані докупи. Саме час зробити вирішальний крок до свята."
       },
       {
@@ -169,7 +169,7 @@
         "description": "Зустріч із фінальною перевіркою — Session — доводить, що спокій, почуття гумору та наполегливість долають будь-які виклики.",
         "visualCue": "boss_victory_flash",
         "music": "/audio/music/ending_triumph.mp3",
-        "audio": "/audio/voice/story/ending_stage_2.wav",
+        "audio": "/audio/voice/story/ending_stage_2.mp3",
         "text": "Випробування з Session позаду! Ти пройшов його гідно, упевнено й красиво — відтепер усі шляхи відкриті."
       },
       {
@@ -179,7 +179,7 @@
         "description": "Портал відчиняється, і ти ступаєш на затишну галявину, де золоті гірлянди зігрівають блакитний сніг, у небі розквітають феєрверки, а поруч стоять усі герої пригоди.",
         "visualCue": "fireworks_and_golden_lanterns",
         "music": "/audio/music/birthday_celebration.mp3",
-        "audio": "/audio/voice/story/ending_stage_3.wav",
+        "audio": "/audio/voice/story/ending_stage_3.mp3",
         "text": "Ласкаво просимо на Святкову Галявину! Увесь ліс, кожен ліхтарик і кожен друг сьогодні світяться саме для тебе."
       },
       {
@@ -189,7 +189,7 @@
         "description": "Кульмінаційне тепле привітання для Максима під тихий дзвін сніжинок, сяйво ліхтарів і щирі побажання щастя.",
         "visualCue": "warm_portrait_glow",
         "music": "/audio/music/birthday_greeting_theme.mp3",
-        "audio": "/audio/voice/story/ending_greeting.wav",
+        "audio": "/audio/voice/story/ending_greeting.mp3",
         "text": "З днем народження, Максиме! Бажаю тобі насамперед миру й світлого спокою, міцного здоров'я, щирого кохання та родинного тепла, яке зігріває краще за будь-який вогонь. Нехай у навчанні та проєктах усе складається легко, сесії закриваються з першого разу, хакатони приносять перемоги, код тішить чистими комітами без багів, а в житті завжди буде високий FPS радості та найкраща команда поруч!"
       }
     ]

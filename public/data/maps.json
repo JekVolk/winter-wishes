@@ -157,6 +157,110 @@
                 "x": 29,
                 "y": 31
               }
+            },
+            {
+              "id": "gift_sf_12",
+              "itemId": "gift",
+              "position": {
+                "x": 30,
+                "y": 16
+              }
+            },
+            {
+              "id": "gift_sf_13",
+              "itemId": "gift",
+              "position": {
+                "x": 37,
+                "y": 23
+              }
+            },
+            {
+              "id": "gift_sf_14",
+              "itemId": "gift",
+              "position": {
+                "x": 35,
+                "y": 20
+              }
+            },
+            {
+              "id": "gift_sf_15",
+              "itemId": "gift",
+              "position": {
+                "x": 12,
+                "y": 8
+              }
+            },
+            {
+              "id": "gift_sf_16",
+              "itemId": "gift",
+              "position": {
+                "x": 31,
+                "y": 10
+              }
+            },
+            {
+              "id": "gift_sf_17",
+              "itemId": "gift",
+              "position": {
+                "x": 6,
+                "y": 29
+              }
+            },
+            {
+              "id": "gift_sf_18",
+              "itemId": "gift",
+              "position": {
+                "x": 5,
+                "y": 12
+              }
+            },
+            {
+              "id": "gift_sf_19",
+              "itemId": "gift",
+              "position": {
+                "x": 5,
+                "y": 8
+              }
+            },
+            {
+              "id": "gift_sf_20",
+              "itemId": "gift",
+              "position": {
+                "x": 41,
+                "y": 10
+              }
+            },
+            {
+              "id": "gift_sf_21",
+              "itemId": "gift",
+              "position": {
+                "x": 21,
+                "y": 22
+              }
+            },
+            {
+              "id": "gift_sf_22",
+              "itemId": "gift",
+              "position": {
+                "x": 21,
+                "y": 9
+              }
+            },
+            {
+              "id": "gift_sf_23",
+              "itemId": "gift",
+              "position": {
+                "x": 16,
+                "y": 23
+              }
+            },
+            {
+              "id": "gift_sf_24",
+              "itemId": "gift",
+              "position": {
+                "x": 19,
+                "y": 13
+              }
             }
           ],
           "chests": [
@@ -175,6 +279,10 @@
                 {
                   "id": "coffee",
                   "count": 1
+                },
+                {
+                  "id": "gift",
+                  "count": 3
                 }
               ]
             }
@@ -396,6 +504,94 @@
                 "x": 45,
                 "y": 14
               }
+            },
+            {
+              "id": "gift_fl_06",
+              "itemId": "gift",
+              "position": {
+                "x": 46,
+                "y": 27
+              }
+            },
+            {
+              "id": "gift_fl_07",
+              "itemId": "gift",
+              "position": {
+                "x": 7,
+                "y": 7
+              }
+            },
+            {
+              "id": "gift_fl_08",
+              "itemId": "gift",
+              "position": {
+                "x": 37,
+                "y": 4
+              }
+            },
+            {
+              "id": "gift_fl_09",
+              "itemId": "gift",
+              "position": {
+                "x": 28,
+                "y": 32
+              }
+            },
+            {
+              "id": "gift_fl_10",
+              "itemId": "gift",
+              "position": {
+                "x": 22,
+                "y": 18
+              }
+            },
+            {
+              "id": "gift_fl_11",
+              "itemId": "gift",
+              "position": {
+                "x": 26,
+                "y": 8
+              }
+            },
+            {
+              "id": "gift_fl_12",
+              "itemId": "gift",
+              "position": {
+                "x": 24,
+                "y": 31
+              }
+            },
+            {
+              "id": "gift_fl_13",
+              "itemId": "gift",
+              "position": {
+                "x": 5,
+                "y": 27
+              }
+            },
+            {
+              "id": "gift_fl_14",
+              "itemId": "gift",
+              "position": {
+                "x": 43,
+                "y": 8
+              }
+            },
+            {
+              "id": "gift_fl_15",
+              "itemId": "gift",
+              "position": {
+                "x": 46,
+                "y": 6
+              }
+            },
+            {
+              "id": "gift_fl_16",
+              "itemId": "gift",
+              "position": {
+                "x": 16,
+                "y": 5
+              }
             }
           ],
           "chests": [
@@ -413,7 +609,7 @@
                 },
                 {
                   "id": "gift",
-                  "count": 1
+                  "count": 3
                 }
               ]
             }
@@ -687,6 +883,94 @@
                 "x": 44,
                 "y": 33
               }
+            },
+            {
+              "id": "gift_ac_06",
+              "itemId": "gift",
+              "position": {
+                "x": 25,
+                "y": 18
+              }
+            },
+            {
+              "id": "gift_ac_07",
+              "itemId": "gift",
+              "position": {
+                "x": 34,
+                "y": 10
+              }
+            },
+            {
+              "id": "gift_ac_08",
+              "itemId": "gift",
+              "position": {
+                "x": 22,
+                "y": 20
+              }
+            },
+            {
+              "id": "gift_ac_09",
+              "itemId": "gift",
+              "position": {
+                "x": 14,
+                "y": 10
+              }
+            },
+            {
+              "id": "gift_ac_10",
+              "itemId": "gift",
+              "position": {
+                "x": 29,
+                "y": 21
+              }
+            },
+            {
+              "id": "gift_ac_11",
+              "itemId": "gift",
+              "position": {
+                "x": 33,
+                "y": 30
+              }
+            },
+            {
+              "id": "gift_ac_12",
+              "itemId": "gift",
+              "position": {
+                "x": 6,
+                "y": 15
+              }
+            },
+            {
+              "id": "gift_ac_13",
+              "itemId": "gift",
+              "position": {
+                "x": 31,
+                "y": 4
+              }
+            },
+            {
+              "id": "gift_ac_14",
+              "itemId": "gift",
+              "position": {
+                "x": 8,
+                "y": 31
+              }
+            },
+            {
+              "id": "gift_ac_15",
+              "itemId": "gift",
+              "position": {
+                "x": 14,
+                "y": 18
+              }
+            },
+            {
+              "id": "gift_ac_16",
+              "itemId": "gift",
+              "position": {
+                "x": 37,
+                "y": 13
+              }
             }
           ],
           "chests": [
@@ -700,6 +984,10 @@
               "loot": [
                 {
                   "id": "crystal",
+                  "count": 3
+                },
+                {
+                  "id": "gift",
                   "count": 3
                 }
               ]
@@ -719,6 +1007,10 @@
                 {
                   "id": "coffee",
                   "count": 1
+                },
+                {
+                  "id": "gift",
+                  "count": 3
                 }
               ]
             },
@@ -738,6 +1030,10 @@
                 {
                   "id": "crystal",
                   "count": 5
+                },
+                {
+                  "id": "gift",
+                  "count": 3
                 }
               ]
             }
@@ -952,6 +1248,70 @@
                 "x": 48,
                 "y": 34
               }
+            },
+            {
+              "id": "gift_if_05",
+              "itemId": "gift",
+              "position": {
+                "x": 38,
+                "y": 33
+              }
+            },
+            {
+              "id": "gift_if_06",
+              "itemId": "gift",
+              "position": {
+                "x": 47,
+                "y": 18
+              }
+            },
+            {
+              "id": "gift_if_07",
+              "itemId": "gift",
+              "position": {
+                "x": 34,
+                "y": 38
+              }
+            },
+            {
+              "id": "gift_if_08",
+              "itemId": "gift",
+              "position": {
+                "x": 11,
+                "y": 31
+              }
+            },
+            {
+              "id": "gift_if_09",
+              "itemId": "gift",
+              "position": {
+                "x": 13,
+                "y": 25
+              }
+            },
+            {
+              "id": "gift_if_10",
+              "itemId": "gift",
+              "position": {
+                "x": 26,
+                "y": 24
+              }
+            },
+            {
+              "id": "gift_if_11",
+              "itemId": "gift",
+              "position": {
+                "x": 8,
+                "y": 34
+              }
+            },
+            {
+              "id": "gift_if_12",
+              "itemId": "gift",
+              "position": {
+                "x": 27,
+                "y": 4
+              }
             }
           ],
           "chests": [
@@ -966,6 +1326,10 @@
                 {
                   "id": "crystal",
                   "count": 4
+                },
+                {
+                  "id": "gift",
+                  "count": 3
                 }
               ]
             },
@@ -983,7 +1347,7 @@
                 },
                 {
                   "id": "gift",
-                  "count": 1
+                  "count": 3
                 }
               ]
             }
@@ -1124,7 +1488,104 @@
         },
         "spawns": {
           "enemies": [],
-          "gifts": [],
+          "gifts": [
+            {
+              "id": "gift_bc_01",
+              "itemId": "gift",
+              "position": {
+                "x": 15,
+                "y": 20
+              }
+            },
+            {
+              "id": "gift_bc_02",
+              "itemId": "gift",
+              "position": {
+                "x": 15,
+                "y": 10
+              }
+            },
+            {
+              "id": "gift_bc_03",
+              "itemId": "gift",
+              "position": {
+                "x": 15,
+                "y": 14
+              }
+            },
+            {
+              "id": "gift_bc_04",
+              "itemId": "gift",
+              "position": {
+                "x": 24,
+                "y": 11
+              }
+            },
+            {
+              "id": "gift_bc_05",
+              "itemId": "gift",
+              "position": {
+                "x": 24,
+                "y": 21
+              }
+            },
+            {
+              "id": "gift_bc_06",
+              "itemId": "gift",
+              "position": {
+                "x": 27,
+                "y": 14
+              }
+            },
+            {
+              "id": "gift_bc_07",
+              "itemId": "gift",
+              "position": {
+                "x": 28,
+                "y": 19
+              }
+            },
+            {
+              "id": "gift_bc_08",
+              "itemId": "gift",
+              "position": {
+                "x": 10,
+                "y": 14
+              }
+            },
+            {
+              "id": "gift_bc_09",
+              "itemId": "gift",
+              "position": {
+                "x": 10,
+                "y": 18
+              }
+            },
+            {
+              "id": "gift_bc_10",
+              "itemId": "gift",
+              "position": {
+                "x": 30,
+                "y": 16
+              }
+            },
+            {
+              "id": "gift_bc_11",
+              "itemId": "gift",
+              "position": {
+                "x": 11,
+                "y": 22
+              }
+            },
+            {
+              "id": "gift_bc_12",
+              "itemId": "gift",
+              "position": {
+                "x": 25,
+                "y": 17
+              }
+            }
+          ],
           "chests": [],
           "secretPassages": [],
           "landmarks": [

@@ -31,7 +31,7 @@
       "rarity": "mythic",
       "text": "Максиме, бажаю тобі мирного й чистого неба над головою, щоб кожен новий день починався зі спокою та впевненості у завтрашньому дні. Нехай твоя родина завжди буде у безпеці, теплі та добрі.",
       "shortTitle": "Мирне небо поруч",
-      "audio": "/audio/voice/wishes/wish_001.wav",
+      "audio": "/audio/voice/wishes/wish_001.mp3",
       "zone": "birthday_clearing",
       "tone": "heartfelt"
     },
@@ -42,7 +42,7 @@
       "rarity": "mythic",
       "text": "Нехай у твоєму житті настане довгий, справжній спокій, у якому можна будувати сміливі плани без тривоги. Бажаю міцного здоров’я тобі та кожному, хто дорогий твоєму серцю.",
       "shortTitle": "Спокій і здоров’я",
-      "audio": "/audio/voice/wishes/wish_002.wav",
+      "audio": "/audio/voice/wishes/wish_002.mp3",
       "zone": "ice_fortress",
       "tone": "heartfelt"
     },
@@ -53,7 +53,7 @@
       "rarity": "legendary",
       "text": "Хай кожна твоя ніч буде тихою і глибокою, щоб сон по-справжньому відновлював сили. Прокидайся зранку бадьорим, захищеним і готовим до добрих подій.",
       "shortTitle": "Тихий і міцний сон",
-      "audio": "/audio/voice/wishes/wish_003.wav",
+      "audio": "/audio/voice/wishes/wish_003.mp3",
       "zone": "abandoned_camp",
       "tone": "warm"
     },
@@ -64,7 +64,7 @@
       "rarity": "legendary",
       "text": "Бажаю тобі залізного здоров’я і внутрішньої рівноваги, яка не хитається навіть у складну погоду. Нехай тіло служить вірно, а настрій тримається світлим.",
       "shortTitle": "Міцність і рівновага",
-      "audio": "/audio/voice/wishes/wish_004.wav",
+      "audio": "/audio/voice/wishes/wish_004.mp3",
       "zone": "ice_fortress",
       "tone": "motivating"
     },
@@ -75,7 +75,7 @@
       "rarity": "epic",
       "text": "Нехай твоя родина живе у достатку, затишку й доброму здоров’ї багато щасливих років. Хай новини, які ви отримуєте разом, приносять тільки полегшення й усмішки.",
       "shortTitle": "Добробут для родини",
-      "audio": "/audio/voice/wishes/wish_005.wav",
+      "audio": "/audio/voice/wishes/wish_005.mp3",
       "zone": "birthday_clearing",
       "tone": "warm"
     },
@@ -86,7 +86,7 @@
       "rarity": "mythic",
       "text": "Максиме, хай доля береже тебе на кожній дорозі і відводить убік будь-яку небезпеку. Бажаю світлого миру Україні й тихого щастя твоєму дому.",
       "shortTitle": "Захист на кожній дорозі",
-      "audio": "/audio/voice/wishes/wish_006.wav",
+      "audio": "/audio/voice/wishes/wish_006.mp3",
       "zone": "snowy_forest",
       "tone": "heartfelt"
     },
@@ -97,7 +97,7 @@
       "rarity": "epic",
       "text": "Нехай у твоєму серці завжди живе тиха, надійна стійкість, що допомагає проходити будь-які випробування з гідністю. Бережи себе і пам’ятай, скільки світла ти приносиш людям.",
       "shortTitle": "Тиха внутрішня стійкість",
-      "audio": "/audio/voice/wishes/wish_007.wav",
+      "audio": "/audio/voice/wishes/wish_007.mp3",
       "zone": "frozen_lake",
       "tone": "heartfelt"
     },
@@ -108,7 +108,7 @@
       "rarity": "rare",
       "text": "Бажаю, щоб зима приносила тільки добрі прогулянки, свіже повітря та рум’янець здоров’я. Нехай жодна застуда не псує твої плани й святковий настрій.",
       "shortTitle": "Зимова бадьорість",
-      "audio": "/audio/voice/wishes/wish_008.wav",
+      "audio": "/audio/voice/wishes/wish_008.mp3",
       "zone": "snowy_forest",
       "tone": "friendly"
     },
@@ -119,7 +119,7 @@
       "rarity": "legendary",
       "text": "Хай батьки та найближчі люди мають міцне здоров’я, ясні думки й багато приводів для гордості за тебе. Нехай у вашому домі завжди панує відчуття надійного тилу.",
       "shortTitle": "Здоров’я найближчим",
-      "audio": "/audio/voice/wishes/wish_009.wav",
+      "audio": "/audio/voice/wishes/wish_009.mp3",
       "zone": "birthday_clearing",
       "tone": "heartfelt"
     },
@@ -130,7 +130,7 @@
       "rarity": "epic",
       "text": "Бажаю тобі ясної голови, легкого дихання і спокійного серця навіть у насичені тижні. Нехай кожна втома швидко минає після гарного відпочинку.",
       "shortTitle": "Легке дихання і спокій",
-      "audio": "/audio/voice/wishes/wish_010.wav",
+      "audio": "/audio/voice/wishes/wish_010.mp3",
       "zone": "frozen_lake",
       "tone": "warm"
     },
@@ -141,7 +141,7 @@
       "rarity": "legendary",
       "text": "Нехай у твоєму житті завжди вистачає сил, щоб залишатися добрим, і мудрості, щоб не вигорати. Хай світ навколо відповідає тобі теплом і миром.",
       "shortTitle": "Сили без вигорання",
-      "audio": "/audio/voice/wishes/wish_011.wav",
+      "audio": "/audio/voice/wishes/wish_011.mp3",
       "zone": "abandoned_camp",
       "tone": "motivating"
     },
@@ -152,7 +152,7 @@
       "rarity": "rare",
       "text": "Хай у холодильнику завжди буде смачна їжа, у домі світло й тепло, а в душі порядок. Бажаю тобі простого, надійного щоденного благополуччя.",
       "shortTitle": "Тепло і затишок дому",
-      "audio": "/audio/voice/wishes/wish_012.wav",
+      "audio": "/audio/voice/wishes/wish_012.mp3",
       "zone": "abandoned_camp",
       "tone": "warm"
     },
@@ -163,7 +163,7 @@
       "rarity": "mythic",
       "text": "Максиме, бажаю, щоб найголовніші молитви й надії твоєї родини здійснилися мирно і якомога швидше. Нехай небо над усіма нами буде безхмарним і лагідним.",
       "shortTitle": "Здійснення надій на мир",
-      "audio": "/audio/voice/wishes/wish_013.wav",
+      "audio": "/audio/voice/wishes/wish_013.mp3",
       "zone": "birthday_clearing",
       "tone": "heartfelt"
     },
@@ -174,7 +174,7 @@
       "rarity": "epic",
       "text": "Бажаю тобі такої внутрішньої гармонії, щоб тривожні думки не затримувалися надовго. Нехай кожен вечір завершується тихим відчуттям, що все буде добре.",
       "shortTitle": "Віра в добре завтра",
-      "audio": "/audio/voice/wishes/wish_014.wav",
+      "audio": "/audio/voice/wishes/wish_014.mp3",
       "zone": "frozen_lake",
       "tone": "warm"
     },
@@ -185,7 +185,7 @@
       "rarity": "legendary",
       "text": "Нехай твоє здоров’я буде міцним, як давній зимовий ліс, що впевнено стоїть під будь-яким вітром. Бажаю тобі витривалості, чистої енергії та довгих світлих років.",
       "shortTitle": "Сила зимового лісу",
-      "audio": "/audio/voice/wishes/wish_015.wav",
+      "audio": "/audio/voice/wishes/wish_015.mp3",
       "zone": "snowy_forest",
       "tone": "motivating"
     },
@@ -196,7 +196,7 @@
       "rarity": "rare",
       "text": "Хай у твоєму календарі завжди знайдеться час для справжнього відпочинку, прогулянок і відновлення. Твоє самопочуття важливіше за будь-який поспіх.",
       "shortTitle": "Час на відновлення",
-      "audio": "/audio/voice/wishes/wish_016.wav",
+      "audio": "/audio/voice/wishes/wish_016.mp3",
       "zone": "frozen_lake",
       "tone": "friendly"
     },
@@ -207,7 +207,7 @@
       "rarity": "epic",
       "text": "Нехай поруч із тобою завжди буде безпечне місце, де можна просто видихнути, побути собою і не тримати оборону. Бажаю, щоб таких тихих гаваней у твоєму житті більшало.",
       "shortTitle": "Твоя тиха гавань",
-      "audio": "/audio/voice/wishes/wish_017.wav",
+      "audio": "/audio/voice/wishes/wish_017.mp3",
       "zone": "abandoned_camp",
       "tone": "heartfelt"
     },
@@ -218,7 +218,7 @@
       "rarity": "legendary",
       "text": "Бажаю тобі і твоїй родині фінансової стійкості та надійної опори на майбутнє. Нехай кожна праця приносить гідну винагороду і добрий достаток.",
       "shortTitle": "Стійкість і достаток",
-      "audio": "/audio/voice/wishes/wish_018.wav",
+      "audio": "/audio/voice/wishes/wish_018.mp3",
       "zone": "ice_fortress",
       "tone": "motivating"
     },
@@ -229,7 +229,7 @@
       "rarity": "rare",
       "text": "Нехай зір залишається гострим, спина рівною, а енергія не зникає навіть наприкінці довгого дня. Бажаю тобі легкого й приємного самопочуття щодня.",
       "shortTitle": "Легке самопочуття щодня",
-      "audio": "/audio/voice/wishes/wish_019.wav",
+      "audio": "/audio/voice/wishes/wish_019.mp3",
       "zone": "snowy_forest",
       "tone": "friendly"
     },
@@ -240,7 +240,7 @@
       "rarity": "epic",
       "text": "Хай доля щедро дарує тобі мирні ранки, коли хочеться неспішно заварити чай і просто порадіти тиші. Цінуй такі миті, і нехай їх буде безліч.",
       "shortTitle": "Мирні зимові ранки",
-      "audio": "/audio/voice/wishes/wish_020.wav",
+      "audio": "/audio/voice/wishes/wish_020.mp3",
       "zone": "abandoned_camp",
       "tone": "warm"
     },
@@ -251,7 +251,7 @@
       "rarity": "legendary",
       "text": "Максиме, бажаю, щоб усі випробування загартовували твій дух, але ніколи не забирали доброту й тепло душі. Залишайся світлою людиною у будь-які часи.",
       "shortTitle": "Світло душі і сила",
-      "audio": "/audio/voice/wishes/wish_021.wav",
+      "audio": "/audio/voice/wishes/wish_021.mp3",
       "zone": "ice_fortress",
       "tone": "heartfelt"
     },
@@ -262,7 +262,7 @@
       "rarity": "rare",
       "text": "Бажаю тобі міцного імунітету, гарного апетиту і щоденної бадьорості. Нехай тіло вдячно відповідає на твою турботу про себе.",
       "shortTitle": "Міцний імунітет",
-      "audio": "/audio/voice/wishes/wish_022.wav",
+      "audio": "/audio/voice/wishes/wish_022.mp3",
       "zone": "snowy_forest",
       "tone": "friendly"
     },
@@ -273,7 +273,7 @@
       "rarity": "mythic",
       "text": "Нехай у твоєму родинному домі назавжди оселяться мир, злагода та спокійний сміх. Хай кожен, хто переступає ваш поріг, почувається бажаним і захищеним.",
       "shortTitle": "Мир у родинному домі",
-      "audio": "/audio/voice/wishes/wish_023.wav",
+      "audio": "/audio/voice/wishes/wish_023.mp3",
       "zone": "birthday_clearing",
       "tone": "heartfelt"
     },
@@ -284,7 +284,7 @@
       "rarity": "epic",
       "text": "Бажаю тобі вміння відпускати те, що поза твоїм контролем, і зберігати кришталеву ясність у важливому. Нехай серце завжди знаходить точку опори.",
       "shortTitle": "Надійна точка опори",
-      "audio": "/audio/voice/wishes/wish_024.wav",
+      "audio": "/audio/voice/wishes/wish_024.mp3",
       "zone": "frozen_lake",
       "tone": "warm"
     },
@@ -295,7 +295,7 @@
       "rarity": "legendary",
       "text": "Хай наступний рік життя стане роком відновлення, спокою і гарних новин для всієї твоєї сім’ї. Бажаю вам світлих горизонтів і довгих спільних свят.",
       "shortTitle": "Рік добрих новин",
-      "audio": "/audio/voice/wishes/wish_025.wav",
+      "audio": "/audio/voice/wishes/wish_025.mp3",
       "zone": "birthday_clearing",
       "tone": "heartfelt"
     },
@@ -306,7 +306,7 @@
       "rarity": "epic",
       "text": "Нехай твої руки й розум завжди мають запас сил, а душа знає тиху радість звичайного дня. Бажаю, щоб жодна тінь не затьмарювала твою впевненість.",
       "shortTitle": "Радість звичайного дня",
-      "audio": "/audio/voice/wishes/wish_026.wav",
+      "audio": "/audio/voice/wishes/wish_026.mp3",
       "zone": "abandoned_camp",
       "tone": "warm"
     },
@@ -317,7 +317,7 @@
       "rarity": "rare",
       "text": "Бажаю тобі ясного розуму і спокійного пульсу у відповідальні моменти. Нехай у будь-якій справі тебе підтримують надійне самопочуття і холодна розважливість.",
       "shortTitle": "Спокій у важливі миті",
-      "audio": "/audio/voice/wishes/wish_027.wav",
+      "audio": "/audio/voice/wishes/wish_027.mp3",
       "zone": "ice_fortress",
       "tone": "motivating"
     },
@@ -328,7 +328,7 @@
       "rarity": "epic",
       "text": "Хай у твоєму житті поруч із відвагою завжди йде мудра обережність. Бажаю, щоб ти завжди повертався туди, де на тебе чекають із теплом і світлом.",
       "shortTitle": "Щасливі повернення додому",
-      "audio": "/audio/voice/wishes/wish_028.wav",
+      "audio": "/audio/voice/wishes/wish_028.mp3",
       "zone": "snowy_forest",
       "tone": "heartfelt"
     },
@@ -339,7 +339,7 @@
       "rarity": "legendary",
       "text": "Нехай здоров’я твоїх рідних буде таким же міцним, як ваша підтримка одне одного. Бажаю вашій родині злагоди, процвітання і довгих років разом.",
       "shortTitle": "Процвітання вашої родини",
-      "audio": "/audio/voice/wishes/wish_029.wav",
+      "audio": "/audio/voice/wishes/wish_029.mp3",
       "zone": "birthday_clearing",
       "tone": "warm"
     },
@@ -350,7 +350,7 @@
       "rarity": "rare",
       "text": "Бажаю тобі глибоких вдихів чистого морозного повітря і теплого серця під зимовою курткою. Хай кожна прогулянка повертає ясність і добрий настрій.",
       "shortTitle": "Чисте повітря і тепло",
-      "audio": "/audio/voice/wishes/wish_030.wav",
+      "audio": "/audio/voice/wishes/wish_030.mp3",
       "zone": "snowy_forest",
       "tone": "friendly"
     },
@@ -361,7 +361,7 @@
       "rarity": "epic",
       "text": "Нехай у твоєму домі буде багато тихої краси, порядку і спокійного достатку. Бажаю, щоб у тебе завжди залишалися ресурси і для себе, і для близьких.",
       "shortTitle": "Запас життєвих сил",
-      "audio": "/audio/voice/wishes/wish_031.wav",
+      "audio": "/audio/voice/wishes/wish_031.mp3",
       "zone": "abandoned_camp",
       "tone": "warm"
     },
@@ -372,7 +372,7 @@
       "rarity": "legendary",
       "text": "Хай доля подарує тобі відчуття твердої землі під ногами і чистого горизонту попереду. Ти заслуговуєш жити у мирі, безпеці та повазі.",
       "shortTitle": "Тверда земля під ногами",
-      "audio": "/audio/voice/wishes/wish_032.wav",
+      "audio": "/audio/voice/wishes/wish_032.mp3",
       "zone": "ice_fortress",
       "tone": "heartfelt"
     },
@@ -383,7 +383,7 @@
       "rarity": "rare",
       "text": "Бажаю, щоб усі дрібні негаразди обходили тебе стороною, а здоров’я не нагадувало про себе нічим, крім легкості. Нехай кожен день додає тобі життєвого запалу.",
       "shortTitle": "Легкість і життєвий запал",
-      "audio": "/audio/voice/wishes/wish_033.wav",
+      "audio": "/audio/voice/wishes/wish_033.mp3",
       "zone": "frozen_lake",
       "tone": "motivating"
     },
@@ -394,7 +394,7 @@
       "rarity": "epic",
       "text": "Максиме, бажаю, щоб твій внутрішній компас завжди вказував на спокій, гідність і справжні цінності. Хай життя щедро береже тебе і твій рід.",
       "shortTitle": "Компас миру і гідності",
-      "audio": "/audio/voice/wishes/wish_034.wav",
+      "audio": "/audio/voice/wishes/wish_034.mp3",
       "zone": "frozen_lake",
       "tone": "heartfelt"
     },
@@ -405,7 +405,7 @@
       "rarity": "epic",
       "text": "Нехай у цьому новому році твого життя буде більше приводів видихнути з полегшенням, ніж хвилюватися. Бажаю тобі миру, добробуту і незламного здоров’я.",
       "shortTitle": "Спокійний новий рік",
-      "audio": "/audio/voice/wishes/wish_035.wav",
+      "audio": "/audio/voice/wishes/wish_035.mp3",
       "zone": "birthday_clearing",
       "tone": "warm"
     },
@@ -416,7 +416,7 @@
       "rarity": "legendary",
       "text": "Бажаю, щоб удома тебе завжди зустрічали з розумінням, а не з докорами. Нехай кожна розмова за родинним столом завершується теплом і згодою.",
       "shortTitle": "Розуміння за столом",
-      "audio": "/audio/voice/wishes/wish_036.wav",
+      "audio": "/audio/voice/wishes/wish_036.mp3",
       "zone": "birthday_clearing",
       "tone": "heartfelt"
     },
@@ -427,7 +427,7 @@
       "rarity": "common",
       "text": "Нехай недільні вечори з близькими минають легко, зі смачною вечерею та щирим сміхом. Такі прості зустрічі найкраще зігрівають узимку.",
       "shortTitle": "Затишні недільні вечори",
-      "audio": "/audio/voice/wishes/wish_037.wav",
+      "audio": "/audio/voice/wishes/wish_037.mp3",
       "zone": "abandoned_camp",
       "tone": "warm"
     },
@@ -438,7 +438,7 @@
       "rarity": "rare",
       "text": "Максиме, бажаю тобі мудрості й терпіння, щоб спокійно розв’язувати будь-які сімейні питання. Нехай твої слова приносять лад, а не зайву напругу.",
       "shortTitle": "Мудрість у рішеннях",
-      "audio": "/audio/voice/wishes/wish_038.wav",
+      "audio": "/audio/voice/wishes/wish_038.mp3",
       "zone": "ice_fortress",
       "tone": "motivating"
     },
@@ -449,7 +449,7 @@
       "rarity": "uncommon",
       "text": "Хай між тобою і рідними завжди легко знаходиться спільна мова, навіть коли погляди трохи відрізняються. Взаємна повага робить дім по-справжньому міцним.",
       "shortTitle": "Спільна мова з рідними",
-      "audio": "/audio/voice/wishes/wish_039.wav",
+      "audio": "/audio/voice/wishes/wish_039.mp3",
       "zone": "frozen_lake",
       "tone": "warm"
     },
@@ -460,7 +460,7 @@
       "rarity": "epic",
       "text": "Бажаю, щоб твої рідні завжди бачили й цінували все, що ти робиш для спільного блага. Нехай у вашому колі турбота завжди повертається сторицею.",
       "shortTitle": "Взаємна вдячність у родині",
-      "audio": "/audio/voice/wishes/wish_040.wav",
+      "audio": "/audio/voice/wishes/wish_040.mp3",
       "zone": "birthday_clearing",
       "tone": "heartfelt"
     },
@@ -471,7 +471,7 @@
       "rarity": "common",
       "text": "Нехай побутові справи вирішуються швидко й без зайвих суперечок, щоб залишалося більше часу на приємне спілкування. Навіть миття посуду легше, коли поруч гарний настрій.",
       "shortTitle": "Легкі побутові справи",
-      "audio": "/audio/voice/wishes/wish_041.wav",
+      "audio": "/audio/voice/wishes/wish_041.mp3",
       "zone": "abandoned_camp",
       "tone": "humorous"
     },
@@ -482,7 +482,7 @@
       "rarity": "rare",
       "text": "Бажаю тобі гармонії між обов’язками перед родиною та часом для власних мрій. Нехай близькі завжди поважають твій простір і підтримують твій вибір.",
       "shortTitle": "Баланс турботи і свободи",
-      "audio": "/audio/voice/wishes/wish_042.wav",
+      "audio": "/audio/voice/wishes/wish_042.mp3",
       "zone": "frozen_lake",
       "tone": "warm"
     },
@@ -493,7 +493,7 @@
       "rarity": "mythic",
       "text": "Хай ваш сімейний зв’язок буде теплим і непорушним у будь-які роки, об’єднуючи покоління добротою, гумором і щирою підтримкою. Це найбільший скарб у житті.",
       "shortTitle": "Непорушний сімейний зв’язок",
-      "audio": "/audio/voice/wishes/wish_043.wav",
+      "audio": "/audio/voice/wishes/wish_043.mp3",
       "zone": "birthday_clearing",
       "tone": "heartfelt"
     },
@@ -504,7 +504,7 @@
       "rarity": "uncommon",
       "text": "Нехай кожен дзвінок від батьків чи родичів приносить приємні новини й теплу усмішку. Бажаю, щоб розмови з близькими наповнювали, а не втомлювали.",
       "shortTitle": "Теплі дзвінки від рідних",
-      "audio": "/audio/voice/wishes/wish_044.wav",
+      "audio": "/audio/voice/wishes/wish_044.mp3",
       "zone": "snowy_forest",
       "tone": "friendly"
     },
@@ -515,7 +515,7 @@
       "rarity": "epic",
       "text": "Бажаю, щоб у вашій оселі завжди вміли просити вибачення легко і прощати щиро. Коли немає старих образ, у домі стає дихати вдвічі приємніше.",
       "shortTitle": "Дім без старих образ",
-      "audio": "/audio/voice/wishes/wish_045.wav",
+      "audio": "/audio/voice/wishes/wish_045.mp3",
       "zone": "frozen_lake",
       "tone": "heartfelt"
     },
@@ -526,7 +526,7 @@
       "rarity": "common",
       "text": "Хай на сімейних святах завжди буде смачна кутя, затишні розмови і нуль незручних запитань про майбутнє. Нехай усі просто радіють тому, що ви разом.",
       "shortTitle": "Свята без зайвих питань",
-      "audio": "/audio/voice/wishes/wish_046.wav",
+      "audio": "/audio/voice/wishes/wish_046.mp3",
       "zone": "birthday_clearing",
       "tone": "humorous"
     },
@@ -537,7 +537,7 @@
       "rarity": "rare",
       "text": "Нехай у вашій родині з’являються нові добрі традиції, на які всі чекатимуть із нетерпінням. Навіть спільна зимова прогулянка може стати теплим спогадом на роки.",
       "shortTitle": "Нові родинні традиції",
-      "audio": "/audio/voice/wishes/wish_047.wav",
+      "audio": "/audio/voice/wishes/wish_047.mp3",
       "zone": "snowy_forest",
       "tone": "warm"
     },
@@ -548,7 +548,7 @@
       "rarity": "legendary",
       "text": "Максиме, бажаю, щоб твій дім завжди залишався місцем, куди хочеться поспішати після важкого дня. Нехай там чекають щира підтримка, спокій і запах чогось смачного.",
       "shortTitle": "Місце, куди хочеться додому",
-      "audio": "/audio/voice/wishes/wish_048.wav",
+      "audio": "/audio/voice/wishes/wish_048.mp3",
       "zone": "abandoned_camp",
       "tone": "heartfelt"
     },
@@ -559,7 +559,7 @@
       "rarity": "uncommon",
       "text": "Бажаю тобі вміння вчасно підтримати словом і вчасно дати пораду без тиску. З тобою поруч близьким завжди легше знаходити правильний шлях.",
       "shortTitle": "Підтримка без тиску",
-      "audio": "/audio/voice/wishes/wish_049.wav",
+      "audio": "/audio/voice/wishes/wish_049.mp3",
       "zone": "ice_fortress",
       "tone": "friendly"
     },
@@ -570,7 +570,7 @@
       "rarity": "common",
       "text": "Нехай у спільних сімейних поїздках завжди складається вдала погода, гарний маршрут і дружний настрій. Приємних відкриттів разом із тими, кого любиш.",
       "shortTitle": "Вдалі родинні поїздки",
-      "audio": "/audio/voice/wishes/wish_050.wav",
+      "audio": "/audio/voice/wishes/wish_050.mp3",
       "zone": "snowy_forest",
       "tone": "friendly"
     },
@@ -581,7 +581,7 @@
       "rarity": "epic",
       "text": "Хай усі складні домашні питання вирішуються командою, а не наодинці на твоїх плечах. Бажаю надійного партнерства і щирої допомоги від близьких.",
       "shortTitle": "Спільні сімейні рішення",
-      "audio": "/audio/voice/wishes/wish_051.wav",
+      "audio": "/audio/voice/wishes/wish_051.mp3",
       "zone": "ice_fortress",
       "tone": "motivating"
     },
@@ -592,7 +592,7 @@
       "rarity": "uncommon",
       "text": "Бажаю, щоб у родинному чаті частіше з’являлися смішні фото і добрі новини, ніж тривожні повідомлення. Хай щоденний зв’язок між вами буде світлим.",
       "shortTitle": "Добрі новини в чаті",
-      "audio": "/audio/voice/wishes/wish_052.wav",
+      "audio": "/audio/voice/wishes/wish_052.mp3",
       "zone": "abandoned_camp",
       "tone": "friendly"
     },
@@ -603,7 +603,7 @@
       "rarity": "rare",
       "text": "Нехай ти завжди відчуваєш гордість за свою родину, а вона щиро радіє твоїм успіхам. Коли досягнення діляться з близькими, радості стає набагато більше.",
       "shortTitle": "Спільна радість успіхів",
-      "audio": "/audio/voice/wishes/wish_053.wav",
+      "audio": "/audio/voice/wishes/wish_053.mp3",
       "zone": "birthday_clearing",
       "tone": "warm"
     },
@@ -614,7 +614,7 @@
       "rarity": "common",
       "text": "Бажаю, щоб у домі завжди вистачало місця і для гучних настільних ігор, і для тихого вечора з книжкою. Нехай кожен знаходить свій улюблений ритм.",
       "shortTitle": "Гармонія тиші й веселощів",
-      "audio": "/audio/voice/wishes/wish_054.wav",
+      "audio": "/audio/voice/wishes/wish_054.mp3",
       "zone": "abandoned_camp",
       "tone": "warm"
     },
@@ -625,7 +625,7 @@
       "rarity": "epic",
       "text": "Хай твоя врівноваженість і добре серце допомагають згладжувати гострі кути у будь-якому колі рідних. Поруч із тобою навіть непрості розмови стають теплішими.",
       "shortTitle": "Тепло у непростих розмовах",
-      "audio": "/audio/voice/wishes/wish_055.wav",
+      "audio": "/audio/voice/wishes/wish_055.mp3",
       "zone": "frozen_lake",
       "tone": "heartfelt"
     },
@@ -636,7 +636,7 @@
       "rarity": "uncommon",
       "text": "Бажаю тобі більше часу на живі обійми й щирі зустрічі з близькими, без поспіху поглядати на годинник. Такі миті залишаються в пам’яті найдовше.",
       "shortTitle": "Живі зустрічі без поспіху",
-      "audio": "/audio/voice/wishes/wish_056.wav",
+      "audio": "/audio/voice/wishes/wish_056.mp3",
       "zone": "snowy_forest",
       "tone": "heartfelt"
     },
@@ -647,7 +647,7 @@
       "rarity": "rare",
       "text": "Нехай у вашій сім’ї завжди панує чесність і довіра, завдяки яким не треба нічого приховувати. Спокійно бути собою серед рідних — це справжній подарунок долі.",
       "shortTitle": "Чесність і родинна довіра",
-      "audio": "/audio/voice/wishes/wish_057.wav",
+      "audio": "/audio/voice/wishes/wish_057.mp3",
       "zone": "ice_fortress",
       "tone": "heartfelt"
     },
@@ -658,7 +658,7 @@
       "rarity": "legendary",
       "text": "Бажаю, щоб ти і твої рідні завжди встигали сказати одне одному найважливіші теплі слова не лише на свята. Нехай любов у вашому домі відчувається щодня.",
       "shortTitle": "Теплі слова щодня",
-      "audio": "/audio/voice/wishes/wish_058.wav",
+      "audio": "/audio/voice/wishes/wish_058.mp3",
       "zone": "birthday_clearing",
       "tone": "heartfelt"
     },
@@ -669,7 +669,7 @@
       "rarity": "common",
       "text": "Хай зимовими вечорами на столі завжди чекає ароматний чай, а поруч сидять ті, з ким можна помовчати без незручності. Нехай затишок стане вашою звичкою.",
       "shortTitle": "Чай і тихий затишок",
-      "audio": "/audio/voice/wishes/wish_059.wav",
+      "audio": "/audio/voice/wishes/wish_059.mp3",
       "zone": "abandoned_camp",
       "tone": "warm"
     },
@@ -680,7 +680,7 @@
       "rarity": "uncommon",
       "text": "Нехай усі дрібні непорозуміння минають швидше, ніж встигає закипіти чайник. Бажаю легкого настрою і дружного ладу у кожному твоєму дні.",
       "shortTitle": "Злагода за лічені хвилини",
-      "audio": "/audio/voice/wishes/wish_060.wav",
+      "audio": "/audio/voice/wishes/wish_060.mp3",
       "zone": "frozen_lake",
       "tone": "humorous"
     },
@@ -691,7 +691,7 @@
       "rarity": "mythic",
       "text": "Максиме, бажаю тобі зустріти справжнє, взаємне кохання, від якого в грудях стає тепло навіть у лютий мороз. Нехай поруч буде людина, що щиро обирає тебе щодня.",
       "shortTitle": "Справжнє взаємне кохання",
-      "audio": "/audio/voice/wishes/wish_061.wav",
+      "audio": "/audio/voice/wishes/wish_061.mp3",
       "zone": "birthday_clearing",
       "tone": "heartfelt"
     },
@@ -702,7 +702,7 @@
       "rarity": "legendary",
       "text": "Нехай поруч з’явиться та сама людина, яка розумітиме твій гумор з півслова і поважатиме глибину твоїх думок. З такою близькістю кожен день стає яскравішим.",
       "shortTitle": "Близькість з півслова",
-      "audio": "/audio/voice/wishes/wish_062.wav",
+      "audio": "/audio/voice/wishes/wish_062.mp3",
       "zone": "frozen_lake",
       "tone": "warm"
     },
@@ -713,7 +713,7 @@
       "rarity": "common",
       "text": "Бажаю тобі неспішних зимових прогулянок під снігопадом, гарячого какао на двох і розмов, після яких не хочеться розходитися. Нехай зима буде романтичною.",
       "shortTitle": "Прогулянки під снігопадом",
-      "audio": "/audio/voice/wishes/wish_063.wav",
+      "audio": "/audio/voice/wishes/wish_063.mp3",
       "zone": "snowy_forest",
       "tone": "warm"
     },
@@ -724,7 +724,7 @@
       "rarity": "epic",
       "text": "Хай у твоїх стосунках завжди панують чесність, легкість і відсутність зайвих ігор. Справжні почуття не змушують сумніватися, а дарують спокій і натхнення.",
       "shortTitle": "Чесність у почуттях",
-      "audio": "/audio/voice/wishes/wish_064.wav",
+      "audio": "/audio/voice/wishes/wish_064.mp3",
       "zone": "ice_fortress",
       "tone": "heartfelt"
     },
@@ -735,7 +735,7 @@
       "rarity": "uncommon",
       "text": "Нехай телефон частіше світиться від теплих повідомлень, які миттєво піднімають настрій. Бажаю приємних сюрпризів і щирого інтересу до твого дня.",
       "shortTitle": "Теплі вечірні повідомлення",
-      "audio": "/audio/voice/wishes/wish_065.wav",
+      "audio": "/audio/voice/wishes/wish_065.mp3",
       "zone": "abandoned_camp",
       "tone": "friendly"
     },
@@ -746,7 +746,7 @@
       "rarity": "rare",
       "text": "Бажаю, щоб ти завжди відчував себе цінним, почутим і по-справжньому бажаним. Нехай поруч буде той погляд, у якому хочеться затриматися надовго.",
       "shortTitle": "Погляд, повний тепла",
-      "audio": "/audio/voice/wishes/wish_066.wav",
+      "audio": "/audio/voice/wishes/wish_066.mp3",
       "zone": "frozen_lake",
       "tone": "heartfelt"
     },
@@ -757,7 +757,7 @@
       "rarity": "legendary",
       "text": "Нехай кохання у твоєму житті не обмежує, а додає крил і сміливості ставати кращим. Разом із правильною людиною навіть будні перетворюються на пригоду.",
       "shortTitle": "Кохання, що додає крил",
-      "audio": "/audio/voice/wishes/wish_067.wav",
+      "audio": "/audio/voice/wishes/wish_067.mp3",
       "zone": "birthday_clearing",
       "tone": "motivating"
     },
@@ -768,7 +768,7 @@
       "rarity": "common",
       "text": "Хай доля влаштує тобі найприємнішу випадкову зустріч у зовсім неочікуваному місці. Іноді одна усмішка у кав’ярні змінює цілу історію.",
       "shortTitle": "Щаслива випадкова зустріч",
-      "audio": "/audio/voice/wishes/wish_068.wav",
+      "audio": "/audio/voice/wishes/wish_068.mp3",
       "zone": "snowy_forest",
       "tone": "friendly"
     },
@@ -779,7 +779,7 @@
       "rarity": "epic",
       "text": "Бажаю тобі стосунків, у яких легко бути собою, не вдягати масок і не боятися щирості. Хай поруч буде серце, що вміє берегти довіру.",
       "shortTitle": "Свобода бути собою",
-      "audio": "/audio/voice/wishes/wish_069.wav",
+      "audio": "/audio/voice/wishes/wish_069.mp3",
       "zone": "frozen_lake",
       "tone": "heartfelt"
     },
@@ -790,7 +790,7 @@
       "rarity": "uncommon",
       "text": "Нехай цієї зими твої руки частіше гріють не лише рукавички, а й чиясь тепла долоня. Трошки романтики ще нікому не заважало.",
       "shortTitle": "Тепла долоня поруч",
-      "audio": "/audio/voice/wishes/wish_070.wav",
+      "audio": "/audio/voice/wishes/wish_070.mp3",
       "zone": "snowy_forest",
       "tone": "humorous"
     },
@@ -801,7 +801,7 @@
       "rarity": "rare",
       "text": "Бажаю, щоб романтична іскра не гасла навіть у звичайні будні, а турбота проявлялася у маленьких щоденних жестах. Збережене тепло робить почуття міцнішими.",
       "shortTitle": "Іскра у щоденній турботі",
-      "audio": "/audio/voice/wishes/wish_071.wav",
+      "audio": "/audio/voice/wishes/wish_071.mp3",
       "zone": "abandoned_camp",
       "tone": "warm"
     },
@@ -812,7 +812,7 @@
       "rarity": "common",
       "text": "Хай у тебе буде багато затишних вечорів із улюбленим фільмом, ковдрою і людиною, з якою приємно навіть просто помовчати. Така тиша дорожча за тисячу слів.",
       "shortTitle": "Затишне мовчання вдвох",
-      "audio": "/audio/voice/wishes/wish_072.wav",
+      "audio": "/audio/voice/wishes/wish_072.mp3",
       "zone": "abandoned_camp",
       "tone": "warm"
     },
@@ -823,7 +823,7 @@
       "rarity": "epic",
       "text": "Максиме, бажаю, щоб твої щирі наміри і турбота завжди знаходили такий же глибокий відгук. Любити і бути любленим у відповідь — це неймовірна сила.",
       "shortTitle": "Взаємна глибина почуттів",
-      "audio": "/audio/voice/wishes/wish_073.wav",
+      "audio": "/audio/voice/wishes/wish_073.mp3",
       "zone": "birthday_clearing",
       "tone": "heartfelt"
     },
@@ -834,7 +834,7 @@
       "rarity": "uncommon",
       "text": "Бажаю відкрити разом із коханою людиною нові затишні кав’ярні, мальовничі маршрути й улюблені пісні. Нехай спільна колекція спогадів росте щомісяця.",
       "shortTitle": "Нові спогади вдвох",
-      "audio": "/audio/voice/wishes/wish_074.wav",
+      "audio": "/audio/voice/wishes/wish_074.mp3",
       "zone": "snowy_forest",
       "tone": "friendly"
     },
@@ -845,7 +845,7 @@
       "rarity": "legendary",
       "text": "Хай поруч буде той, хто підтримає твої сміливі ідеї, порадіє кожній перемозі і міцно обійме, коли день видався важким. Саме так виглядає справжня команда вдвох.",
       "shortTitle": "Надійна команда вдвох",
-      "audio": "/audio/voice/wishes/wish_075.wav",
+      "audio": "/audio/voice/wishes/wish_075.mp3",
       "zone": "ice_fortress",
       "tone": "heartfelt"
     },
@@ -856,7 +856,7 @@
       "rarity": "rare",
       "text": "Бажаю тобі сміливості робити перший крок і легкості приймати компліменти. Нехай твоє серце залишається відкритим для доброго і красивого.",
       "shortTitle": "Відкрите до кохання серце",
-      "audio": "/audio/voice/wishes/wish_076.wav",
+      "audio": "/audio/voice/wishes/wish_076.mp3",
       "zone": "ice_fortress",
       "tone": "motivating"
     },
@@ -867,7 +867,7 @@
       "rarity": "common",
       "text": "Нехай усі побачення складаються легко, без незручних пауз і з поганої погоди перетворюються на веселі пригоди. Головне, що настрій завжди на висоті.",
       "shortTitle": "Легкі й веселі побачення",
-      "audio": "/audio/voice/wishes/wish_077.wav",
+      "audio": "/audio/voice/wishes/wish_077.mp3",
       "zone": "frozen_lake",
       "tone": "humorous"
     },
@@ -878,7 +878,7 @@
       "rarity": "epic",
       "text": "Хай очі людини поруч із тобою світяться від радості щоразу, коли ти заходиш до кімнати. Нехай це тепло зігріває тебе у будь-яку пору року.",
       "shortTitle": "Сяйво очей при зустрічі",
-      "audio": "/audio/voice/wishes/wish_078.wav",
+      "audio": "/audio/voice/wishes/wish_078.mp3",
       "zone": "birthday_clearing",
       "tone": "heartfelt"
     },
@@ -889,7 +889,7 @@
       "rarity": "uncommon",
       "text": "Бажаю тобі красивих зізнань, несподіваних усмішок і теплих обіймів без особливого приводу. Нехай ніжність стане приємною частиною твого життя.",
       "shortTitle": "Обійми без приводу",
-      "audio": "/audio/voice/wishes/wish_079.wav",
+      "audio": "/audio/voice/wishes/wish_079.mp3",
       "zone": "abandoned_camp",
       "tone": "warm"
     },
@@ -900,7 +900,7 @@
       "rarity": "rare",
       "text": "Нехай у твоєму житті знайдеться людина, яка полюбить не лише твої сильні сторони, а й милі звички. Справжнє тепло народжується саме з такого прийняття.",
       "shortTitle": "Прийняття і щира ніжність",
-      "audio": "/audio/voice/wishes/wish_080.wav",
+      "audio": "/audio/voice/wishes/wish_080.mp3",
       "zone": "frozen_lake",
       "tone": "warm"
     },
@@ -911,7 +911,7 @@
       "rarity": "common",
       "text": "Хай твої жарти завжди викликають найщиріший сміх у правильної людини. Адже коли смієтесь в унісон, зима одразу здається коротшою.",
       "shortTitle": "Сміх в унісон",
-      "audio": "/audio/voice/wishes/wish_081.wav",
+      "audio": "/audio/voice/wishes/wish_081.mp3",
       "zone": "snowy_forest",
       "tone": "humorous"
     },
@@ -922,7 +922,7 @@
       "rarity": "epic",
       "text": "Бажаю, щоб довіра між тобою і близькою людиною росла з кожним днем і витримувала будь-які відстані чи паузи. Справжнє почуття вміє чекати і берегти.",
       "shortTitle": "Довіра понад усе",
-      "audio": "/audio/voice/wishes/wish_082.wav",
+      "audio": "/audio/voice/wishes/wish_082.mp3",
       "zone": "ice_fortress",
       "tone": "heartfelt"
     },
@@ -933,7 +933,7 @@
       "rarity": "uncommon",
       "text": "Нехай серце підказує тобі вірний напрямок, а інтуїція допомагає безпомилково впізнавати своїх людей. Ти точно заслуговуєш на найкраще.",
       "shortTitle": "Голос щирого серця",
-      "audio": "/audio/voice/wishes/wish_083.wav",
+      "audio": "/audio/voice/wishes/wish_083.mp3",
       "zone": "frozen_lake",
       "tone": "friendly"
     },
@@ -944,7 +944,7 @@
       "rarity": "legendary",
       "text": "Бажаю тобі великої історії кохання, яку через багато років буде приємно згадувати з усмішкою. Нехай її найкраща глава починається вже зовсім скоро.",
       "shortTitle": "Нова глава кохання",
-      "audio": "/audio/voice/wishes/wish_084.wav",
+      "audio": "/audio/voice/wishes/wish_084.mp3",
       "zone": "birthday_clearing",
       "tone": "heartfelt"
     },
@@ -955,7 +955,7 @@
       "rarity": "rare",
       "text": "Хай кожен новий сезон дарує тобі приємні знайомства, щиру симпатію і відчуття внутрішньої легкості. Любов любить тих, хто йде їй назустріч з усмішкою.",
       "shortTitle": "Назустріч щирій симпатії",
-      "audio": "/audio/voice/wishes/wish_085.wav",
+      "audio": "/audio/voice/wishes/wish_085.mp3",
       "zone": "snowy_forest",
       "tone": "warm"
     },
@@ -966,7 +966,7 @@
       "rarity": "legendary",
       "text": "Максиме, бажаю, щоб навчання в університеті давалося легко, а кожна сесія закривалася з першого разу і з високим балом. Нехай знання відкривають перед тобою круті можливості.",
       "shortTitle": "Сесії з першого разу",
-      "audio": "/audio/voice/wishes/wish_086.wav",
+      "audio": "/audio/voice/wishes/wish_086.mp3",
       "zone": "ice_fortress",
       "tone": "motivating"
     },
@@ -977,7 +977,7 @@
       "rarity": "common",
       "text": "Нехай викладачі зустрічаються мудрі, справедливі й із добрим почуттям гумору. З такими наставниками навіть найскладніший предмет стає цікавим.",
       "shortTitle": "Мудрі й добрі викладачі",
-      "audio": "/audio/voice/wishes/wish_087.wav",
+      "audio": "/audio/voice/wishes/wish_087.mp3",
       "zone": "abandoned_camp",
       "tone": "friendly"
     },
@@ -988,7 +988,7 @@
       "rarity": "epic",
       "text": "Бажаю, щоб твої курсові, дослідження та диплом складалися чітко, без нічних авралів і зайвої паніки. Нехай потрібні джерела знаходяться швидко, а текст пишеться на одному диханні.",
       "shortTitle": "Курсові без авралів",
-      "audio": "/audio/voice/wishes/wish_088.wav",
+      "audio": "/audio/voice/wishes/wish_088.mp3",
       "zone": "ice_fortress",
       "tone": "motivating"
     },
@@ -999,7 +999,7 @@
       "rarity": "uncommon",
       "text": "Хай лабораторні роботи сходяться з першої спроби, графіки будуються рівно, а формули не ховаються з пам’яті у відповідальний момент. Точності й натхнення тобі.",
       "shortTitle": "Лабораторні без помилок",
-      "audio": "/audio/voice/wishes/wish_089.wav",
+      "audio": "/audio/voice/wishes/wish_089.mp3",
       "zone": "frozen_lake",
       "tone": "humorous"
     },
@@ -1010,7 +1010,7 @@
       "rarity": "mythic",
       "text": "Бажаю тобі гучного, заслуженого успіху на захисті диплома і справжньої гордості за пройдений шлях. Нехай момент випуску стане яскравим стартом великої історії.",
       "shortTitle": "Гордий день випуску",
-      "audio": "/audio/voice/wishes/wish_090.wav",
+      "audio": "/audio/voice/wishes/wish_090.mp3",
       "zone": "birthday_clearing",
       "tone": "heartfelt"
     },
@@ -1021,7 +1021,7 @@
       "rarity": "common",
       "text": "Нехай у білеті на іспиті завжди випадає саме те питання, яке ти знаєш найкраще. Трошки студентської удачі ще ніколи не буває зайвою.",
       "shortTitle": "Щасливий екзаменаційний білет",
-      "audio": "/audio/voice/wishes/wish_091.wav",
+      "audio": "/audio/voice/wishes/wish_091.mp3",
       "zone": "snowy_forest",
       "tone": "humorous"
     },
@@ -1032,7 +1032,7 @@
       "rarity": "rare",
       "text": "Бажаю надійної команди на всі групові проєкти, де кожен робить свою частину вчасно й якісно. Нехай спільна робота приносить драйв і чудові оцінки.",
       "shortTitle": "Сильна команда в проєктах",
-      "audio": "/audio/voice/wishes/wish_092.wav",
+      "audio": "/audio/voice/wishes/wish_092.mp3",
       "zone": "abandoned_camp",
       "tone": "friendly"
     },
@@ -1043,7 +1043,7 @@
       "rarity": "uncommon",
       "text": "Хай лекції надихають, а складні теми розкриваються просто і логічно. Бажаю отримувати справжнє задоволення від того, що стаєш сильнішим у своїй справі.",
       "shortTitle": "Радість від нових знань",
-      "audio": "/audio/voice/wishes/wish_093.wav",
+      "audio": "/audio/voice/wishes/wish_093.mp3",
       "zone": "frozen_lake",
       "tone": "warm"
     },
@@ -1054,7 +1054,7 @@
       "rarity": "epic",
       "text": "Нехай твої презентації та виступи перед аудиторією звучать упевнено, чітко і викликають щире захоплення. У тебе є розум і харизма, щоб переконувати.",
       "shortTitle": "Впевнені виступи і захисти",
-      "audio": "/audio/voice/wishes/wish_094.wav",
+      "audio": "/audio/voice/wishes/wish_094.mp3",
       "zone": "ice_fortress",
       "tone": "motivating"
     },
@@ -1065,7 +1065,7 @@
       "rarity": "common",
       "text": "Бажаю, щоб дедлайни завжди стояли достатньо далеко, а натхнення приходило набагато раніше за останню ніч. Спи спокійно навіть перед здачею робіт.",
       "shortTitle": "Дедлайни без стресу",
-      "audio": "/audio/voice/wishes/wish_095.wav",
+      "audio": "/audio/voice/wishes/wish_095.mp3",
       "zone": "abandoned_camp",
       "tone": "humorous"
     },
@@ -1076,7 +1076,7 @@
       "rarity": "rare",
       "text": "Хай кожен новий семестр приносить не лише заліки, а й корисні знайомства та справжніх однодумців. Університетські друзі часто залишаються на все життя.",
       "shortTitle": "Вірні університетські друзі",
-      "audio": "/audio/voice/wishes/wish_096.wav",
+      "audio": "/audio/voice/wishes/wish_096.mp3",
       "zone": "birthday_clearing",
       "tone": "warm"
     },
@@ -1087,7 +1087,7 @@
       "rarity": "legendary",
       "text": "Бажаю тобі блискуче поєднувати теорію з реальною практикою, щоб кожна нова навичка одразу працювала на твоє майбутнє. Нехай розум завжди знаходить нестандартні рішення.",
       "shortTitle": "Знання, що працюють",
-      "audio": "/audio/voice/wishes/wish_097.wav",
+      "audio": "/audio/voice/wishes/wish_097.mp3",
       "zone": "ice_fortress",
       "tone": "motivating"
     },
@@ -1098,7 +1098,7 @@
       "rarity": "uncommon",
       "text": "Нехай твоя пам’ять працює швидко, увага не розсіюється, а кава під час підготовки буде просто смачною звичкою, а не порятунком від сну.",
       "shortTitle": "Ясна пам’ять і фокус",
-      "audio": "/audio/voice/wishes/wish_098.wav",
+      "audio": "/audio/voice/wishes/wish_098.mp3",
       "zone": "snowy_forest",
       "tone": "humorous"
     },
@@ -1109,7 +1109,7 @@
       "rarity": "epic",
       "text": "Максиме, бажаю, щоб твій науковий керівник бачив твій потенціал і підтримував найкращі ідеї. Разом ви легко доведете будь-яке дослідження до блискучого результату.",
       "shortTitle": "Підтримка наукового керівника",
-      "audio": "/audio/voice/wishes/wish_099.wav",
+      "audio": "/audio/voice/wishes/wish_099.mp3",
       "zone": "frozen_lake",
       "tone": "warm"
     },
@@ -1120,7 +1120,7 @@
       "rarity": "common",
       "text": "Хай розклад пар складається вдало, без зайвих вікон і ранкових запізнень на транспорт. Легкої дороги до аудиторії і гарного настрою на весь день.",
       "shortTitle": "Зручний розклад пар",
-      "audio": "/audio/voice/wishes/wish_100.wav",
+      "audio": "/audio/voice/wishes/wish_100.mp3",
       "zone": "snowy_forest",
       "tone": "friendly"
     },
@@ -1131,7 +1131,7 @@
       "rarity": "rare",
       "text": "Бажаю тобі приємних бонусів у навчанні: високих балів автоматом, стипендії та похвали від тих, чию думку ти справді поважаєш. Ти на це заслуговуєш.",
       "shortTitle": "Заліки автоматом і стипендія",
-      "audio": "/audio/voice/wishes/wish_101.wav",
+      "audio": "/audio/voice/wishes/wish_101.mp3",
       "zone": "birthday_clearing",
       "tone": "motivating"
     },
@@ -1142,7 +1142,7 @@
       "rarity": "uncommon",
       "text": "Нехай жоден збій комп’ютера не торкнеться твоїх файлів, а всі збережені версії завжди будуть під рукою. Твоя праця заслуговує на ідеальний порядок.",
       "shortTitle": "Збережені проєкти і файли",
-      "audio": "/audio/voice/wishes/wish_102.wav",
+      "audio": "/audio/voice/wishes/wish_102.mp3",
       "zone": "abandoned_camp",
       "tone": "humorous"
     },
@@ -1153,7 +1153,7 @@
       "rarity": "epic",
       "text": "Бажаю зберігати холодну голову й упевнений голос на кожному усному іспиті. Коли ти віриш у свої знання, навіть найсуворіша комісія це помічає.",
       "shortTitle": "Спокій на усних іспитах",
-      "audio": "/audio/voice/wishes/wish_103.wav",
+      "audio": "/audio/voice/wishes/wish_103.mp3",
       "zone": "ice_fortress",
       "tone": "motivating"
     },
@@ -1164,7 +1164,7 @@
       "rarity": "common",
       "text": "Хай перерви між парами завжди дарують перезавантаження, добрий сміх і смачний перекус. Нехай студентські дні будуть яскравими й живими.",
       "shortTitle": "Живі перерви між парами",
-      "audio": "/audio/voice/wishes/wish_104.wav",
+      "audio": "/audio/voice/wishes/wish_104.mp3",
       "zone": "abandoned_camp",
       "tone": "friendly"
     },
@@ -1175,7 +1175,7 @@
       "rarity": "rare",
       "text": "Нехай у бібліотеці чи за робочим столом години летять продуктивно, без прокрастинації й зайвого шуму. Бажаю, щоб концентрація вмикалася саме тоді, коли треба.",
       "shortTitle": "Продуктивні години навчання",
-      "audio": "/audio/voice/wishes/wish_105.wav",
+      "audio": "/audio/voice/wishes/wish_105.mp3",
       "zone": "frozen_lake",
       "tone": "motivating"
     },
@@ -1186,7 +1186,7 @@
       "rarity": "uncommon",
       "text": "Бажаю тобі сміливо ставити запитання, пробувати нові теми і не боятися експериментувати. Саме з допитливості народжуються найсильніші спеціалісти.",
       "shortTitle": "Смілива допитливість",
-      "audio": "/audio/voice/wishes/wish_106.wav",
+      "audio": "/audio/voice/wishes/wish_106.mp3",
       "zone": "snowy_forest",
       "tone": "motivating"
     },
@@ -1197,7 +1197,7 @@
       "rarity": "epic",
       "text": "Хай кожне складне завдання, яке здається непідйомним, розкривається перед тобою простим і красивим рішенням. Вір у власну кмітливість.",
       "shortTitle": "Красиві рішення задач",
-      "audio": "/audio/voice/wishes/wish_107.wav",
+      "audio": "/audio/voice/wishes/wish_107.mp3",
       "zone": "ice_fortress",
       "tone": "motivating"
     },
@@ -1208,7 +1208,7 @@
       "rarity": "common",
       "text": "Бажаю, щоб конспекти завжди були зрозумілими навіть через місяць після запису, а відповіді на тести приходили миттєво. Хай навчання не забирає твій вільний вечір.",
       "shortTitle": "Зрозумілі конспекти і тести",
-      "audio": "/audio/voice/wishes/wish_108.wav",
+      "audio": "/audio/voice/wishes/wish_108.mp3",
       "zone": "frozen_lake",
       "tone": "friendly"
     },
@@ -1219,7 +1219,7 @@
       "rarity": "legendary",
       "text": "Нехай університет стане для тебе не просто дипломом, а міцним фундаментом впевненості, корисних зв’язків і гордості за власний розум. Попереду чудові перспективи.",
       "shortTitle": "Міцний фундамент майбутнього",
-      "audio": "/audio/voice/wishes/wish_109.wav",
+      "audio": "/audio/voice/wishes/wish_109.mp3",
       "zone": "birthday_clearing",
       "tone": "heartfelt"
     },
@@ -1230,7 +1230,7 @@
       "rarity": "rare",
       "text": "Бажаю тобі чудового балансу між навчанням, відпочинком і пригодами, щоб після кожної складної сесії залишалися сили на радість. Ти впораєшся блискуче.",
       "shortTitle": "Баланс навчання і радості",
-      "audio": "/audio/voice/wishes/wish_110.wav",
+      "audio": "/audio/voice/wishes/wish_110.mp3",
       "zone": "birthday_clearing",
       "tone": "warm"
     },
@@ -1241,7 +1241,7 @@
       "rarity": "uncommon",
       "text": "Максиме, бажаю, щоб на наступному хакатоні твоя найперша ідея одразу зачепила журі своєю сміливістю та простотою. Нехай від задуму до робочого прототипу шлях буде рівним і надихаючим.",
       "shortTitle": "Сильна ідея хакатону",
-      "audio": "/audio/voice/wishes/wish_111.wav",
+      "audio": "/audio/voice/wishes/wish_111.mp3",
       "zone": "ice_fortress",
       "tone": "motivating"
     },
@@ -1252,7 +1252,7 @@
       "rarity": "rare",
       "text": "Хай на олімпіадах із програмування найскладніші умови розкладаються у твоїй голові на прості й елегантні кроки. Бажаю, щоб потрібний алгоритм сам підсвічувався ще до того, як ти торкнешся клавіатури.",
       "shortTitle": "Ясність на олімпіаді",
-      "audio": "/audio/voice/wishes/wish_112.wav",
+      "audio": "/audio/voice/wishes/wish_112.mp3",
       "zone": "frozen_lake",
       "tone": "motivating"
     },
@@ -1263,7 +1263,7 @@
       "rarity": "common",
       "text": "Зичу тобі поруч на студентських конкурсах таких напарників, із якими ви розумієте одне одного з півслова. Спільний драйв і хороший гумор перетворюють будь-який турнір на чудову пригоду.",
       "shortTitle": "Команда однієї хвилі",
-      "audio": "/audio/voice/wishes/wish_113.wav",
+      "audio": "/audio/voice/wishes/wish_113.mp3",
       "zone": "abandoned_camp",
       "tone": "friendly"
     },
@@ -1274,7 +1274,7 @@
       "rarity": "epic",
       "text": "Коли виходиш на сцену з мікрофоном, нехай хвилювання миттєво перетворюється на чисту впевненість і харизму. Бажаю тобі пітчів, після яких у залі спершу на мить затихають, а потім щиро аплодують.",
       "shortTitle": "Упевненість на сцені",
-      "audio": "/audio/voice/wishes/wish_114.wav",
+      "audio": "/audio/voice/wishes/wish_114.mp3",
       "zone": "ice_fortress",
       "tone": "motivating"
     },
@@ -1285,7 +1285,7 @@
       "rarity": "uncommon",
       "text": "Нехай на живому демо проєкт показує себе в усій красі й не влаштовує раптових сюрпризів перед камерами. А якщо вже щось піде не за планом, хай ти обернеш це на дотепну перемогу.",
       "shortTitle": "Бездоганне живе демо",
-      "audio": "/audio/voice/wishes/wish_115.wav",
+      "audio": "/audio/voice/wishes/wish_115.mp3",
       "zone": "snowy_forest",
       "tone": "humorous"
     },
@@ -1296,7 +1296,7 @@
       "rarity": "common",
       "text": "Бажаю зустрічати лише уважне й справедливе журі, яке бачить справжню працю за кожним слайдом і рядком коду. Нехай твої рішення оцінюють чесно та з повагою.",
       "shortTitle": "Справедливе журі",
-      "audio": "/audio/voice/wishes/wish_116.wav",
+      "audio": "/audio/voice/wishes/wish_116.mp3",
       "zone": "frozen_lake",
       "tone": "warm"
     },
@@ -1307,7 +1307,7 @@
       "rarity": "rare",
       "text": "За п'ятнадцять хвилин до здачі проєкту хай у тебе залишаються холодна голова, чіткий план і надійний інтернет. Саме така витримка приносить найкращі фініші.",
       "shortTitle": "Спокій перед дедлайном",
-      "audio": "/audio/voice/wishes/wish_117.wav",
+      "audio": "/audio/voice/wishes/wish_117.mp3",
       "zone": "abandoned_camp",
       "tone": "motivating"
     },
@@ -1318,7 +1318,7 @@
       "rarity": "legendary",
       "text": "Максиме, бажаю цього року неодноразово чути власне ім'я під час оголошення призерів. Нехай медалі, грамоти та кубки стають не просто трофеями, а підтвердженням твоєї наполегливості й таланту.",
       "shortTitle": "Заслужене призове місце",
-      "audio": "/audio/voice/wishes/wish_118.wav",
+      "audio": "/audio/voice/wishes/wish_118.mp3",
       "zone": "birthday_clearing",
       "tone": "heartfelt"
     },
@@ -1329,7 +1329,7 @@
       "rarity": "common",
       "text": "Хай найпідступніші запитання із залу викликають у тебе не розгубленість, а легку усмішку та миттєву влучну відповідь. Твій розум уміє блищати саме в такі миті.",
       "shortTitle": "Влучні відповіді залу",
-      "audio": "/audio/voice/wishes/wish_119.wav",
+      "audio": "/audio/voice/wishes/wish_119.mp3",
       "zone": "ice_fortress",
       "tone": "friendly"
     },
@@ -1340,7 +1340,7 @@
       "rarity": "uncommon",
       "text": "Нехай кожне змагання дарує тобі не лише бали в таблиці, а й знайомства з яскравими однодумцями. Сьогодні ви суперники на турнірі, а завтра вже творите спільні круті проєкти.",
       "shortTitle": "Друзі серед суперників",
-      "audio": "/audio/voice/wishes/wish_120.wav",
+      "audio": "/audio/voice/wishes/wish_120.mp3",
       "zone": "snowy_forest",
       "tone": "warm"
     },
@@ -1351,7 +1351,7 @@
       "rarity": "rare",
       "text": "Бажаю помічати нестандартні рішення там, де більшість іде второваною стежкою. Один сміливий і влучний поворот думки часом вирішує долю всього конкурсу.",
       "shortTitle": "Сміливий хід думки",
-      "audio": "/audio/voice/wishes/wish_121.wav",
+      "audio": "/audio/voice/wishes/wish_121.mp3",
       "zone": "snowy_forest",
       "tone": "motivating"
     },
@@ -1362,7 +1362,7 @@
       "rarity": "common",
       "text": "Хай тобі завжди вдається об'єднувати навколо себе різні таланти й знаходити кожному справу до душі. Команда, де тебе чують і поважають, здатна звернути гори за одні вихідні.",
       "shortTitle": "Мудре лідерство",
-      "audio": "/audio/voice/wishes/wish_122.wav",
+      "audio": "/audio/voice/wishes/wish_122.mp3",
       "zone": "abandoned_camp",
       "tone": "warm"
     },
@@ -1373,7 +1373,7 @@
       "rarity": "common",
       "text": "Зичу гострої алгоритмічної інтуїції, щоб зайві цикли й повільні підходи ти бачив ще на етапі чернетки. Нехай складність рішень завжди приємно дивує перевіряльників.",
       "shortTitle": "Гостра інтуїція коду",
-      "audio": "/audio/voice/wishes/wish_123.wav",
+      "audio": "/audio/voice/wishes/wish_123.mp3",
       "zone": "frozen_lake",
       "tone": "friendly"
     },
@@ -1384,7 +1384,7 @@
       "rarity": "epic",
       "text": "Не бійся подаватися на великі й гучні змагання, навіть коли здається, що там зібралися самі титани. Бажаю, щоб саме такі виклики розкривали твою справжню силу.",
       "shortTitle": "Великі горизонти змагань",
-      "audio": "/audio/voice/wishes/wish_124.wav",
+      "audio": "/audio/voice/wishes/wish_124.mp3",
       "zone": "ice_fortress",
       "tone": "motivating"
     },
@@ -1395,7 +1395,7 @@
       "rarity": "uncommon",
       "text": "Хай у швидкісних раундах твої думки випереджають таймер, а клавіатура встигає за кожною іскрою ідеї. Спокійний темп завжди б'є поспішну метушню.",
       "shortTitle": "Швидкий бліц-раунд",
-      "audio": "/audio/voice/wishes/wish_125.wav",
+      "audio": "/audio/voice/wishes/wish_125.mp3",
       "zone": "frozen_lake",
       "tone": "humorous"
     },
@@ -1406,7 +1406,7 @@
       "rarity": "common",
       "text": "Бажаю відчувати від суперництва приємний азарт і натхнення, а не виснаження. Нехай кожна участь додає апетиту до нових знань і цікавих перемог.",
       "shortTitle": "Здоровий азарт боротьби",
-      "audio": "/audio/voice/wishes/wish_126.wav",
+      "audio": "/audio/voice/wishes/wish_126.mp3",
       "zone": "snowy_forest",
       "tone": "friendly"
     },
@@ -1417,7 +1417,7 @@
       "rarity": "rare",
       "text": "Зичу створювати на конкурсах такі прототипи, які не хочеться ховати у папку після фіналу. Хай твої хакатонні напрацювання виростають у живі й корисні сервіси.",
       "shortTitle": "Життя після фіналу",
-      "audio": "/audio/voice/wishes/wish_127.wav",
+      "audio": "/audio/voice/wishes/wish_127.mp3",
       "zone": "abandoned_camp",
       "tone": "motivating"
     },
@@ -1428,7 +1428,7 @@
       "rarity": "uncommon",
       "text": "Нехай ментори на турнірах діляться з тобою справді влучними порадами, які відкривають очі на нові можливості. А твоя щирість і допитливість нехай надихають у відповідь.",
       "shortTitle": "Мудрі слова менторів",
-      "audio": "/audio/voice/wishes/wish_128.wav",
+      "audio": "/audio/voice/wishes/wish_128.mp3",
       "zone": "birthday_clearing",
       "tone": "warm"
     },
@@ -1439,7 +1439,7 @@
       "rarity": "common",
       "text": "Перед важливим стартом зроби спокійний вдих і пригадай, скільки всього ти вже вмієш. Бажаю тобі внутрішньої рівноваги, яка тримає міцніше за будь-який талісман.",
       "shortTitle": "Рівновага перед стартом",
-      "audio": "/audio/voice/wishes/wish_129.wav",
+      "audio": "/audio/voice/wishes/wish_129.mp3",
       "zone": "frozen_lake",
       "tone": "heartfelt"
     },
@@ -1450,7 +1450,7 @@
       "rarity": "epic",
       "text": "Хай новий рік твого життя буде щедрим на гучні старти, красиві фінали й чесні перемоги. Максиме, ти народжений для того, щоб залишати помітний слід на кожній турнірній дошці.",
       "shortTitle": "Урожай нових перемог",
-      "audio": "/audio/voice/wishes/wish_130.wav",
+      "audio": "/audio/voice/wishes/wish_130.mp3",
       "zone": "ice_fortress",
       "tone": "heartfelt"
     },
@@ -1461,7 +1461,7 @@
       "rarity": "common",
       "text": "Бажаю писати настільки чистий і зрозумілий код, щоб навіть через пів року ти сам собі подумки тиснув руку. Хай кожна функція знає свою справу і не лізе в чужу.",
       "shortTitle": "Чистий читабельний код",
-      "audio": "/audio/voice/wishes/wish_131.wav",
+      "audio": "/audio/voice/wishes/wish_131.mp3",
       "zone": "snowy_forest",
       "tone": "friendly"
     },
@@ -1472,7 +1472,7 @@
       "rarity": "uncommon",
       "text": "Нехай твої автотести загоряються суцільним зеленим кольором із найпершого запуску. Це маленьке програмістське диво варте гарного настрою на весь робочий день.",
       "shortTitle": "Зелені тести одразу",
-      "audio": "/audio/voice/wishes/wish_132.wav",
+      "audio": "/audio/voice/wishes/wish_132.mp3",
       "zone": "frozen_lake",
       "tone": "humorous"
     },
@@ -1483,7 +1483,7 @@
       "rarity": "rare",
       "text": "Зичу настільки плавних релізів, щоб навіть сміливе оновлення у п'ятницю ввечері проходило без жодного подиху тривоги. Хай прод посміхається тобі спокійними графіками.",
       "shortTitle": "Плавні спокійні релізи",
-      "audio": "/audio/voice/wishes/wish_133.wav",
+      "audio": "/audio/voice/wishes/wish_133.mp3",
       "zone": "abandoned_camp",
       "tone": "humorous"
     },
@@ -1494,7 +1494,7 @@
       "rarity": "common",
       "text": "Хай найзаплутаніші гілки зливаються легко й без конфліктів, наче дві мирні зимові стежки. Менше метушні з мерджами — більше часу на справжню творчість.",
       "shortTitle": "Безболісний мердж гілок",
-      "audio": "/audio/voice/wishes/wish_134.wav",
+      "audio": "/audio/voice/wishes/wish_134.mp3",
       "zone": "snowy_forest",
       "tone": "friendly"
     },
@@ -1505,7 +1505,7 @@
       "rarity": "epic",
       "text": "Бажаю проєктувати таку мудру архітектуру, яка росте разом із задумом і не просить усе переписувати з нуля. Твоя любов до порядку в коді завжди окупається сторицею.",
       "shortTitle": "Розумна архітектура",
-      "audio": "/audio/voice/wishes/wish_135.wav",
+      "audio": "/audio/voice/wishes/wish_135.mp3",
       "zone": "ice_fortress",
       "tone": "motivating"
     },
@@ -1516,7 +1516,7 @@
       "rarity": "uncommon",
       "text": "Нехай у твоєму житті й у твоїх репозиторіях буде нуль критичних багів. А ті дрібні, що іноді заглядають у гості, хай ловляться легко й без жодних наслідків.",
       "shortTitle": "Нуль критичних багів",
-      "audio": "/audio/voice/wishes/wish_136.wav",
+      "audio": "/audio/voice/wishes/wish_136.mp3",
       "zone": "abandoned_camp",
       "tone": "warm"
     },
@@ -1527,7 +1527,7 @@
       "rarity": "common",
       "text": "Зичу знаходити причину хитрого бага з першого погляду у логи, без годин розкопок і десяти зайвих чашок чаю. Інтуїція розробника хай завжди веде прямо в ціль.",
       "shortTitle": "Влучний пошук помилки",
-      "audio": "/audio/voice/wishes/wish_137.wav",
+      "audio": "/audio/voice/wishes/wish_137.mp3",
       "zone": "frozen_lake",
       "tone": "humorous"
     },
@@ -1538,7 +1538,7 @@
       "rarity": "common",
       "text": "Хай кожен рефакторинг дарує тобі приємне відчуття свіжого повітря в кімнаті. Видалити сто зайвих рядків і зробити систему яснішою — справжнє задоволення.",
       "shortTitle": "Легкий рефакторинг",
-      "audio": "/audio/voice/wishes/wish_138.wav",
+      "audio": "/audio/voice/wishes/wish_138.mp3",
       "zone": "snowy_forest",
       "tone": "warm"
     },
@@ -1549,7 +1549,7 @@
       "rarity": "common",
       "text": "Бажаю завжди знаходити чітку документацію, написану людяною мовою і з добрими прикладами. Нехай і твої власні описи виручають команду у потрібну мить.",
       "shortTitle": "Ясна документація",
-      "audio": "/audio/voice/wishes/wish_139.wav",
+      "audio": "/audio/voice/wishes/wish_139.mp3",
       "zone": "abandoned_camp",
       "tone": "friendly"
     },
@@ -1560,7 +1560,7 @@
       "rarity": "uncommon",
       "text": "Нехай нові мови програмування, фреймворки та інструменти даються тобі з радістю й легкістю. Кожна нова навичка хай відкриває перед тобою ще цікавіші двері.",
       "shortTitle": "Легке вивчення нового",
-      "audio": "/audio/voice/wishes/wish_140.wav",
+      "audio": "/audio/voice/wishes/wish_140.mp3",
       "zone": "snowy_forest",
       "tone": "motivating"
     },
@@ -1571,7 +1571,7 @@
       "rarity": "legendary",
       "text": "Максиме, бажаю тобі того самого пет-проєкту для душі, до якого тягне повертатися щовечора. Нехай іскра цікавості переросте у справжню річ, якою ти щиро пишатимешся.",
       "shortTitle": "Надихаючий пет-проєкт",
-      "audio": "/audio/voice/wishes/wish_141.wav",
+      "audio": "/audio/voice/wishes/wish_141.mp3",
       "zone": "birthday_clearing",
       "tone": "heartfelt"
     },
@@ -1582,7 +1582,7 @@
       "rarity": "common",
       "text": "Хай на код-рев'ю тобі трапляються лише мудрі зауваження по суті й щира підтримка від колег. Нехай кожне обговорення робить і продукт, і тебе ще сильнішими.",
       "shortTitle": "Мудре код-рев'ю",
-      "audio": "/audio/voice/wishes/wish_142.wav",
+      "audio": "/audio/voice/wishes/wish_142.mp3",
       "zone": "abandoned_camp",
       "tone": "friendly"
     },
@@ -1593,7 +1593,7 @@
       "rarity": "epic",
       "text": "Зичу тобі стрімкого й гармонійного кар'єрного росту серед людей, які цінують твій розум і людяність. Хай робота дає водночас цікаві виклики, гідну винагороду та простір для життя.",
       "shortTitle": "Впевнений кар'єрний ріст",
-      "audio": "/audio/voice/wishes/wish_143.wav",
+      "audio": "/audio/voice/wishes/wish_143.mp3",
       "zone": "ice_fortress",
       "tone": "motivating"
     },
@@ -1604,7 +1604,7 @@
       "rarity": "uncommon",
       "text": "Бажаю тобі довгих годин чистого потоку, коли думки шикуються рівно, а сторонні повідомлення терпляче чекають. Саме в такі години народжується найкращий код.",
       "shortTitle": "Години глибокого фокусу",
-      "audio": "/audio/voice/wishes/wish_144.wav",
+      "audio": "/audio/voice/wishes/wish_144.mp3",
       "zone": "frozen_lake",
       "tone": "warm"
     },
@@ -1615,7 +1615,7 @@
       "rarity": "common",
       "text": "Нехай усю нудну рутину надійно забирають твої розумні скрипти й пайплайни. А тобі хай дістається найцікавіше — проєктування, пошук рішень і живі ідеї.",
       "shortTitle": "Автоматизація рутини",
-      "audio": "/audio/voice/wishes/wish_145.wav",
+      "audio": "/audio/voice/wishes/wish_145.mp3",
       "zone": "snowy_forest",
       "tone": "friendly"
     },
@@ -1626,7 +1626,7 @@
       "rarity": "rare",
       "text": "Не стримуй сміливих експериментів, адже саме вони часто підказують геніальні підходи. Бажаю, щоб навіть найдивніші твої прототипи приємно дивували стабільністю.",
       "shortTitle": "Сміливі експерименти",
-      "audio": "/audio/voice/wishes/wish_146.wav",
+      "audio": "/audio/voice/wishes/wish_146.mp3",
       "zone": "ice_fortress",
       "tone": "motivating"
     },
@@ -1637,7 +1637,7 @@
       "rarity": "common",
       "text": "Хай із дизайнерами, тестувальниками та менеджерами ти завжди знаходиш спільну мову без перекладача. Коли вся команда дивиться в один бік, проєкт просто летить.",
       "shortTitle": "Спільна мова команди",
-      "audio": "/audio/voice/wishes/wish_147.wav",
+      "audio": "/audio/voice/wishes/wish_147.mp3",
       "zone": "abandoned_camp",
       "tone": "warm"
     },
@@ -1648,7 +1648,7 @@
       "rarity": "uncommon",
       "text": "Бажаю відчувати особливий кайф, коли після твоєї оптимізації сторінки відкриваються миттєво, а запити тануть у мілісекундах. Користувачі можуть не знати твого імені, але точно дякуватимуть швидкості.",
       "shortTitle": "Швидкість без компромісів",
-      "audio": "/audio/voice/wishes/wish_148.wav",
+      "audio": "/audio/voice/wishes/wish_148.mp3",
       "zone": "frozen_lake",
       "tone": "motivating"
     },
@@ -1659,7 +1659,7 @@
       "rarity": "common",
       "text": "Нехай оновлення бібліотек і залежностей ніколи не ламають тобі настрій у понеділок зранку. Хай усе збирається чисто, стабільно й без таємничих конфліктів версій.",
       "shortTitle": "Слухняні залежності",
-      "audio": "/audio/voice/wishes/wish_149.wav",
+      "audio": "/audio/voice/wishes/wish_149.mp3",
       "zone": "snowy_forest",
       "tone": "humorous"
     },
@@ -1670,7 +1670,7 @@
       "rarity": "rare",
       "text": "Зичу тобі берегти іскру любові до справи й ніколи не дозволяти втомі забирати смак до коду. Хай за комп'ютером ти завжди залишаєшся допитливим творцем, а не виснаженим марафонцем.",
       "shortTitle": "Натхнення без вигорання",
-      "audio": "/audio/voice/wishes/wish_150.wav",
+      "audio": "/audio/voice/wishes/wish_150.mp3",
       "zone": "birthday_clearing",
       "tone": "heartfelt"
     },
@@ -1681,7 +1681,7 @@
       "rarity": "uncommon",
       "text": "Нехай твої відкриті репозиторії та корисні правки знаходять вдячних людей по всьому світу. Приємно знати, що рядок коду, написаний взимку, допомагає комусь на іншому кінці планети.",
       "shortTitle": "Користь для світу",
-      "audio": "/audio/voice/wishes/wish_151.wav",
+      "audio": "/audio/voice/wishes/wish_151.mp3",
       "zone": "frozen_lake",
       "tone": "warm"
     },
@@ -1692,7 +1692,7 @@
       "rarity": "common",
       "text": "Бажаю тобі найзручнішого робочого куточка: приємної клавіатури, м'якого світла, тиші за потреби й теплої чашки поруч. Коли навколо затишно, навіть складні задачі стають легшими.",
       "shortTitle": "Затишне робоче місце",
-      "audio": "/audio/voice/wishes/wish_152.wav",
+      "audio": "/audio/voice/wishes/wish_152.mp3",
       "zone": "abandoned_camp",
       "tone": "warm"
     },
@@ -1703,7 +1703,7 @@
       "rarity": "common",
       "text": "Хай технічні завдання приходять до тебе чіткими, логічними й без суперечностей між абзацами. Менше вгадувань — більше точних і красивих рішень.",
       "shortTitle": "Чітке розуміння задачі",
-      "audio": "/audio/voice/wishes/wish_153.wav",
+      "audio": "/audio/voice/wishes/wish_153.mp3",
       "zone": "snowy_forest",
       "tone": "humorous"
     },
@@ -1714,7 +1714,7 @@
       "rarity": "rare",
       "text": "Зичу зберігати свій особливий інженерний почерк, у якому поєднуються акуратність, логіка та жива кмітливість. Нехай у твоїх рішеннях завжди відчувається рука майстра.",
       "shortTitle": "Власний почерк майстра",
-      "audio": "/audio/voice/wishes/wish_154.wav",
+      "audio": "/audio/voice/wishes/wish_154.mp3",
       "zone": "ice_fortress",
       "tone": "motivating"
     },
@@ -1725,7 +1725,7 @@
       "rarity": "epic",
       "text": "Бажаю частіше ловити ту тиху радість, коли відкидаєшся на спинку стільця, дивишся на готовий проєкт і усміхаєшся. Хай таких звершень у тебе буде безліч.",
       "shortTitle": "Гордість за зроблене",
-      "audio": "/audio/voice/wishes/wish_155.wav",
+      "audio": "/audio/voice/wishes/wish_155.mp3",
       "zone": "birthday_clearing",
       "tone": "heartfelt"
     },
@@ -1736,7 +1736,7 @@
       "rarity": "rare",
       "text": "Максиме, бажаю, щоб твої сервери тримали аптайм дев'яносто дев'ять і дев'яносто дев'ять сотих відсотка цілий рік. Нехай системи працюють настільки злагоджено, що всі забувають, яку величезну роботу ти зробив.",
       "shortTitle": "Залізний аптайм серверів",
-      "audio": "/audio/voice/wishes/wish_156.wav",
+      "audio": "/audio/voice/wishes/wish_156.mp3",
       "zone": "ice_fortress",
       "tone": "motivating"
     },
@@ -1747,7 +1747,7 @@
       "rarity": "epic",
       "text": "Хай кожен твій бекап завжди буде цілим, перевіреним і готовим розгорнутися за лічені хвилини. І нехай при цьому жодна аварія так і не змусить тебе ним скористатися.",
       "shortTitle": "Надійні живі бекапи",
-      "audio": "/audio/voice/wishes/wish_157.wav",
+      "audio": "/audio/voice/wishes/wish_157.mp3",
       "zone": "abandoned_camp",
       "tone": "warm"
     },
@@ -1758,7 +1758,7 @@
       "rarity": "uncommon",
       "text": "Зичу, щоб у кожній серверній стійці панував ідеальний лад, а кабелі лягали так рівно, хоч музейну виставку відкривай. Акуратність під ногами й у стійці завжди береже нерви.",
       "shortTitle": "Охайна серверна стійка",
-      "audio": "/audio/voice/wishes/wish_158.wav",
+      "audio": "/audio/voice/wishes/wish_158.mp3",
       "zone": "ice_fortress",
       "tone": "humorous"
     },
@@ -1769,7 +1769,7 @@
       "rarity": "common",
       "text": "Нехай система моніторингу вночі мовчить так само лагідно, як зимовий ліс під свіжим снігом. Тихих тобі сповіщень, спокійного сну й зелених дашбордів уранці.",
       "shortTitle": "Тихий нічний моніторинг",
-      "audio": "/audio/voice/wishes/wish_159.wav",
+      "audio": "/audio/voice/wishes/wish_159.mp3",
       "zone": "snowy_forest",
       "tone": "warm"
     },
@@ -1780,7 +1780,7 @@
       "rarity": "uncommon",
       "text": "Бажаю, щоб Лінукс завжди тішив тебе передбачуваністю, ядро оновлювалося тихо, а сервіси піднімалися з першого сигналу. Хай у консолі тебе чекають лише приємні рядки.",
       "shortTitle": "Слухняний і тихий Лінукс",
-      "audio": "/audio/voice/wishes/wish_160.wav",
+      "audio": "/audio/voice/wishes/wish_160.mp3",
       "zone": "frozen_lake",
       "tone": "friendly"
     },
@@ -1791,7 +1791,7 @@
       "rarity": "common",
       "text": "Хай контейнери Docker залишаються легкими, прозорими й слухняними, а віртуальні мережі не плутають між собою жодного пакета. Порядок у сервісах — спокій у голові.",
       "shortTitle": "Чисті контейнери Docker",
-      "audio": "/audio/voice/wishes/wish_161.wav",
+      "audio": "/audio/voice/wishes/wish_161.mp3",
       "zone": "snowy_forest",
       "tone": "friendly"
     },
@@ -1802,7 +1802,7 @@
       "rarity": "common",
       "text": "Нехай з'єднання по SSH відкривається миттєво з першої спроби, ключі ніколи не губляться, а термінал слухається без жодних затримок. І хай доступ завжди буде під рукою, коли він потрібен.",
       "shortTitle": "Бездоганний доступ SSH",
-      "audio": "/audio/voice/wishes/wish_162.wav",
+      "audio": "/audio/voice/wishes/wish_162.mp3",
       "zone": "abandoned_camp",
       "tone": "warm"
     },
@@ -1813,7 +1813,7 @@
       "rarity": "uncommon",
       "text": "Бажаю, щоб усі зміни в DNS поширювалися дивовижно швидко й ніколи не змушували тебе чекати та гадати, чи справді це вже все запрацювало. Хай кожне ім'я завжди веде до правильної адреси.",
       "shortTitle": "Швидкий слухняний DNS",
-      "audio": "/audio/voice/wishes/wish_163.wav",
+      "audio": "/audio/voice/wishes/wish_163.mp3",
       "zone": "frozen_lake",
       "tone": "humorous"
     },
@@ -1824,7 +1824,7 @@
       "rarity": "rare",
       "text": "Зичу стабільного живлення вдома й у серверній, заряджених батарей і надійних резервних ліній. Нехай електрика тече рівно, щоб ти спокійно творив і відпочивав.",
       "shortTitle": "Стабільне надійне живлення",
-      "audio": "/audio/voice/wishes/wish_164.wav",
+      "audio": "/audio/voice/wishes/wish_164.mp3",
       "zone": "abandoned_camp",
       "tone": "heartfelt"
     },
@@ -1835,7 +1835,7 @@
       "rarity": "common",
       "text": "Хай інтернет залишається швидким і широким, як чисте зимове небо. Без раптових розривів, без просідань увечері та з приємним запасом пропускної здатності.",
       "shortTitle": "Стабільний швидкий канал",
-      "audio": "/audio/voice/wishes/wish_165.wav",
+      "audio": "/audio/voice/wishes/wish_165.mp3",
       "zone": "frozen_lake",
       "tone": "friendly"
     },
@@ -1846,7 +1846,7 @@
       "rarity": "epic",
       "text": "Якщо десь колись щось таки спіткнеться, бажаю тобі миттєво знаходити корінь проблеми та повертати все до ладу швидше, ніж інші встигнуть помітити паузу. Така впевненість справді дорогого варта.",
       "shortTitle": "Блискавичне відновлення",
-      "audio": "/audio/voice/wishes/wish_166.wav",
+      "audio": "/audio/voice/wishes/wish_166.mp3",
       "zone": "ice_fortress",
       "tone": "motivating"
     },
@@ -1857,7 +1857,7 @@
       "rarity": "uncommon",
       "text": "Нехай усі твої периметри будуть надійно захищені, зайві порти міцно замкнені, а непрохані гості обходять системи десятою дорогою. Спокійної та чистої безпеки тобі цілий рік.",
       "shortTitle": "Залізна безпека систем",
-      "audio": "/audio/voice/wishes/wish_167.wav",
+      "audio": "/audio/voice/wishes/wish_167.mp3",
       "zone": "ice_fortress",
       "tone": "motivating"
     },
@@ -1868,7 +1868,7 @@
       "rarity": "common",
       "text": "Хай схеми мережі й інструкції до інфраструктури завжди відповідають дійсності. Так приємно відкрити документ і одразу побачити, що світ влаштований чесно й логічно.",
       "shortTitle": "Правдива схема мережі",
-      "audio": "/audio/voice/wishes/wish_168.wav",
+      "audio": "/audio/voice/wishes/wish_168.mp3",
       "zone": "abandoned_camp",
       "tone": "friendly"
     },
@@ -1879,7 +1879,7 @@
       "rarity": "common",
       "text": "Зичу, щоб твої балансувальники м'яко та розумно розподіляли будь-який сплеск трафіку. Навіть у найгарячіший день нехай кожен сервіс дихає рівно та вільно.",
       "shortTitle": "М'який розподіл навантаження",
-      "audio": "/audio/voice/wishes/wish_169.wav",
+      "audio": "/audio/voice/wishes/wish_169.mp3",
       "zone": "frozen_lake",
       "tone": "warm"
     },
@@ -1890,7 +1890,7 @@
       "rarity": "common",
       "text": "Бажаю, щоб сертифікати безпеки подовжувалися самі, вчасно і без жодного зайвого нагадування. Нехай зелений замок у браузері ніколи тебе не підводить.",
       "shortTitle": "Сертифікати без клопоту",
-      "audio": "/audio/voice/wishes/wish_170.wav",
+      "audio": "/audio/voice/wishes/wish_170.mp3",
       "zone": "snowy_forest",
       "tone": "humorous"
     },
@@ -1901,7 +1901,7 @@
       "rarity": "common",
       "text": "Нехай у твоєму улюбленому терміналі команди складаються мов ноти у красивій мелодії. Автодоповнення хай вгадує думки, а історія завжди підказує потрібний рядок.",
       "shortTitle": "Музика термінала",
-      "audio": "/audio/voice/wishes/wish_171.wav",
+      "audio": "/audio/voice/wishes/wish_171.mp3",
       "zone": "snowy_forest",
       "tone": "friendly"
     },
@@ -1912,7 +1912,7 @@
       "rarity": "uncommon",
       "text": "Бажаю, щоб у логах не ховався зайвий шум, а потрібне повідомлення одразу світилося яскравим маяком. Шукати правду в чистих даних — справжня насолода.",
       "shortTitle": "Чисті прозорі логи",
-      "audio": "/audio/voice/wishes/wish_172.wav",
+      "audio": "/audio/voice/wishes/wish_172.mp3",
       "zone": "frozen_lake",
       "tone": "friendly"
     },
@@ -1923,7 +1923,7 @@
       "rarity": "common",
       "text": "Нехай у серверних панує приємна прохолода, вентилятори шепочуть рівно, а температури процесорів тримаються в ідеальній зоні. Хай залізо служить довго і вдячно.",
       "shortTitle": "Прохолода у серверній",
-      "audio": "/audio/voice/wishes/wish_173.wav",
+      "audio": "/audio/voice/wishes/wish_173.mp3",
       "zone": "ice_fortress",
       "tone": "warm"
     },
@@ -1934,7 +1934,7 @@
       "rarity": "common",
       "text": "Зичу, щоб вільне місце на дисках завжди мало приємний запас і не тануло несподівано серед ночі. Мудре планування ресурсів хай береже твій час.",
       "shortTitle": "Запас місця на дисках",
-      "audio": "/audio/voice/wishes/wish_174.wav",
+      "audio": "/audio/voice/wishes/wish_174.mp3",
       "zone": "abandoned_camp",
       "tone": "humorous"
     },
@@ -1945,7 +1945,7 @@
       "rarity": "rare",
       "text": "Нехай люди поруч цінують твою невидиму суперсилу тримати все у русі. Справжній спокій команди починається з довіри до того, хто тримає руку на пульсі інфраструктури.",
       "shortTitle": "Повага та довіра",
-      "audio": "/audio/voice/wishes/wish_175.wav",
+      "audio": "/audio/voice/wishes/wish_175.mp3",
       "zone": "birthday_clearing",
       "tone": "heartfelt"
     },
@@ -1956,7 +1956,7 @@
       "rarity": "uncommon",
       "text": "Бажаю, щоб і твоя домашня лабораторія працювала як швейцарський годинник. Нехай кожен експеримент із сервісами та мережами дарує тобі чисту радість дослідника.",
       "shortTitle": "Гармонія домашньої лаби",
-      "audio": "/audio/voice/wishes/wish_176.wav",
+      "audio": "/audio/voice/wishes/wish_176.mp3",
       "zone": "snowy_forest",
       "tone": "warm"
     },
@@ -1967,7 +1967,7 @@
       "rarity": "common",
       "text": "Хай твої скрипти автоматизації працюють настільки красиво, що одне натискання замінює годину копіткої праці. Нехай машини чесно трудяться на твій відпочинок.",
       "shortTitle": "Скрипти для спокою",
-      "audio": "/audio/voice/wishes/wish_177.wav",
+      "audio": "/audio/voice/wishes/wish_177.mp3",
       "zone": "abandoned_camp",
       "tone": "friendly"
     },
@@ -1978,7 +1978,7 @@
       "rarity": "uncommon",
       "text": "Бажаю тобі спокійних змін і вихідних без жодних екстрених викликів. Хай гарячий чай і добра компанія ніколи не перериваються сиренами інцидентів.",
       "shortTitle": "Спокійні тихі чергування",
-      "audio": "/audio/voice/wishes/wish_178.wav",
+      "audio": "/audio/voice/wishes/wish_178.mp3",
       "zone": "snowy_forest",
       "tone": "warm"
     },
@@ -1989,7 +1989,7 @@
       "rarity": "common",
       "text": "Нехай налаштовані тобою правила фаєрволу пропускають усе світле й корисне, а зайвий шум м'яко лишають за дверима. До речі, це гарне правило не лише для мереж, а й для життя.",
       "shortTitle": "Розумний життєвий фаєрвол",
-      "audio": "/audio/voice/wishes/wish_179.wav",
+      "audio": "/audio/voice/wishes/wish_179.mp3",
       "zone": "frozen_lake",
       "tone": "humorous"
     },
@@ -2000,7 +2000,7 @@
       "rarity": "legendary",
       "text": "Максиме, бажаю зберегти цю рідкісну адмінську витримку, коли навколо штормить, а ти спокійно дивишся у дашборд і наводиш лад. Нехай і у великому житті ти так само впевнено приборкуєш будь-який хаос.",
       "shortTitle": "Спокій посеред шторму",
-      "audio": "/audio/voice/wishes/wish_180.wav",
+      "audio": "/audio/voice/wishes/wish_180.mp3",
       "zone": "ice_fortress",
       "tone": "heartfelt"
     },
@@ -2011,7 +2011,7 @@
       "rarity": "common",
       "text": "Бажаю тобі стабільно високого FPS, щоб картинка пливла плавно й тішила око навіть у найнасиченіших битвах. Нехай жодне просідання кадрів не псує красивий момент.",
       "shortTitle": "Високий плавний FPS",
-      "audio": "/audio/voice/wishes/wish_181.wav",
+      "audio": "/audio/voice/wishes/wish_181.mp3",
       "zone": "frozen_lake",
       "tone": "friendly"
     },
@@ -2022,7 +2022,7 @@
       "rarity": "common",
       "text": "Зичу мінімального пінгу в кожній сесії, щоб твоя вчасна реакція завжди приходила на сервер першою. Нехай відстань до перемоги вимірюється ліченими мілісекундами.",
       "shortTitle": "Мінімальний пінг у грі",
-      "audio": "/audio/voice/wishes/wish_182.wav",
+      "audio": "/audio/voice/wishes/wish_182.mp3",
       "zone": "ice_fortress",
       "tone": "friendly"
     },
@@ -2033,7 +2033,7 @@
       "rarity": "uncommon",
       "text": "Хай лічильник втрачених пакетів завжди застигає на круглому нулі. Справжня радість геймера — знати, що кожен рух і кожен постріл дійшли точно за призначенням.",
       "shortTitle": "Нуль втрачених пакетів",
-      "audio": "/audio/voice/wishes/wish_183.wav",
+      "audio": "/audio/voice/wishes/wish_183.mp3",
       "zone": "frozen_lake",
       "tone": "humorous"
     },
@@ -2044,7 +2044,7 @@
       "rarity": "legendary",
       "text": "Максиме, бажаю, щоб наступна рідкісна скриня нарешті відкрилася саме тим легендарним лутом, про який ти давно мріяв. Хай удача щедро винагороджує твою наполегливість.",
       "shortTitle": "Легендарний лут зі скрині",
-      "audio": "/audio/voice/wishes/wish_184.wav",
+      "audio": "/audio/voice/wishes/wish_184.mp3",
       "zone": "birthday_clearing",
       "tone": "humorous"
     },
@@ -2055,7 +2055,7 @@
       "rarity": "rare",
       "text": "Нехай у тебе буде якомога більше теплих кооп-вечорів із друзями, щирим сміхом у голосовому чаті та крутими спільними перемогами. Такі спогади зігрівають надовго.",
       "shortTitle": "Теплі кооп-вечори",
-      "audio": "/audio/voice/wishes/wish_185.wav",
+      "audio": "/audio/voice/wishes/wish_185.mp3",
       "zone": "abandoned_camp",
       "tone": "warm"
     },
@@ -2066,7 +2066,7 @@
       "rarity": "epic",
       "text": "Бажаю тобі красивих і заслужених перемог над найхитрішими босами, коли руки ще трохи тремтять, але на обличчі вже світиться тріумфальна усмішка. Кожна велика перемога починається з віри в себе.",
       "shortTitle": "Тріумф над босом",
-      "audio": "/audio/voice/wishes/wish_186.wav",
+      "audio": "/audio/voice/wishes/wish_186.mp3",
       "zone": "ice_fortress",
       "tone": "motivating"
     },
@@ -2077,7 +2077,7 @@
       "rarity": "uncommon",
       "text": "Зичу натрапляти на справжні інді-перлини з незвичною атмосферою і теплою душею. Іноді найменша гра залишає в серці найтепліший і найглибший слід.",
       "shortTitle": "Затишні інді-перлини",
-      "audio": "/audio/voice/wishes/wish_187.wav",
+      "audio": "/audio/voice/wishes/wish_187.mp3",
       "zone": "snowy_forest",
       "tone": "warm"
     },
@@ -2088,7 +2088,7 @@
       "rarity": "rare",
       "text": "Ти сам кажеш, що ти трішки геймер, тож бажаю тобі легкого й мудрого балансу. Хай улюблені віртуальні світи чудово відновлюють сили, не відбираючи яскравого життя навколо.",
       "shortTitle": "Гармонія гри і життя",
-      "audio": "/audio/voice/wishes/wish_188.wav",
+      "audio": "/audio/voice/wishes/wish_188.mp3",
       "zone": "birthday_clearing",
       "tone": "heartfelt"
     },
@@ -2099,7 +2099,7 @@
       "rarity": "common",
       "text": "Нехай у командних матчах тобі трапляються лише адекватні напарники, які вміють підтримати, пожартувати й надійно прикрити спину. Гра стає вдесятеро приємнішою без зайвого шуму.",
       "shortTitle": "Надійні тіммейти поруч",
-      "audio": "/audio/voice/wishes/wish_189.wav",
+      "audio": "/audio/voice/wishes/wish_189.mp3",
       "zone": "abandoned_camp",
       "tone": "friendly"
     },
@@ -2110,7 +2110,7 @@
       "rarity": "common",
       "text": "Бажаю знаходити ігри з такою відточеною механікою, де керування відчувається як природне продовження думки. Коли все відгукується легко, отримуєш чисте задоволення.",
       "shortTitle": "Ідеальний відгук гри",
-      "audio": "/audio/voice/wishes/wish_190.wav",
+      "audio": "/audio/voice/wishes/wish_190.mp3",
       "zone": "frozen_lake",
       "tone": "friendly"
     },
@@ -2121,7 +2121,7 @@
       "rarity": "uncommon",
       "text": "Хай найрідкісніші досягнення відкриваються тобі із цікавості та кайфу, а не через нудний обов'язок. Кожна нова нагорода хай нагадує про класно проведений час.",
       "shortTitle": "Радісні досягнення",
-      "audio": "/audio/voice/wishes/wish_191.wav",
+      "audio": "/audio/voice/wishes/wish_191.mp3",
       "zone": "ice_fortress",
       "tone": "friendly"
     },
@@ -2132,7 +2132,7 @@
       "rarity": "common",
       "text": "Зичу відкривати чарівні ігрові саундтреки, які хочеться слухати і в навушниках за роботою, і під час зимової прогулянки. Добра музика додає магії кожному дню.",
       "shortTitle": "Чарівні ігрові мелодії",
-      "audio": "/audio/voice/wishes/wish_192.wav",
+      "audio": "/audio/voice/wishes/wish_192.mp3",
       "zone": "snowy_forest",
       "tone": "warm"
     },
@@ -2143,7 +2143,7 @@
       "rarity": "uncommon",
       "text": "Нехай тобі трапляються історії, після фінальних титрів яких хочеться просто посидіти хвилину в тиші й тепло усміхнутися. Справжня хороша гра вміє надихати, як улюблена книжка.",
       "shortTitle": "Сюжети для душі",
-      "audio": "/audio/voice/wishes/wish_193.wav",
+      "audio": "/audio/voice/wishes/wish_193.mp3",
       "zone": "snowy_forest",
       "tone": "heartfelt"
     },
@@ -2154,7 +2154,7 @@
       "rarity": "common",
       "text": "Бажаю, щоб гра завжди вчасно зберігалася перед важливим поворотом і ніколи не вилітала за крок до перемоги. Надійний чекпойнт рятує і настрій, і вечір.",
       "shortTitle": "Вчасне збереження прогресу",
-      "audio": "/audio/voice/wishes/wish_194.wav",
+      "audio": "/audio/voice/wishes/wish_194.mp3",
       "zone": "abandoned_camp",
       "tone": "humorous"
     },
@@ -2165,7 +2165,7 @@
       "rarity": "common",
       "text": "Хай після насиченого дня навіть одна коротка партія допомагає легко видихнути й перезавантажити голову. Відпочинок має бути справді легким і приємним.",
       "shortTitle": "Перезавантаження після дня",
-      "audio": "/audio/voice/wishes/wish_195.wav",
+      "audio": "/audio/voice/wishes/wish_195.mp3",
       "zone": "abandoned_camp",
       "tone": "warm"
     },
@@ -2176,7 +2176,7 @@
       "rarity": "common",
       "text": "Зичу тобі лише таких ігрових багів, над якими ви з друзями реготатимете ще пів року, і жодного такого, що псує збережений прогрес. Смішні моменти — найкращий лут.",
       "shortTitle": "Тільки смішні баги",
-      "audio": "/audio/voice/wishes/wish_196.wav",
+      "audio": "/audio/voice/wishes/wish_196.mp3",
       "zone": "frozen_lake",
       "tone": "humorous"
     },
@@ -2187,7 +2187,7 @@
       "rarity": "common",
       "text": "Нехай твій ігровий вечір завжди пахне затишком: зручні навушники, приємне світло, теплий плед або гарячий напій поруч. Маленький комфорт творить великий настрій.",
       "shortTitle": "Затишок ігрового вечора",
-      "audio": "/audio/voice/wishes/wish_197.wav",
+      "audio": "/audio/voice/wishes/wish_197.mp3",
       "zone": "snowy_forest",
       "tone": "warm"
     },
@@ -2198,7 +2198,7 @@
       "rarity": "uncommon",
       "text": "Бажаю завжди легко встигати натиснути вихід до того, як ранок постукає у вікно. Прокидатися виспаним і бадьорим — це справжня перемога рівня грандмайстра.",
       "shortTitle": "Бадьорий ранок без недосипу",
-      "audio": "/audio/voice/wishes/wish_198.wav",
+      "audio": "/audio/voice/wishes/wish_198.mp3",
       "zone": "frozen_lake",
       "tone": "humorous"
     },
@@ -2209,7 +2209,7 @@
       "rarity": "rare",
       "text": "Хай наступний гучний реліз, на який ти чекаєш, справді перевершить усі обіцянки розробників. Так приємно переконатися, що очікування було недарма.",
       "shortTitle": "Очікуваний хіт року",
-      "audio": "/audio/voice/wishes/wish_199.wav",
+      "audio": "/audio/voice/wishes/wish_199.mp3",
       "zone": "ice_fortress",
       "tone": "motivating"
     },
@@ -2220,7 +2220,7 @@
       "rarity": "epic",
       "text": "Максиме, пам'ятай, що головна цінність будь-якої гри — це щира радість від самої пригоди. Нехай у тебе завжди буде легкий настрій грати й перемагати без зайвої напруги.",
       "shortTitle": "Легка радість пригоди",
-      "audio": "/audio/voice/wishes/wish_200.wav",
+      "audio": "/audio/voice/wishes/wish_200.mp3",
       "zone": "birthday_clearing",
       "tone": "friendly"
     },
@@ -2231,7 +2231,7 @@
       "rarity": "common",
       "text": "Максиме, з днем народження! Хай ця зима дарує тобі чистий сніг за вікном, світлі думки й тихе відчуття справжньої казки поруч.",
       "shortTitle": "Зимова казка поруч",
-      "audio": "/audio/voice/wishes/wish_201.wav",
+      "audio": "/audio/voice/wishes/wish_201.mp3",
       "zone": "snowy_forest",
       "tone": "warm"
     },
@@ -2242,7 +2242,7 @@
       "rarity": "rare",
       "text": "Бажаю, щоб біля тебе завжди були вірні друзі, із якими однаково легко мовчати біля багаття і сміятися до сліз. Справжнє тепло народжується саме з таких людей.",
       "shortTitle": "Справжня щира дружба",
-      "audio": "/audio/voice/wishes/wish_202.wav",
+      "audio": "/audio/voice/wishes/wish_202.mp3",
       "zone": "abandoned_camp",
       "tone": "heartfelt"
     },
@@ -2253,7 +2253,7 @@
       "rarity": "uncommon",
       "text": "Нехай твоя природна допитливість ніколи не згасає, а світ охоче відкриває перед тобою найцікавіші таємниці. Доки хочеться питати й досліджувати, життя залишається яскравою пригодою.",
       "shortTitle": "Живий вогонь допитливості",
-      "audio": "/audio/voice/wishes/wish_203.wav",
+      "audio": "/audio/voice/wishes/wish_203.mp3",
       "zone": "snowy_forest",
       "tone": "motivating"
     },
@@ -2264,7 +2264,7 @@
       "rarity": "legendary",
       "text": "Максиме, найбільше бажаю тобі мирного неба, спокою у серці та безпеки для всіх, кого ти любиш. Хай завтрашній день приходить із добром, світлом і впевненістю.",
       "shortTitle": "Мир і тихий спокій",
-      "audio": "/audio/voice/wishes/wish_204.wav",
+      "audio": "/audio/voice/wishes/wish_204.mp3",
       "zone": "birthday_clearing",
       "tone": "heartfelt"
     },
@@ -2275,7 +2275,7 @@
       "rarity": "common",
       "text": "Зичу тобі міцного здоров'я, бадьорих ранків і легкого самопочуття в кожну пору року. Хай сил вистачає на всі грандіозні задуми та приємні несподіванки.",
       "shortTitle": "Міцне здоров'я й сили",
-      "audio": "/audio/voice/wishes/wish_205.wav",
+      "audio": "/audio/voice/wishes/wish_205.mp3",
       "zone": "frozen_lake",
       "tone": "warm"
     },
@@ -2286,7 +2286,7 @@
       "rarity": "common",
       "text": "Бажаю завжди вміти помічати красу у простих митях: у морозному повітрі, у гарячому какао, у доброму слові та в несподіваній усмішці. З таких дрібниць складається велике щастя.",
       "shortTitle": "Радість у дрібницях",
-      "audio": "/audio/voice/wishes/wish_206.wav",
+      "audio": "/audio/voice/wishes/wish_206.mp3",
       "zone": "snowy_forest",
       "tone": "warm"
     },
@@ -2297,7 +2297,7 @@
       "rarity": "epic",
       "text": "Нехай найсміливіші твої мрії перестають бути далекими вогниками на горизонті й упевнено стають планами, що збуваються. Ти вмієш перетворювати ідеї на реальність, і це твоя особлива магія.",
       "shortTitle": "Здійснення сміливих мрій",
-      "audio": "/audio/voice/wishes/wish_207.wav",
+      "audio": "/audio/voice/wishes/wish_207.mp3",
       "zone": "ice_fortress",
       "tone": "motivating"
     },
@@ -2308,7 +2308,7 @@
       "rarity": "rare",
       "text": "Залишайся таким же щирим, розумним, відкритим і надійним, яким тебе знають і цінують близькі. Твоє внутрішнє світло робить теплішим простір навколо кожного, хто поруч.",
       "shortTitle": "Твоє внутрішнє світло",
-      "audio": "/audio/voice/wishes/wish_208.wav",
+      "audio": "/audio/voice/wishes/wish_208.mp3",
       "zone": "birthday_clearing",
       "tone": "heartfelt"
     },
@@ -2319,7 +2319,7 @@
       "rarity": "common",
       "text": "Бажаю, щоб приводи для щирої усмішки траплялися тобі не лише у святкові дні, а й у звичайні будні. Нехай добрий настрій стане твоєю улюбленою звичкою.",
       "shortTitle": "Усмішки щодня",
-      "audio": "/audio/voice/wishes/wish_209.wav",
+      "audio": "/audio/voice/wishes/wish_209.mp3",
       "zone": "abandoned_camp",
       "tone": "friendly"
     },
@@ -2330,7 +2330,7 @@
       "rarity": "uncommon",
       "text": "Зичу тобі достатньо вільного часу без поспіху, щоб можна було просто погуляти під снігом, послухати улюблену музику чи почитати хорошу книжку. Тиша теж уміє дарувати крила.",
       "shortTitle": "Час для тиші",
-      "audio": "/audio/voice/wishes/wish_210.wav",
+      "audio": "/audio/voice/wishes/wish_210.mp3",
       "zone": "frozen_lake",
       "tone": "warm"
     },
@@ -2341,7 +2341,7 @@
       "rarity": "uncommon",
       "text": "Нехай у новому році життя тебе чекають гарні подорожі, нові міста, мальовничі стежки й яскраві враження. Хай кожна дорога дарує ще тепліше повернення додому.",
       "shortTitle": "Дороги й враження",
-      "audio": "/audio/voice/wishes/wish_211.wav",
+      "audio": "/audio/voice/wishes/wish_211.mp3",
       "zone": "snowy_forest",
       "tone": "motivating"
     },
@@ -2352,7 +2352,7 @@
       "rarity": "rare",
       "text": "Бажаю відчувати теплу підтримку родини навіть тоді, коли за вікном хуртовина. Любов близьких гріє надійніше за будь-який вогонь і надає сміливості йти вперед.",
       "shortTitle": "Тепло рідної домівки",
-      "audio": "/audio/voice/wishes/wish_212.wav",
+      "audio": "/audio/voice/wishes/wish_212.mp3",
       "zone": "abandoned_camp",
       "tone": "heartfelt"
     },
@@ -2363,7 +2363,7 @@
       "rarity": "common",
       "text": "Хай у твоєму житті завжди тримається красива рівновага: робота захоплює, відпочинок по-справжньому відновлює, а мрії ніжно кличуть до нових відкриттів.",
       "shortTitle": "Гарна життєва рівновага",
-      "audio": "/audio/voice/wishes/wish_213.wav",
+      "audio": "/audio/voice/wishes/wish_213.mp3",
       "zone": "frozen_lake",
       "tone": "warm"
     },
@@ -2374,7 +2374,7 @@
       "rarity": "uncommon",
       "text": "Коли колись стане непросто, просто озирнися на шлях, який ти вже пройшов, і побачиш, скільки в тебе сили. Максиме, ти здатен на значно більше, ніж навіть сам уявляєш.",
       "shortTitle": "Віра у власні сили",
-      "audio": "/audio/voice/wishes/wish_214.wav",
+      "audio": "/audio/voice/wishes/wish_214.mp3",
       "zone": "ice_fortress",
       "tone": "motivating"
     },
@@ -2385,7 +2385,7 @@
       "rarity": "common",
       "text": "Бажаю вміти влаштовувати собі маленькі свята навіть у звичайний вівторок. Гарний жарт, улюблена страва й добра розмова здатні розфарбувати будь-який тиждень.",
       "shortTitle": "Свято посеред буднів",
-      "audio": "/audio/voice/wishes/wish_215.wav",
+      "audio": "/audio/voice/wishes/wish_215.mp3",
       "zone": "abandoned_camp",
       "tone": "friendly"
     },
@@ -2396,7 +2396,7 @@
       "rarity": "epic",
       "text": "Зичу тобі сміливості починати нові розділи, коли відчуваєш, що настав час. Кожна нова сторінка твого життя нехай буде ще цікавішою, світлішою й багатшою на добрі історії.",
       "shortTitle": "Яскрава нова сторінка",
-      "audio": "/audio/voice/wishes/wish_216.wav",
+      "audio": "/audio/voice/wishes/wish_216.mp3",
       "zone": "birthday_clearing",
       "tone": "motivating"
     },
@@ -2407,7 +2407,7 @@
       "rarity": "mythic",
       "text": "На цій святковій галявині, Максиме, нехай збудеться головне побажання: щоб поруч завжди були любов, мир, гармонія і відчуття, що ти саме на своєму місці. Хай твій шлях буде світлим, довгим і сповненим справжнього тепла.",
       "shortTitle": "Світло святкової галявини",
-      "audio": "/audio/voice/wishes/wish_217.wav",
+      "audio": "/audio/voice/wishes/wish_217.mp3",
       "zone": "birthday_clearing",
       "tone": "heartfelt"
     },
@@ -2418,7 +2418,7 @@
       "rarity": "mythic",
       "text": "Нехай твоя зимова зірка, Максиме, світить яскраво й упевнено навіть у найтемнішу ніч. Бажаю тобі великих звершень, які надихатимуть інших, і серця, що ніколи не втомлюється мріяти та вірити в добро.",
       "shortTitle": "Зимова зірка Максима",
-      "audio": "/audio/voice/wishes/wish_218.wav",
+      "audio": "/audio/voice/wishes/wish_218.mp3",
       "zone": "birthday_clearing",
       "tone": "heartfelt"
     },
@@ -2429,7 +2429,7 @@
       "rarity": "mythic",
       "text": "Хай біля цього святкового вогнища зберуться всі твої найтепліші спогади, щирі друзі й найсвітліші надії. З днем народження, Максиме — хай новий рік життя принесе щедрий урожай радості, здоров'я і чудес.",
       "shortTitle": "Вогнище нового року",
-      "audio": "/audio/voice/wishes/wish_219.wav",
+      "audio": "/audio/voice/wishes/wish_219.mp3",
       "zone": "birthday_clearing",
       "tone": "warm"
     },
@@ -2440,7 +2440,7 @@
       "rarity": "mythic",
       "text": "Ось і фінальний акорд цієї зимової пригоди, Максиме: нехай твій код буде чистим, сервери спокійними, перемоги чесними, ігри веселими, а життя навколо — добрим, мирним і безмежно щасливим. З днем народження!",
       "shortTitle": "Фінальний акорд пригоди",
-      "audio": "/audio/voice/wishes/wish_220.wav",
+      "audio": "/audio/voice/wishes/wish_220.mp3",
       "zone": "birthday_clearing",
       "tone": "heartfelt"
     }

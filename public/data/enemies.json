@@ -21,18 +21,31 @@
         "Відсуває перезарядку активної дії на 1 секунду"
       ],
       "drops": [
-        { "itemId": "coffee", "chance": 0.45 },
-        { "itemId": "crystal", "chance": 0.6 },
-        { "itemId": "anti_stress", "chance": 0.15 }
+        {
+          "itemId": "coffee",
+          "chance": 0.45
+        },
+        {
+          "itemId": "crystal",
+          "chance": 0.6
+        },
+        {
+          "itemId": "anti_stress",
+          "chance": 0.15
+        },
+        {
+          "itemId": "gift",
+          "chance": 0.4
+        }
       ],
       "voice": {
         "spawn": {
           "text": "Може, почнеш із понеділка? Сніг такий м'який...",
-          "audio": "/audio/voice/enemies/procrastination_spawn.wav"
+          "audio": "/audio/voice/enemies/procrastination_spawn.mp3"
         },
         "defeat": {
           "text": "Ех, не втримала... добре, берися за справу!",
-          "audio": "/audio/voice/enemies/procrastination_defeat.wav"
+          "audio": "/audio/voice/enemies/procrastination_defeat.mp3"
         }
       }
     },
@@ -56,18 +69,31 @@
         "Уразливий до Дебаг-Молота (+60% шкоди)"
       ],
       "drops": [
-        { "itemId": "crystal", "chance": 0.7 },
-        { "itemId": "debug_hammer", "chance": 0.08 },
-        { "itemId": "stack_overflow_book", "chance": 0.18 }
+        {
+          "itemId": "crystal",
+          "chance": 0.7
+        },
+        {
+          "itemId": "debug_hammer",
+          "chance": 0.08
+        },
+        {
+          "itemId": "stack_overflow_book",
+          "chance": 0.18
+        },
+        {
+          "itemId": "gift",
+          "chance": 0.4
+        }
       ],
       "voice": {
         "spawn": {
           "text": "Несподівана помилка! І звісно, без пояснення!",
-          "audio": "/audio/voice/enemies/critical_bug_spawn.wav"
+          "audio": "/audio/voice/enemies/critical_bug_spawn.mp3"
         },
         "defeat": {
           "text": "Закрив тикет... цього разу тобі пощастило!",
-          "audio": "/audio/voice/enemies/critical_bug_defeat.wav"
+          "audio": "/audio/voice/enemies/critical_bug_defeat.mp3"
         }
       }
     },
@@ -91,18 +117,31 @@
         "Щит гілок поглинає перший слабкий удар"
       ],
       "drops": [
-        { "itemId": "crystal", "chance": 0.65 },
-        { "itemId": "hotkey_scroll", "chance": 0.25 },
-        { "itemId": "stack_overflow_book", "chance": 0.14 }
+        {
+          "itemId": "crystal",
+          "chance": 0.65
+        },
+        {
+          "itemId": "hotkey_scroll",
+          "chance": 0.25
+        },
+        {
+          "itemId": "stack_overflow_book",
+          "chance": 0.14
+        },
+        {
+          "itemId": "gift",
+          "chance": 0.4
+        }
       ],
       "voice": {
         "spawn": {
           "text": "Хто знову правив той самий рядок?!",
-          "audio": "/audio/voice/enemies/merge_conflict_spawn.wav"
+          "audio": "/audio/voice/enemies/merge_conflict_spawn.mp3"
         },
         "defeat": {
           "text": "Гаразд, приймаю твою версію коду...",
-          "audio": "/audio/voice/enemies/merge_conflict_defeat.wav"
+          "audio": "/audio/voice/enemies/merge_conflict_defeat.mp3"
         }
       }
     },
@@ -126,18 +165,31 @@
         "Знижує швидкість атаки на 2 секунди"
       ],
       "drops": [
-        { "itemId": "crystal", "chance": 0.7 },
-        { "itemId": "coffee", "chance": 0.35 },
-        { "itemId": "anti_stress", "chance": 0.22 }
+        {
+          "itemId": "crystal",
+          "chance": 0.7
+        },
+        {
+          "itemId": "coffee",
+          "chance": 0.35
+        },
+        {
+          "itemId": "anti_stress",
+          "chance": 0.22
+        },
+        {
+          "itemId": "gift",
+          "chance": 0.4
+        }
       ],
       "voice": {
         "spawn": {
           "text": "Трохи зауважень. Дрібних... штук сорок!",
-          "audio": "/audio/voice/enemies/code_review_spawn.wav"
+          "audio": "/audio/voice/enemies/code_review_spawn.mp3"
         },
         "defeat": {
           "text": "LGTM! Апрув і зелена галочка!",
-          "audio": "/audio/voice/enemies/code_review_defeat.wav"
+          "audio": "/audio/voice/enemies/code_review_defeat.mp3"
         }
       }
     },
@@ -161,18 +213,31 @@
         "Витягує частину витривалості при дотику"
       ],
       "drops": [
-        { "itemId": "coffee", "chance": 0.6 },
-        { "itemId": "energy_tea", "chance": 0.4 },
-        { "itemId": "crystal", "chance": 0.5 }
+        {
+          "itemId": "coffee",
+          "chance": 0.6
+        },
+        {
+          "itemId": "energy_tea",
+          "chance": 0.4
+        },
+        {
+          "itemId": "crystal",
+          "chance": 0.5
+        },
+        {
+          "itemId": "gift",
+          "chance": 0.4
+        }
       ],
       "voice": {
         "spawn": {
           "text": "Ще одну серію чи один коміт... і точно спати.",
-          "audio": "/audio/voice/enemies/sleep_deprivation_spawn.wav"
+          "audio": "/audio/voice/enemies/sleep_deprivation_spawn.mp3"
         },
         "defeat": {
           "text": "Нарешті... вчасно в ліжечко...",
-          "audio": "/audio/voice/enemies/sleep_deprivation_defeat.wav"
+          "audio": "/audio/voice/enemies/sleep_deprivation_defeat.mp3"
         }
       }
     },
@@ -196,18 +261,31 @@
         "Повільний кидок методички"
       ],
       "drops": [
-        { "itemId": "crystal", "chance": 0.65 },
-        { "itemId": "energy_tea", "chance": 0.35 },
-        { "itemId": "stack_overflow_book", "chance": 0.12 }
+        {
+          "itemId": "crystal",
+          "chance": 0.65
+        },
+        {
+          "itemId": "energy_tea",
+          "chance": 0.35
+        },
+        {
+          "itemId": "stack_overflow_book",
+          "chance": 0.12
+        },
+        {
+          "itemId": "gift",
+          "chance": 0.4
+        }
       ],
       "voice": {
         "spawn": {
           "text": "А звіт ти оформив строго за стандартом?",
-          "audio": "/audio/voice/enemies/lab_assignment_spawn.wav"
+          "audio": "/audio/voice/enemies/lab_assignment_spawn.mp3"
         },
         "defeat": {
           "text": "Зараховано! Можна ставити галочку в списку.",
-          "audio": "/audio/voice/enemies/lab_assignment_defeat.wav"
+          "audio": "/audio/voice/enemies/lab_assignment_defeat.mp3"
         }
       }
     },
@@ -231,18 +309,31 @@
         "Повторює атаку, якщо не перервати ривком"
       ],
       "drops": [
-        { "itemId": "crystal", "chance": 0.65 },
-        { "itemId": "ssd", "chance": 0.16 },
-        { "itemId": "hotkey_scroll", "chance": 0.18 }
+        {
+          "itemId": "crystal",
+          "chance": 0.65
+        },
+        {
+          "itemId": "ssd",
+          "chance": 0.16
+        },
+        {
+          "itemId": "hotkey_scroll",
+          "chance": 0.18
+        },
+        {
+          "itemId": "gift",
+          "chance": 0.4
+        }
       ],
       "voice": {
         "spawn": {
           "text": "І знову спочатку! І знову! І знову!",
-          "audio": "/audio/voice/enemies/infinite_loop_spawn.wav"
+          "audio": "/audio/voice/enemies/infinite_loop_spawn.mp3"
         },
         "defeat": {
           "text": "Нарешті знайшовся мій break...",
-          "audio": "/audio/voice/enemies/infinite_loop_defeat.wav"
+          "audio": "/audio/voice/enemies/infinite_loop_defeat.mp3"
         }
       }
     },
@@ -266,18 +357,31 @@
         "Невелика регенерація, доки триває бій"
       ],
       "drops": [
-        { "itemId": "crystal", "chance": 0.68 },
-        { "itemId": "ssd", "chance": 0.22 },
-        { "itemId": "coffee", "chance": 0.3 }
+        {
+          "itemId": "crystal",
+          "chance": 0.68
+        },
+        {
+          "itemId": "ssd",
+          "chance": 0.22
+        },
+        {
+          "itemId": "coffee",
+          "chance": 0.3
+        },
+        {
+          "itemId": "gift",
+          "chance": 0.4
+        }
       ],
       "voice": {
         "spawn": {
           "text": "Займу ще трішечки оперативки... ой, ще гігабайт!",
-          "audio": "/audio/voice/enemies/memory_leak_spawn.wav"
+          "audio": "/audio/voice/enemies/memory_leak_spawn.mp3"
         },
         "defeat": {
           "text": "Пам'ять очищено. Стало так легко дихати!",
-          "audio": "/audio/voice/enemies/memory_leak_defeat.wav"
+          "audio": "/audio/voice/enemies/memory_leak_defeat.mp3"
         }
       }
     },
@@ -301,18 +405,31 @@
         "На мить ховає вказівник напрямку"
       ],
       "drops": [
-        { "itemId": "crystal", "chance": 0.6 },
-        { "itemId": "ssd", "chance": 0.18 },
-        { "itemId": "lantern", "chance": 0.08 }
+        {
+          "itemId": "crystal",
+          "chance": 0.6
+        },
+        {
+          "itemId": "ssd",
+          "chance": 0.18
+        },
+        {
+          "itemId": "lantern",
+          "chance": 0.08
+        },
+        {
+          "itemId": "gift",
+          "chance": 0.4
+        }
       ],
       "voice": {
         "spawn": {
           "text": "Куди ти йдеш? Я вже переписав маршрут!",
-          "audio": "/audio/voice/enemies/dns_glitch_spawn.wav"
+          "audio": "/audio/voice/enemies/dns_glitch_spawn.mp3"
         },
         "defeat": {
           "text": "Запис оновився... маршрут знайдено.",
-          "audio": "/audio/voice/enemies/dns_glitch_defeat.wav"
+          "audio": "/audio/voice/enemies/dns_glitch_defeat.mp3"
         }
       }
     },
@@ -336,18 +453,31 @@
         "Іноді «перестрибує» по кризі на кілька кроків"
       ],
       "drops": [
-        { "itemId": "crystal", "chance": 0.6 },
-        { "itemId": "ssd", "chance": 0.25 },
-        { "itemId": "anti_stress", "chance": 0.16 }
+        {
+          "itemId": "crystal",
+          "chance": 0.6
+        },
+        {
+          "itemId": "ssd",
+          "chance": 0.25
+        },
+        {
+          "itemId": "anti_stress",
+          "chance": 0.16
+        },
+        {
+          "itemId": "gift",
+          "chance": 0.4
+        }
       ],
       "voice": {
         "spawn": {
           "text": "Тримаю стабільні триста мілісекунд спеціально для тебе!",
-          "audio": "/audio/voice/enemies/high_ping_spawn.wav"
+          "audio": "/audio/voice/enemies/high_ping_spawn.mp3"
         },
         "defeat": {
           "text": "Ой, сигнал пішов миттєво... падаю!",
-          "audio": "/audio/voice/enemies/high_ping_defeat.wav"
+          "audio": "/audio/voice/enemies/high_ping_defeat.mp3"
         }
       }
     },
@@ -371,18 +501,31 @@
         "Спалахує пунктирним силуетом перед атакою"
       ],
       "drops": [
-        { "itemId": "crystal", "chance": 0.58 },
-        { "itemId": "energy_tea", "chance": 0.28 },
-        { "itemId": "mechanical_switch", "chance": 0.14 }
+        {
+          "itemId": "crystal",
+          "chance": 0.58
+        },
+        {
+          "itemId": "energy_tea",
+          "chance": 0.28
+        },
+        {
+          "itemId": "mechanical_switch",
+          "chance": 0.14
+        },
+        {
+          "itemId": "gift",
+          "chance": 0.4
+        }
       ],
       "voice": {
         "spawn": {
           "text": "Половина твоїх ударів десь дорогою загубилась!",
-          "audio": "/audio/voice/enemies/packet_loss_spawn.wav"
+          "audio": "/audio/voice/enemies/packet_loss_spawn.mp3"
         },
         "defeat": {
           "text": "З'єднання стабілізувалось... здаюсь!",
-          "audio": "/audio/voice/enemies/packet_loss_defeat.wav"
+          "audio": "/audio/voice/enemies/packet_loss_defeat.mp3"
         }
       }
     },
@@ -406,18 +549,31 @@
         "Отримує підвищену шкоду під час червоної фази"
       ],
       "drops": [
-        { "itemId": "crystal", "chance": 0.68 },
-        { "itemId": "anti_stress", "chance": 0.22 },
-        { "itemId": "stack_overflow_book", "chance": 0.15 }
+        {
+          "itemId": "crystal",
+          "chance": 0.68
+        },
+        {
+          "itemId": "anti_stress",
+          "chance": 0.22
+        },
+        {
+          "itemId": "stack_overflow_book",
+          "chance": 0.15
+        },
+        {
+          "itemId": "gift",
+          "chance": 0.4
+        }
       ],
       "voice": {
         "spawn": {
           "text": "Локально все зелене! А тут — сюрприз!",
-          "audio": "/audio/voice/enemies/flaky_test_spawn.wav"
+          "audio": "/audio/voice/enemies/flaky_test_spawn.mp3"
         },
         "defeat": {
           "text": "Прогін стабільний... нарешті чесно пройшов!",
-          "audio": "/audio/voice/enemies/flaky_test_defeat.wav"
+          "audio": "/audio/voice/enemies/flaky_test_defeat.mp3"
         }
       }
     },
@@ -441,18 +597,31 @@
         "Кожні 8 секунд трохи росте в розмірі"
       ],
       "drops": [
-        { "itemId": "crystal", "chance": 0.6 },
-        { "itemId": "hotkey_scroll", "chance": 0.18 },
-        { "itemId": "coffee", "chance": 0.3 }
+        {
+          "itemId": "crystal",
+          "chance": 0.6
+        },
+        {
+          "itemId": "hotkey_scroll",
+          "chance": 0.18
+        },
+        {
+          "itemId": "coffee",
+          "chance": 0.3
+        },
+        {
+          "itemId": "gift",
+          "chance": 0.4
+        }
       ],
       "voice": {
         "spawn": {
           "text": "Слухай, а давай ще темну тему і штучний інтелект?",
-          "audio": "/audio/voice/enemies/scope_creep_spawn.wav"
+          "audio": "/audio/voice/enemies/scope_creep_spawn.mp3"
         },
         "defeat": {
           "text": "Добре-добре, запишемо це у другу версію...",
-          "audio": "/audio/voice/enemies/scope_creep_defeat.wav"
+          "audio": "/audio/voice/enemies/scope_creep_defeat.mp3"
         }
       }
     },
@@ -476,18 +645,31 @@
         "При поразці залишає маленький запас кристалів"
       ],
       "drops": [
-        { "itemId": "crystal", "chance": 0.72 },
-        { "itemId": "debug_hammer", "chance": 0.06 },
-        { "itemId": "stack_overflow_book", "chance": 0.2 }
+        {
+          "itemId": "crystal",
+          "chance": 0.72
+        },
+        {
+          "itemId": "debug_hammer",
+          "chance": 0.06
+        },
+        {
+          "itemId": "stack_overflow_book",
+          "chance": 0.2
+        },
+        {
+          "itemId": "gift",
+          "chance": 0.4
+        }
       ],
       "voice": {
         "spawn": {
           "text": "Ніхто не знає, як я працюю — тож не рухайся!",
-          "audio": "/audio/voice/enemies/legacy_spaghetti_spawn.wav"
+          "audio": "/audio/voice/enemies/legacy_spaghetti_spawn.mp3"
         },
         "defeat": {
           "text": "Розплутав... навіть читабельним стало!",
-          "audio": "/audio/voice/enemies/legacy_spaghetti_defeat.wav"
+          "audio": "/audio/voice/enemies/legacy_spaghetti_defeat.mp3"
         }
       }
     },
@@ -511,18 +693,31 @@
         "Дуже вразлива до Дебаг-Молота"
       ],
       "drops": [
-        { "itemId": "crystal", "chance": 0.55 },
-        { "itemId": "coffee", "chance": 0.28 },
-        { "itemId": "warm_scarf", "chance": 0.07 }
+        {
+          "itemId": "crystal",
+          "chance": 0.55
+        },
+        {
+          "itemId": "coffee",
+          "chance": 0.28
+        },
+        {
+          "itemId": "warm_scarf",
+          "chance": 0.07
+        },
+        {
+          "itemId": "gift",
+          "chance": 0.4
+        }
       ],
       "voice": {
         "spawn": {
           "text": "А ти точно поставив крапку з комою в кінці?!",
-          "audio": "/audio/voice/enemies/syntax_error_spawn.wav"
+          "audio": "/audio/voice/enemies/syntax_error_spawn.mp3"
         },
         "defeat": {
           "text": "Ой, підкреслило червоним... зникаю!",
-          "audio": "/audio/voice/enemies/syntax_error_defeat.wav"
+          "audio": "/audio/voice/enemies/syntax_error_defeat.mp3"
         }
       }
     },
@@ -546,18 +741,31 @@
         "Відскакує назад після влучання"
       ],
       "drops": [
-        { "itemId": "crystal", "chance": 0.65 },
-        { "itemId": "ssd", "chance": 0.24 },
-        { "itemId": "hotkey_scroll", "chance": 0.2 }
+        {
+          "itemId": "crystal",
+          "chance": 0.65
+        },
+        {
+          "itemId": "ssd",
+          "chance": 0.24
+        },
+        {
+          "itemId": "hotkey_scroll",
+          "chance": 0.2
+        },
+        {
+          "itemId": "gift",
+          "chance": 0.4
+        }
       ],
       "voice": {
         "spawn": {
           "text": "Доведеться перерахувати все заново!",
-          "audio": "/audio/voice/enemies/cache_miss_spawn.wav"
+          "audio": "/audio/voice/enemies/cache_miss_spawn.mp3"
         },
         "defeat": {
           "text": "Теплий кеш! Тепер усе літає!",
-          "audio": "/audio/voice/enemies/cache_miss_defeat.wav"
+          "audio": "/audio/voice/enemies/cache_miss_defeat.mp3"
         }
       }
     },
@@ -581,18 +789,31 @@
         "Тікає на крок після кожного ляпасу"
       ],
       "drops": [
-        { "itemId": "crystal", "chance": 0.6 },
-        { "itemId": "energy_tea", "chance": 0.35 },
-        { "itemId": "birthday_cake_slice", "chance": 0.12 }
+        {
+          "itemId": "crystal",
+          "chance": 0.6
+        },
+        {
+          "itemId": "energy_tea",
+          "chance": 0.35
+        },
+        {
+          "itemId": "birthday_cake_slice",
+          "chance": 0.12
+        },
+        {
+          "itemId": "gift",
+          "chance": 0.4
+        }
       ],
       "voice": {
         "spawn": {
           "text": "З Днем народження, Максіме... ой, Максиме!",
-          "audio": "/audio/voice/enemies/typo_gremlin_spawn.wav"
+          "audio": "/audio/voice/enemies/typo_gremlin_spawn.mp3"
         },
         "defeat": {
           "text": "Виправлено! Свято триває без опечаток!",
-          "audio": "/audio/voice/enemies/typo_gremlin_defeat.wav"
+          "audio": "/audio/voice/enemies/typo_gremlin_defeat.mp3"
         }
       }
     },
@@ -616,18 +837,31 @@
         "Послаблюється предметом Антистрес"
       ],
       "drops": [
-        { "itemId": "anti_stress", "chance": 0.34 },
-        { "itemId": "crystal", "chance": 0.55 },
-        { "itemId": "coffee", "chance": 0.25 }
+        {
+          "itemId": "anti_stress",
+          "chance": 0.34
+        },
+        {
+          "itemId": "crystal",
+          "chance": 0.55
+        },
+        {
+          "itemId": "coffee",
+          "chance": 0.25
+        },
+        {
+          "itemId": "gift",
+          "chance": 0.4
+        }
       ],
       "voice": {
         "spawn": {
           "text": "У вас сорок сім непрочитаних повідомлень у робочому чаті!",
-          "audio": "/audio/voice/enemies/notification_spam_spawn.wav"
+          "audio": "/audio/voice/enemies/notification_spam_spawn.mp3"
         },
         "defeat": {
           "text": "Режим «Не турбувати» увімкнено... тиша!",
-          "audio": "/audio/voice/enemies/notification_spam_defeat.wav"
+          "audio": "/audio/voice/enemies/notification_spam_defeat.mp3"
         }
       }
     },
@@ -651,18 +885,31 @@
         "Втрачає рівновагу після власного промаху"
       ],
       "drops": [
-        { "itemId": "anti_stress", "chance": 0.4 },
-        { "itemId": "energy_tea", "chance": 0.32 },
-        { "itemId": "birthday_cake_slice", "chance": 0.14 }
+        {
+          "itemId": "anti_stress",
+          "chance": 0.4
+        },
+        {
+          "itemId": "energy_tea",
+          "chance": 0.32
+        },
+        {
+          "itemId": "birthday_cake_slice",
+          "chance": 0.14
+        },
+        {
+          "itemId": "gift",
+          "chance": 0.4
+        }
       ],
       "voice": {
         "spawn": {
           "text": "Ну як так?! Це точно була остання катка!",
-          "audio": "/audio/voice/enemies/gaming_tilt_spawn.wav"
+          "audio": "/audio/voice/enemies/gaming_tilt_spawn.mp3"
         },
         "defeat": {
           "text": "GG WP... час зробити ковток чаю і посміхнутись.",
-          "audio": "/audio/voice/enemies/gaming_tilt_defeat.wav"
+          "audio": "/audio/voice/enemies/gaming_tilt_defeat.mp3"
         }
       }
     },
@@ -686,18 +933,31 @@
         "Нагадує вчасно тиснути Ctrl+S — збивається швидким кроком"
       ],
       "drops": [
-        { "itemId": "crystal", "chance": 0.65 },
-        { "itemId": "lantern", "chance": 0.12 },
-        { "itemId": "backup_drive", "chance": 0.08 }
+        {
+          "itemId": "crystal",
+          "chance": 0.65
+        },
+        {
+          "itemId": "lantern",
+          "chance": 0.12
+        },
+        {
+          "itemId": "backup_drive",
+          "chance": 0.08
+        },
+        {
+          "itemId": "gift",
+          "chance": 0.4
+        }
       ],
       "voice": {
         "spawn": {
           "text": "Моргнув екран! А ти встиг зберегти чернетку?",
-          "audio": "/audio/voice/enemies/power_flicker_spawn.wav"
+          "audio": "/audio/voice/enemies/power_flicker_spawn.mp3"
         },
         "defeat": {
           "text": "ДБЖ підхопив і все збережено! Молодець!",
-          "audio": "/audio/voice/enemies/power_flicker_defeat.wav"
+          "audio": "/audio/voice/enemies/power_flicker_defeat.mp3"
         }
       }
     }
@@ -724,19 +984,35 @@
         "Можна перервати сильним ударом або Дебаг-Молотом"
       ],
       "drops": [
-        { "itemId": "backup_drive", "chance": 0.35 },
-        { "itemId": "chest_silver", "chance": 0.55 },
-        { "itemId": "crystal", "chance": 0.9 },
-        { "itemId": "root_key", "chance": 0.18 }
+        {
+          "itemId": "backup_drive",
+          "chance": 0.35
+        },
+        {
+          "itemId": "chest_silver",
+          "chance": 0.55
+        },
+        {
+          "itemId": "crystal",
+          "chance": 0.9
+        },
+        {
+          "itemId": "root_key",
+          "chance": 0.18
+        },
+        {
+          "itemId": "gift",
+          "chance": 0.85
+        }
       ],
       "voice": {
         "spawn": {
           "text": "Ти тестував відновлення? Сюрприз — архів порожній!",
-          "audio": "/audio/voice/enemies/broken_backup_spawn.wav"
+          "audio": "/audio/voice/enemies/broken_backup_spawn.mp3"
         },
         "defeat": {
           "text": "Ура, копія таки знайшлася... тепер спи спокійно!",
-          "audio": "/audio/voice/enemies/broken_backup_defeat.wav"
+          "audio": "/audio/voice/enemies/broken_backup_defeat.mp3"
         }
       }
     },
@@ -761,19 +1037,35 @@
         "Ефективно гаситься Антистресом"
       ],
       "drops": [
-        { "itemId": "anti_stress", "chance": 0.65 },
-        { "itemId": "chest_silver", "chance": 0.6 },
-        { "itemId": "crystal", "chance": 0.9 },
-        { "itemId": "ssd", "chance": 0.35 }
+        {
+          "itemId": "anti_stress",
+          "chance": 0.65
+        },
+        {
+          "itemId": "chest_silver",
+          "chance": 0.6
+        },
+        {
+          "itemId": "crystal",
+          "chance": 0.9
+        },
+        {
+          "itemId": "ssd",
+          "chance": 0.35
+        },
+        {
+          "itemId": "gift",
+          "chance": 0.85
+        }
       ],
       "voice": {
         "spawn": {
           "text": "Увага! Всі датчики одночасно загорілись червоним!",
-          "audio": "/audio/voice/enemies/alert_storm_spawn.wav"
+          "audio": "/audio/voice/enemies/alert_storm_spawn.mp3"
         },
         "defeat": {
           "text": "Дашборд знову зелений... яка приємна тиша!",
-          "audio": "/audio/voice/enemies/alert_storm_defeat.wav"
+          "audio": "/audio/voice/enemies/alert_storm_defeat.mp3"
         }
       }
     },
@@ -798,19 +1090,35 @@
         "Лишає теплі сліди кави, що прискорюють бій"
       ],
       "drops": [
-        { "itemId": "hackathon_badge", "chance": 0.3 },
-        { "itemId": "coffee", "chance": 0.75 },
-        { "itemId": "chest_silver", "chance": 0.5 },
-        { "itemId": "crystal", "chance": 0.95 }
+        {
+          "itemId": "hackathon_badge",
+          "chance": 0.3
+        },
+        {
+          "itemId": "coffee",
+          "chance": 0.75
+        },
+        {
+          "itemId": "chest_silver",
+          "chance": 0.5
+        },
+        {
+          "itemId": "crystal",
+          "chance": 0.95
+        },
+        {
+          "itemId": "gift",
+          "chance": 0.85
+        }
       ],
       "voice": {
         "spawn": {
           "text": "До презентації залишилась година! Пишемо швидше!",
-          "audio": "/audio/voice/enemies/hackathon_crunch_spawn.wav"
+          "audio": "/audio/voice/enemies/hackathon_crunch_spawn.mp3"
         },
         "defeat": {
           "text": "Демо зайшло на ура! Забирай заслужений бейдж!",
-          "audio": "/audio/voice/enemies/hackathon_crunch_defeat.wav"
+          "audio": "/audio/voice/enemies/hackathon_crunch_defeat.mp3"
         }
       }
     },
@@ -835,19 +1143,35 @@
         "Відкривається після кожної третьої атаки"
       ],
       "drops": [
-        { "itemId": "chest_gold", "chance": 0.35 },
-        { "itemId": "stack_overflow_book", "chance": 0.5 },
-        { "itemId": "crystal", "chance": 1.0 },
-        { "itemId": "mechanical_switch", "chance": 0.38 }
+        {
+          "itemId": "chest_gold",
+          "chance": 0.35
+        },
+        {
+          "itemId": "stack_overflow_book",
+          "chance": 0.5
+        },
+        {
+          "itemId": "crystal",
+          "chance": 1.0
+        },
+        {
+          "itemId": "mechanical_switch",
+          "chance": 0.38
+        },
+        {
+          "itemId": "gift",
+          "chance": 0.85
+        }
       ],
       "voice": {
         "spawn": {
           "text": "Гарна ідея... але перероби, будь ласка, оцю частину!",
-          "audio": "/audio/voice/enemies/senior_code_review_spawn.wav"
+          "audio": "/audio/voice/enemies/senior_code_review_spawn.mp3"
         },
         "defeat": {
           "text": "Бездоганне рішення. Пишаюсь таким кодом!",
-          "audio": "/audio/voice/enemies/senior_code_review_defeat.wav"
+          "audio": "/audio/voice/enemies/senior_code_review_defeat.mp3"
         }
       }
     },
@@ -872,19 +1196,35 @@
         "Швидко слабшає під ударами Дебаг-Молота"
       ],
       "drops": [
-        { "itemId": "chest_gold", "chance": 0.3 },
-        { "itemId": "health_elixir", "chance": 0.45 },
-        { "itemId": "birthday_cake_slice", "chance": 0.4 },
-        { "itemId": "crystal", "chance": 0.95 }
+        {
+          "itemId": "chest_gold",
+          "chance": 0.3
+        },
+        {
+          "itemId": "health_elixir",
+          "chance": 0.45
+        },
+        {
+          "itemId": "birthday_cake_slice",
+          "chance": 0.4
+        },
+        {
+          "itemId": "crystal",
+          "chance": 0.95
+        },
+        {
+          "itemId": "gift",
+          "chance": 0.85
+        }
       ],
       "voice": {
         "spawn": {
           "text": "Хто натиснув «викласти на прод» у п'ятницю ввечері?!",
-          "audio": "/audio/voice/enemies/prod_incident_spawn.wav"
+          "audio": "/audio/voice/enemies/prod_incident_spawn.mp3"
         },
         "defeat": {
           "text": "Хотфікс спрацював! Повертаємось до святкового торта!",
-          "audio": "/audio/voice/enemies/prod_incident_defeat.wav"
+          "audio": "/audio/voice/enemies/prod_incident_defeat.mp3"
         }
       }
     }
@@ -929,19 +1269,31 @@
         }
       ],
       "drops": [
-        { "itemId": "root_key", "chance": 1.0 },
-        { "itemId": "star", "chance": 1.0 },
-        { "itemId": "chest_gold", "chance": 0.75 },
-        { "itemId": "gift", "chance": 0.45 }
+        {
+          "itemId": "root_key",
+          "chance": 1.0
+        },
+        {
+          "itemId": "star",
+          "chance": 1.0
+        },
+        {
+          "itemId": "chest_gold",
+          "chance": 0.75
+        },
+        {
+          "itemId": "gift",
+          "chance": 1.0
+        }
       ],
       "voice": {
         "spawn": {
           "text": "Тік-так, Максиме! Здача проєкту вже майже на порозі!",
-          "audio": "/audio/voice/enemies/deadline_spawn.wav"
+          "audio": "/audio/voice/enemies/deadline_spawn.mp3"
         },
         "defeat": {
           "text": "Ого... ти встиг раніше терміну! Навіть передихнути час є!",
-          "audio": "/audio/voice/enemies/deadline_defeat.wav"
+          "audio": "/audio/voice/enemies/deadline_defeat.mp3"
         }
       }
     },
@@ -984,19 +1336,35 @@
         }
       ],
       "drops": [
-        { "itemId": "ice_key", "chance": 1.0 },
-        { "itemId": "chest_gold", "chance": 1.0 },
-        { "itemId": "star", "chance": 0.85 },
-        { "itemId": "backup_drive", "chance": 0.55 }
+        {
+          "itemId": "ice_key",
+          "chance": 1.0
+        },
+        {
+          "itemId": "chest_gold",
+          "chance": 1.0
+        },
+        {
+          "itemId": "star",
+          "chance": 0.85
+        },
+        {
+          "itemId": "backup_drive",
+          "chance": 0.55
+        },
+        {
+          "itemId": "gift",
+          "chance": 1.0
+        }
       ],
       "voice": {
         "spawn": {
           "text": "Мені десять років, жодного тесту — і спробуй мене розібрати!",
-          "audio": "/audio/voice/enemies/legacy_monolith_spawn.wav"
+          "audio": "/audio/voice/enemies/legacy_monolith_spawn.mp3"
         },
         "defeat": {
           "text": "Модулі розкладені акуратно... тепер я справді чиста архітектура!",
-          "audio": "/audio/voice/enemies/legacy_monolith_defeat.wav"
+          "audio": "/audio/voice/enemies/legacy_monolith_defeat.mp3"
         }
       }
     },
@@ -1039,19 +1407,35 @@
         }
       ],
       "drops": [
-        { "itemId": "frost_board", "chance": 0.8 },
-        { "itemId": "star", "chance": 1.0 },
-        { "itemId": "chest_gold", "chance": 0.8 },
-        { "itemId": "hackathon_badge", "chance": 0.45 }
+        {
+          "itemId": "frost_board",
+          "chance": 0.8
+        },
+        {
+          "itemId": "star",
+          "chance": 1.0
+        },
+        {
+          "itemId": "chest_gold",
+          "chance": 0.8
+        },
+        {
+          "itemId": "hackathon_badge",
+          "chance": 0.45
+        },
+        {
+          "itemId": "gift",
+          "chance": 1.0
+        }
       ],
       "voice": {
         "spawn": {
           "text": "Втрачено зв'язок... жарт! Спробуй наздогнати мене на кризі!",
-          "audio": "/audio/voice/enemies/frost_tilt_engine_spawn.wav"
+          "audio": "/audio/voice/enemies/frost_tilt_engine_spawn.mp3"
         },
         "defeat": {
           "text": "Пінг нуль! Ідеальний матч — перемога твоя!",
-          "audio": "/audio/voice/enemies/frost_tilt_engine_defeat.wav"
+          "audio": "/audio/voice/enemies/frost_tilt_engine_defeat.mp3"
         }
       }
     },
@@ -1105,19 +1489,31 @@
         }
       ],
       "drops": [
-        { "itemId": "chest_festive", "chance": 1.0 },
-        { "itemId": "golden_keyboard", "chance": 1.0 },
-        { "itemId": "peace_amulet", "chance": 1.0 },
-        { "itemId": "gift", "chance": 1.0 }
+        {
+          "itemId": "chest_festive",
+          "chance": 1.0
+        },
+        {
+          "itemId": "golden_keyboard",
+          "chance": 1.0
+        },
+        {
+          "itemId": "peace_amulet",
+          "chance": 1.0
+        },
+        {
+          "itemId": "gift",
+          "chance": 1.0
+        }
       ],
       "voice": {
         "spawn": {
           "text": "Вітаю у Крижаній Фортеці, Максиме! Подивимось, як ти впораєшся із Сесією!",
-          "audio": "/audio/voice/enemies/session_spawn.wav"
+          "audio": "/audio/voice/enemies/session_spawn.mp3"
         },
         "defeat": {
           "text": "Сесію закрито на відмінно! Вільний шлях до Святкової Галявини — з Днем народження!",
-          "audio": "/audio/voice/enemies/session_defeat.wav"
+          "audio": "/audio/voice/enemies/session_defeat.mp3"
         }
       }
     }

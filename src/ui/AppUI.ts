@@ -460,13 +460,25 @@ export class AppUI {
         }
       `;
     } else if (this.panel === 'wishes') {
-      title = `Книга побажань (${this.session.collection.getCollectedCount()}/${this.session.collection.getTotalCount()})`;
+      const wishCount = this.session.collection.getCollectedCount();
+      const wishTotal = this.session.collection.getTotalCount();
+      const remaining = Math.max(0, wishTotal - wishCount);
+      const giftPack = this.session.inventory.getCount('gift');
+      title = `Книга побажань (${wishCount}/${wishTotal})`;
       const filtered = this.session.collection.getCollectedWishes({ category: this.wishFilter });
       const cats: Array<[WishCategory | 'all', string]> = [
         ['all', 'Усі категорії'],
         ...(Object.entries(WISH_CATEGORY_LABELS).map(([k, v]) => [k, v.replace(/^\S+\s/, '')]) as Array<[WishCategory, string]>),
       ];
       body = `
+        ${
+          remaining > 0
+            ? `<div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px;padding-bottom:10px;border-bottom:1px solid var(--line)">
+                <span class="list-row-meta">${giftPack > 0 ? `У рюкзаку подарунків: <b style="color:var(--text)">${giftPack}</b>` : `Залишилось відкрити: <b style="color:var(--text)">${remaining}</b>`}</span>
+                <button class="btn btn-primary btn-sm" id="btn-open-next-wish">${giftPack > 0 ? 'Відкрити подарунок' : 'Святкова скринька'}</button>
+              </div>`
+            : ''
+        }
         <select class="filter-select" id="wish-filter-select" aria-label="Категорія побажань">
           ${cats.map(([k, lbl]) => `<option value="${k}" ${this.wishFilter === k ? 'selected' : ''}>${lbl}</option>`).join('')}
         </select>
@@ -606,6 +618,31 @@ export class AppUI {
       this.wishFilter = ((e.target as HTMLSelectElement).value as WishCategory | 'all') ?? 'all';
       this.renderModal();
     });
+    this.modalEl.querySelector('#btn-open-next-wish')?.addEventListener('click', () => {
+      if (this.session.inventory.has('gift')) {
+        this.session.inventory.remove('gift', 1);
+      }
+      const wish = this.session.collection.unlockNextWish(
+        this.session.state.currentZone,
+        (url) => this.session.audio.hasVoice(url),
+      );
+      if (!wish) {
+        this.pushToast('Усі 220 побажань уже відкрито! ✨', 'success');
+        this.renderModal();
+        return;
+      }
+      this.session.state.stats.giftsOpened += 1;
+      const doneQuests = this.session.quests.recordEvent({ type: 'collect', target: 'gift', amount: 1 });
+      if (doneQuests.length > 0) {
+        doneQuests.forEach((dq) => this.pushToast(`Квест виконано: ${dq.title}!`, 'success'));
+      }
+      this.session.audio.unlock();
+      this.session.audio.playSfx('gift');
+      this.session.audio.playVoice(wish.audio, wish.text);
+      this.session.persist();
+      EventBus.emit('wish:opened', { wishId: wish.id, isNew: true });
+      EventBus.emit('hud:update');
+    });
     this.modalEl.querySelectorAll('[data-play]').forEach((btn) => {
       btn.addEventListener('click', () =>
         this.session.audio.playVoice(btn.getAttribute('data-play') ?? '', btn.getAttribute('data-text') ?? ''),
@@ -646,7 +683,7 @@ export class AppUI {
       this.session.audio.setSettings(this.session.state.settings);
       this.session.audio.unlock();
       this.session.audio.playSfx('quest');
-      this.session.audio.playVoice('/audio/voice/story/ending_greeting.wav', 'З Днем народження, Максиме!');
+      this.session.audio.playVoice('/audio/voice/story/ending_greeting.mp3', 'З Днем народження, Максиме!');
       this.session.persist();
       this.pushToast('М’який тест звуку й голосу Supertonic-3 запущено!', 'warm');
       this.renderHud();

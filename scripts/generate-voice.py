@@ -114,18 +114,20 @@ def normalize_gentle_audio(wav: np.ndarray, target_rms: float = 0.068, max_peak:
 
 
 def write_available_index() -> int:
-    """Write public/audio/voice/available.json listing every actually generated WAV file.
-    AudioSystem loads this once and NEVER requests missing WAVs (zero Firefox text/html errors!).
+    """Write public/audio/voice/available.json listing every actually generated audio file.
+    AudioSystem loads this once and NEVER requests missing files (zero Firefox text/html errors!).
     """
     available: list[str] = []
-    for p in sorted(VOICE_DIR.rglob("*.wav")):
-        if p.stat().st_size > 1000:
-            rel = "/" + p.relative_to(PUBLIC_DIR).as_posix()
-            available.append(rel)
+    for ext in ("*.mp3", "*.wav"):
+        for p in sorted(VOICE_DIR.rglob(ext)):
+            if p.stat().st_size > 1000:
+                rel = "/" + p.relative_to(PUBLIC_DIR).as_posix()
+                available.append(rel)
+    available = sorted(set(available))
     out = VOICE_DIR / "available.json"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(available, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"Updated {out} with {len(available)} existing WAV files.")
+    print(f"Updated {out} with {len(available)} existing voice files.")
     return len(available)
 
 
@@ -258,6 +260,7 @@ def main() -> None:
     parser.add_argument("--force", action="store_true")
     parser.add_argument("--limit", type=int, default=0)
     parser.add_argument("--steps", type=int, default=8, help="Higher steps = cleaner Ukrainian prosody")
+    parser.add_argument("--no-index", action="store_true", help="Skip writing available.json (safe for parallel workers)")
     args = parser.parse_args()
 
     if args.index_only:
@@ -301,11 +304,14 @@ def main() -> None:
         soft = normalize_gentle_audio(wav_data)
         sf.write(str(j.output_path), soft, sr, subtype="PCM_16", format="WAV")
         print(f"[{i}/{len(pending)}] ({j.voice}, {float(dur[0]):.1f}s) -> {j.output_path.name}", flush=True)
-        if i % 20 == 0:
+        if not args.no_index and i % 20 == 0:
             write_available_index()
             gc.collect()
+        elif i % 20 == 0:
+            gc.collect()
 
-    write_available_index()
+    if not args.no_index:
+        write_available_index()
     print("DONE.")
 
 
