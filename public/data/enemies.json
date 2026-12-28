@@ -1,0 +1,1125 @@
+{
+  "version": "1.0.0",
+  "enemies": [
+    {
+      "id": "procrastination",
+      "name": "Прокрастинація",
+      "nameEn": "Procrastination",
+      "tier": "normal",
+      "zone": "snowy_forest",
+      "sprite": "/assets/enemies/procrastination.png",
+      "hp": 55,
+      "attack": 8,
+      "defense": 2,
+      "speed": 72,
+      "xp": 30,
+      "aggroRadius": 180,
+      "attackRange": 42,
+      "cooldownMs": 1900,
+      "abilities": [
+        "Шепоче «ще п'ять хвилин» — коротко сповільнює рух",
+        "Відсуває перезарядку активної дії на 1 секунду"
+      ],
+      "drops": [
+        { "itemId": "coffee", "chance": 0.45 },
+        { "itemId": "crystal", "chance": 0.6 },
+        { "itemId": "anti_stress", "chance": 0.15 }
+      ],
+      "voice": {
+        "spawn": {
+          "text": "Може, почнеш із понеділка? Сніг такий м'який...",
+          "audio": "/audio/voice/enemies/procrastination_spawn.wav"
+        },
+        "defeat": {
+          "text": "Ех, не втримала... добре, берися за справу!",
+          "audio": "/audio/voice/enemies/procrastination_defeat.wav"
+        }
+      }
+    },
+    {
+      "id": "critical_bug",
+      "name": "Критичний Баг",
+      "nameEn": "Critical Bug",
+      "tier": "normal",
+      "zone": "abandoned_camp",
+      "sprite": "/assets/enemies/critical_bug.png",
+      "hp": 75,
+      "attack": 14,
+      "defense": 3,
+      "speed": 108,
+      "xp": 48,
+      "aggroRadius": 220,
+      "attackRange": 44,
+      "cooldownMs": 1450,
+      "abilities": [
+        "Ривок із червоним стек-трейсом",
+        "Уразливий до Дебаг-Молота (+60% шкоди)"
+      ],
+      "drops": [
+        { "itemId": "crystal", "chance": 0.7 },
+        { "itemId": "debug_hammer", "chance": 0.08 },
+        { "itemId": "stack_overflow_book", "chance": 0.18 }
+      ],
+      "voice": {
+        "spawn": {
+          "text": "Несподівана помилка! І звісно, без пояснення!",
+          "audio": "/audio/voice/enemies/critical_bug_spawn.wav"
+        },
+        "defeat": {
+          "text": "Закрив тикет... цього разу тобі пощастило!",
+          "audio": "/audio/voice/enemies/critical_bug_defeat.wav"
+        }
+      }
+    },
+    {
+      "id": "merge_conflict",
+      "name": "Merge Conflict",
+      "nameEn": "Merge Conflict",
+      "tier": "normal",
+      "zone": "abandoned_camp",
+      "sprite": "/assets/enemies/merge_conflict.png",
+      "hp": 80,
+      "attack": 12,
+      "defense": 5,
+      "speed": 84,
+      "xp": 50,
+      "aggroRadius": 200,
+      "attackRange": 48,
+      "cooldownMs": 1700,
+      "abilities": [
+        "Стрілки <<<< HEAD: на мить заплутує напрямок руху",
+        "Щит гілок поглинає перший слабкий удар"
+      ],
+      "drops": [
+        { "itemId": "crystal", "chance": 0.65 },
+        { "itemId": "hotkey_scroll", "chance": 0.25 },
+        { "itemId": "stack_overflow_book", "chance": 0.14 }
+      ],
+      "voice": {
+        "spawn": {
+          "text": "Хто знову правив той самий рядок?!",
+          "audio": "/audio/voice/enemies/merge_conflict_spawn.wav"
+        },
+        "defeat": {
+          "text": "Гаразд, приймаю твою версію коду...",
+          "audio": "/audio/voice/enemies/merge_conflict_defeat.wav"
+        }
+      }
+    },
+    {
+      "id": "code_review",
+      "name": "Код-Рев'ю",
+      "nameEn": "Code Review",
+      "tier": "normal",
+      "zone": "ice_fortress",
+      "sprite": "/assets/enemies/code_review.png",
+      "hp": 85,
+      "attack": 13,
+      "defense": 6,
+      "speed": 88,
+      "xp": 55,
+      "aggroRadius": 230,
+      "attackRange": 96,
+      "cooldownMs": 1800,
+      "abilities": [
+        "Кидає дрібні коментарі «nit: перейменуй змінну»",
+        "Знижує швидкість атаки на 2 секунди"
+      ],
+      "drops": [
+        { "itemId": "crystal", "chance": 0.7 },
+        { "itemId": "coffee", "chance": 0.35 },
+        { "itemId": "anti_stress", "chance": 0.22 }
+      ],
+      "voice": {
+        "spawn": {
+          "text": "Трохи зауважень. Дрібних... штук сорок!",
+          "audio": "/audio/voice/enemies/code_review_spawn.wav"
+        },
+        "defeat": {
+          "text": "LGTM! Апрув і зелена галочка!",
+          "audio": "/audio/voice/enemies/code_review_defeat.wav"
+        }
+      }
+    },
+    {
+      "id": "sleep_deprivation",
+      "name": "Недосип",
+      "nameEn": "Sleep Deprivation",
+      "tier": "normal",
+      "zone": "frozen_lake",
+      "sprite": "/assets/enemies/sleep_deprivation.png",
+      "hp": 68,
+      "attack": 11,
+      "defense": 3,
+      "speed": 82,
+      "xp": 42,
+      "aggroRadius": 200,
+      "attackRange": 52,
+      "cooldownMs": 1750,
+      "abilities": [
+        "Завіса позіхання тимчасово звужує огляд",
+        "Витягує частину витривалості при дотику"
+      ],
+      "drops": [
+        { "itemId": "coffee", "chance": 0.6 },
+        { "itemId": "energy_tea", "chance": 0.4 },
+        { "itemId": "crystal", "chance": 0.5 }
+      ],
+      "voice": {
+        "spawn": {
+          "text": "Ще одну серію чи один коміт... і точно спати.",
+          "audio": "/audio/voice/enemies/sleep_deprivation_spawn.wav"
+        },
+        "defeat": {
+          "text": "Нарешті... вчасно в ліжечко...",
+          "audio": "/audio/voice/enemies/sleep_deprivation_defeat.wav"
+        }
+      }
+    },
+    {
+      "id": "lab_assignment",
+      "name": "Лабораторна Робота",
+      "nameEn": "Lab Assignment",
+      "tier": "normal",
+      "zone": "snowy_forest",
+      "sprite": "/assets/enemies/lab_assignment.png",
+      "hp": 62,
+      "attack": 9,
+      "defense": 4,
+      "speed": 76,
+      "xp": 36,
+      "aggroRadius": 190,
+      "attackRange": 46,
+      "cooldownMs": 1850,
+      "abilities": [
+        "Додає стос підзавдань — тимчасово посилює власний захист",
+        "Повільний кидок методички"
+      ],
+      "drops": [
+        { "itemId": "crystal", "chance": 0.65 },
+        { "itemId": "energy_tea", "chance": 0.35 },
+        { "itemId": "stack_overflow_book", "chance": 0.12 }
+      ],
+      "voice": {
+        "spawn": {
+          "text": "А звіт ти оформив строго за стандартом?",
+          "audio": "/audio/voice/enemies/lab_assignment_spawn.wav"
+        },
+        "defeat": {
+          "text": "Зараховано! Можна ставити галочку в списку.",
+          "audio": "/audio/voice/enemies/lab_assignment_defeat.wav"
+        }
+      }
+    },
+    {
+      "id": "infinite_loop",
+      "name": "Нескінченний Цикл",
+      "nameEn": "Infinite Loop",
+      "tier": "normal",
+      "zone": "frozen_lake",
+      "sprite": "/assets/enemies/infinite_loop.png",
+      "hp": 72,
+      "attack": 11,
+      "defense": 4,
+      "speed": 98,
+      "xp": 46,
+      "aggroRadius": 210,
+      "attackRange": 50,
+      "cooldownMs": 1500,
+      "abilities": [
+        "Обертається вихором while(true) і легенько притягує",
+        "Повторює атаку, якщо не перервати ривком"
+      ],
+      "drops": [
+        { "itemId": "crystal", "chance": 0.65 },
+        { "itemId": "ssd", "chance": 0.16 },
+        { "itemId": "hotkey_scroll", "chance": 0.18 }
+      ],
+      "voice": {
+        "spawn": {
+          "text": "І знову спочатку! І знову! І знову!",
+          "audio": "/audio/voice/enemies/infinite_loop_spawn.wav"
+        },
+        "defeat": {
+          "text": "Нарешті знайшовся мій break...",
+          "audio": "/audio/voice/enemies/infinite_loop_defeat.wav"
+        }
+      }
+    },
+    {
+      "id": "memory_leak",
+      "name": "Витік Пам'яті",
+      "nameEn": "Memory Leak",
+      "tier": "normal",
+      "zone": "abandoned_camp",
+      "sprite": "/assets/enemies/memory_leak.png",
+      "hp": 84,
+      "attack": 10,
+      "defense": 4,
+      "speed": 70,
+      "xp": 48,
+      "aggroRadius": 190,
+      "attackRange": 46,
+      "cooldownMs": 1900,
+      "abilities": [
+        "Повільно набирає вагу, залишаючи калюжі уповільнення",
+        "Невелика регенерація, доки триває бій"
+      ],
+      "drops": [
+        { "itemId": "crystal", "chance": 0.68 },
+        { "itemId": "ssd", "chance": 0.22 },
+        { "itemId": "coffee", "chance": 0.3 }
+      ],
+      "voice": {
+        "spawn": {
+          "text": "Займу ще трішечки оперативки... ой, ще гігабайт!",
+          "audio": "/audio/voice/enemies/memory_leak_spawn.wav"
+        },
+        "defeat": {
+          "text": "Пам'ять очищено. Стало так легко дихати!",
+          "audio": "/audio/voice/enemies/memory_leak_defeat.wav"
+        }
+      }
+    },
+    {
+      "id": "dns_glitch",
+      "name": "Збій DNS",
+      "nameEn": "DNS Glitch",
+      "tier": "normal",
+      "zone": "abandoned_camp",
+      "sprite": "/assets/enemies/dns_glitch.png",
+      "hp": 64,
+      "attack": 12,
+      "defense": 3,
+      "speed": 104,
+      "xp": 44,
+      "aggroRadius": 220,
+      "attackRange": 76,
+      "cooldownMs": 1650,
+      "abilities": [
+        "Короткий телепорт на сусідню адресу",
+        "На мить ховає вказівник напрямку"
+      ],
+      "drops": [
+        { "itemId": "crystal", "chance": 0.6 },
+        { "itemId": "ssd", "chance": 0.18 },
+        { "itemId": "lantern", "chance": 0.08 }
+      ],
+      "voice": {
+        "spawn": {
+          "text": "Куди ти йдеш? Я вже переписав маршрут!",
+          "audio": "/audio/voice/enemies/dns_glitch_spawn.wav"
+        },
+        "defeat": {
+          "text": "Запис оновився... маршрут знайдено.",
+          "audio": "/audio/voice/enemies/dns_glitch_defeat.wav"
+        }
+      }
+    },
+    {
+      "id": "high_ping",
+      "name": "Високий Пінг",
+      "nameEn": "High Ping",
+      "tier": "normal",
+      "zone": "frozen_lake",
+      "sprite": "/assets/enemies/high_ping.png",
+      "hp": 66,
+      "attack": 11,
+      "defense": 3,
+      "speed": 96,
+      "xp": 43,
+      "aggroRadius": 215,
+      "attackRange": 70,
+      "cooldownMs": 1700,
+      "abilities": [
+        "Відкладене відштовхування через 0.4 секунди",
+        "Іноді «перестрибує» по кризі на кілька кроків"
+      ],
+      "drops": [
+        { "itemId": "crystal", "chance": 0.6 },
+        { "itemId": "ssd", "chance": 0.25 },
+        { "itemId": "anti_stress", "chance": 0.16 }
+      ],
+      "voice": {
+        "spawn": {
+          "text": "Тримаю стабільні триста мілісекунд спеціально для тебе!",
+          "audio": "/audio/voice/enemies/high_ping_spawn.wav"
+        },
+        "defeat": {
+          "text": "Ой, сигнал пішов миттєво... падаю!",
+          "audio": "/audio/voice/enemies/high_ping_defeat.wav"
+        }
+      }
+    },
+    {
+      "id": "packet_loss",
+      "name": "Втрата Пакетів",
+      "nameEn": "Packet Loss",
+      "tier": "normal",
+      "zone": "frozen_lake",
+      "sprite": "/assets/enemies/packet_loss.png",
+      "hp": 60,
+      "attack": 10,
+      "defense": 2,
+      "speed": 102,
+      "xp": 41,
+      "aggroRadius": 205,
+      "attackRange": 62,
+      "cooldownMs": 1600,
+      "abilities": [
+        "Шанс 15% «загубити» слабкий удар",
+        "Спалахує пунктирним силуетом перед атакою"
+      ],
+      "drops": [
+        { "itemId": "crystal", "chance": 0.58 },
+        { "itemId": "energy_tea", "chance": 0.28 },
+        { "itemId": "mechanical_switch", "chance": 0.14 }
+      ],
+      "voice": {
+        "spawn": {
+          "text": "Половина твоїх ударів десь дорогою загубилась!",
+          "audio": "/audio/voice/enemies/packet_loss_spawn.wav"
+        },
+        "defeat": {
+          "text": "З'єднання стабілізувалось... здаюсь!",
+          "audio": "/audio/voice/enemies/packet_loss_defeat.wav"
+        }
+      }
+    },
+    {
+      "id": "flaky_test",
+      "name": "Нестабільний Тест",
+      "nameEn": "Flaky Test",
+      "tier": "normal",
+      "zone": "ice_fortress",
+      "sprite": "/assets/enemies/flaky_test.png",
+      "hp": 78,
+      "attack": 13,
+      "defense": 4,
+      "speed": 94,
+      "xp": 52,
+      "aggroRadius": 215,
+      "attackRange": 54,
+      "cooldownMs": 1550,
+      "abilities": [
+        "Змінює ауру із зеленої на червону",
+        "Отримує підвищену шкоду під час червоної фази"
+      ],
+      "drops": [
+        { "itemId": "crystal", "chance": 0.68 },
+        { "itemId": "anti_stress", "chance": 0.22 },
+        { "itemId": "stack_overflow_book", "chance": 0.15 }
+      ],
+      "voice": {
+        "spawn": {
+          "text": "Локально все зелене! А тут — сюрприз!",
+          "audio": "/audio/voice/enemies/flaky_test_spawn.wav"
+        },
+        "defeat": {
+          "text": "Прогін стабільний... нарешті чесно пройшов!",
+          "audio": "/audio/voice/enemies/flaky_test_defeat.wav"
+        }
+      }
+    },
+    {
+      "id": "scope_creep",
+      "name": "Розповзання Вимог",
+      "nameEn": "Scope Creep",
+      "tier": "normal",
+      "zone": "snowy_forest",
+      "sprite": "/assets/enemies/scope_creep.png",
+      "hp": 70,
+      "attack": 10,
+      "defense": 3,
+      "speed": 74,
+      "xp": 40,
+      "aggroRadius": 190,
+      "attackRange": 48,
+      "cooldownMs": 1950,
+      "abilities": [
+        "Дописує «і ще одну маленьку фічу», додаючи собі щит",
+        "Кожні 8 секунд трохи росте в розмірі"
+      ],
+      "drops": [
+        { "itemId": "crystal", "chance": 0.6 },
+        { "itemId": "hotkey_scroll", "chance": 0.18 },
+        { "itemId": "coffee", "chance": 0.3 }
+      ],
+      "voice": {
+        "spawn": {
+          "text": "Слухай, а давай ще темну тему і штучний інтелект?",
+          "audio": "/audio/voice/enemies/scope_creep_spawn.wav"
+        },
+        "defeat": {
+          "text": "Добре-добре, запишемо це у другу версію...",
+          "audio": "/audio/voice/enemies/scope_creep_defeat.wav"
+        }
+      }
+    },
+    {
+      "id": "legacy_spaghetti",
+      "name": "Легасі-Спагетті",
+      "nameEn": "Legacy Spaghetti",
+      "tier": "normal",
+      "zone": "abandoned_camp",
+      "sprite": "/assets/enemies/legacy_spaghetti.png",
+      "hp": 88,
+      "attack": 12,
+      "defense": 5,
+      "speed": 68,
+      "xp": 54,
+      "aggroRadius": 185,
+      "attackRange": 56,
+      "cooldownMs": 1850,
+      "abilities": [
+        "Заплутані нитки коду уповільнюють крок",
+        "При поразці залишає маленький запас кристалів"
+      ],
+      "drops": [
+        { "itemId": "crystal", "chance": 0.72 },
+        { "itemId": "debug_hammer", "chance": 0.06 },
+        { "itemId": "stack_overflow_book", "chance": 0.2 }
+      ],
+      "voice": {
+        "spawn": {
+          "text": "Ніхто не знає, як я працюю — тож не рухайся!",
+          "audio": "/audio/voice/enemies/legacy_spaghetti_spawn.wav"
+        },
+        "defeat": {
+          "text": "Розплутав... навіть читабельним стало!",
+          "audio": "/audio/voice/enemies/legacy_spaghetti_defeat.wav"
+        }
+      }
+    },
+    {
+      "id": "syntax_error",
+      "name": "Синтаксична Помилка",
+      "nameEn": "Syntax Error",
+      "tier": "normal",
+      "zone": "snowy_forest",
+      "sprite": "/assets/enemies/syntax_error.png",
+      "hp": 42,
+      "attack": 9,
+      "defense": 1,
+      "speed": 112,
+      "xp": 26,
+      "aggroRadius": 185,
+      "attackRange": 38,
+      "cooldownMs": 1250,
+      "abilities": [
+        "Швидкий укус загубленої крапки з комою",
+        "Дуже вразлива до Дебаг-Молота"
+      ],
+      "drops": [
+        { "itemId": "crystal", "chance": 0.55 },
+        { "itemId": "coffee", "chance": 0.28 },
+        { "itemId": "warm_scarf", "chance": 0.07 }
+      ],
+      "voice": {
+        "spawn": {
+          "text": "А ти точно поставив крапку з комою в кінці?!",
+          "audio": "/audio/voice/enemies/syntax_error_spawn.wav"
+        },
+        "defeat": {
+          "text": "Ой, підкреслило червоним... зникаю!",
+          "audio": "/audio/voice/enemies/syntax_error_defeat.wav"
+        }
+      }
+    },
+    {
+      "id": "cache_miss",
+      "name": "Промах Кешу",
+      "nameEn": "Cache Miss",
+      "tier": "normal",
+      "zone": "ice_fortress",
+      "sprite": "/assets/enemies/cache_miss.png",
+      "hp": 74,
+      "attack": 12,
+      "defense": 4,
+      "speed": 90,
+      "xp": 50,
+      "aggroRadius": 210,
+      "attackRange": 68,
+      "cooldownMs": 1750,
+      "abilities": [
+        "Трохи сповільнює перезарядку найближчого предмета",
+        "Відскакує назад після влучання"
+      ],
+      "drops": [
+        { "itemId": "crystal", "chance": 0.65 },
+        { "itemId": "ssd", "chance": 0.24 },
+        { "itemId": "hotkey_scroll", "chance": 0.2 }
+      ],
+      "voice": {
+        "spawn": {
+          "text": "Доведеться перерахувати все заново!",
+          "audio": "/audio/voice/enemies/cache_miss_spawn.wav"
+        },
+        "defeat": {
+          "text": "Теплий кеш! Тепер усе літає!",
+          "audio": "/audio/voice/enemies/cache_miss_defeat.wav"
+        }
+      }
+    },
+    {
+      "id": "typo_gremlin",
+      "name": "Гремлін Опечаток",
+      "nameEn": "Typo Gremlin",
+      "tier": "normal",
+      "zone": "birthday_clearing",
+      "sprite": "/assets/enemies/typo_gremlin.png",
+      "hp": 46,
+      "attack": 7,
+      "defense": 2,
+      "speed": 106,
+      "xp": 28,
+      "aggroRadius": 170,
+      "attackRange": 40,
+      "cooldownMs": 1350,
+      "abilities": [
+        "Безневинний витівник: підміняє одну літеру у сніговому написі",
+        "Тікає на крок після кожного ляпасу"
+      ],
+      "drops": [
+        { "itemId": "crystal", "chance": 0.6 },
+        { "itemId": "energy_tea", "chance": 0.35 },
+        { "itemId": "birthday_cake_slice", "chance": 0.12 }
+      ],
+      "voice": {
+        "spawn": {
+          "text": "З Днем народження, Максіме... ой, Максиме!",
+          "audio": "/audio/voice/enemies/typo_gremlin_spawn.wav"
+        },
+        "defeat": {
+          "text": "Виправлено! Свято триває без опечаток!",
+          "audio": "/audio/voice/enemies/typo_gremlin_defeat.wav"
+        }
+      }
+    },
+    {
+      "id": "notification_spam",
+      "name": "Потік Сповіщень",
+      "nameEn": "Notification Spam",
+      "tier": "normal",
+      "zone": "snowy_forest",
+      "sprite": "/assets/enemies/notification_spam.png",
+      "hp": 52,
+      "attack": 8,
+      "defense": 2,
+      "speed": 100,
+      "xp": 32,
+      "aggroRadius": 215,
+      "attackRange": 80,
+      "cooldownMs": 1400,
+      "abilities": [
+        "Дзеленчання «дзінь-дзінь» коротко відволікає героя",
+        "Послаблюється предметом Антистрес"
+      ],
+      "drops": [
+        { "itemId": "anti_stress", "chance": 0.34 },
+        { "itemId": "crystal", "chance": 0.55 },
+        { "itemId": "coffee", "chance": 0.25 }
+      ],
+      "voice": {
+        "spawn": {
+          "text": "У вас сорок сім непрочитаних повідомлень у робочому чаті!",
+          "audio": "/audio/voice/enemies/notification_spam_spawn.wav"
+        },
+        "defeat": {
+          "text": "Режим «Не турбувати» увімкнено... тиша!",
+          "audio": "/audio/voice/enemies/notification_spam_defeat.wav"
+        }
+      }
+    },
+    {
+      "id": "gaming_tilt",
+      "name": "Ігровий Тільт",
+      "nameEn": "Gaming Tilt",
+      "tier": "normal",
+      "zone": "birthday_clearing",
+      "sprite": "/assets/enemies/gaming_tilt.png",
+      "hp": 65,
+      "attack": 13,
+      "defense": 2,
+      "speed": 110,
+      "xp": 42,
+      "aggroRadius": 200,
+      "attackRange": 46,
+      "cooldownMs": 1350,
+      "abilities": [
+        "Поривчастий ривок «ще одну катку на перемогу»",
+        "Втрачає рівновагу після власного промаху"
+      ],
+      "drops": [
+        { "itemId": "anti_stress", "chance": 0.4 },
+        { "itemId": "energy_tea", "chance": 0.32 },
+        { "itemId": "birthday_cake_slice", "chance": 0.14 }
+      ],
+      "voice": {
+        "spawn": {
+          "text": "Ну як так?! Це точно була остання катка!",
+          "audio": "/audio/voice/enemies/gaming_tilt_spawn.wav"
+        },
+        "defeat": {
+          "text": "GG WP... час зробити ковток чаю і посміхнутись.",
+          "audio": "/audio/voice/enemies/gaming_tilt_defeat.wav"
+        }
+      }
+    },
+    {
+      "id": "power_flicker",
+      "name": "Блим Живлення",
+      "nameEn": "Power Flicker",
+      "tier": "normal",
+      "zone": "ice_fortress",
+      "sprite": "/assets/enemies/power_flicker.png",
+      "hp": 72,
+      "attack": 12,
+      "defense": 4,
+      "speed": 96,
+      "xp": 49,
+      "aggroRadius": 210,
+      "attackRange": 74,
+      "cooldownMs": 1700,
+      "abilities": [
+        "Коротке мерехтіння монітора в комп'ютерному класі",
+        "Нагадує вчасно тиснути Ctrl+S — збивається швидким кроком"
+      ],
+      "drops": [
+        { "itemId": "crystal", "chance": 0.65 },
+        { "itemId": "lantern", "chance": 0.12 },
+        { "itemId": "backup_drive", "chance": 0.08 }
+      ],
+      "voice": {
+        "spawn": {
+          "text": "Моргнув екран! А ти встиг зберегти чернетку?",
+          "audio": "/audio/voice/enemies/power_flicker_spawn.wav"
+        },
+        "defeat": {
+          "text": "ДБЖ підхопив і все збережено! Молодець!",
+          "audio": "/audio/voice/enemies/power_flicker_defeat.wav"
+        }
+      }
+    }
+  ],
+  "elites": [
+    {
+      "id": "broken_backup",
+      "name": "Зламаний Бекап",
+      "nameEn": "Broken Backup",
+      "tier": "elite",
+      "zone": "abandoned_camp",
+      "sprite": "/assets/enemies/broken_backup.png",
+      "hp": 190,
+      "attack": 20,
+      "defense": 8,
+      "speed": 82,
+      "xp": 130,
+      "aggroRadius": 260,
+      "attackRange": 62,
+      "cooldownMs": 1700,
+      "abilities": [
+        "Раз за бій намагається відновити 25% HP із битого архіву",
+        "Хвиля «Checksum Error» відкидає назад",
+        "Можна перервати сильним ударом або Дебаг-Молотом"
+      ],
+      "drops": [
+        { "itemId": "backup_drive", "chance": 0.35 },
+        { "itemId": "chest_silver", "chance": 0.55 },
+        { "itemId": "crystal", "chance": 0.9 },
+        { "itemId": "root_key", "chance": 0.18 }
+      ],
+      "voice": {
+        "spawn": {
+          "text": "Ти тестував відновлення? Сюрприз — архів порожній!",
+          "audio": "/audio/voice/enemies/broken_backup_spawn.wav"
+        },
+        "defeat": {
+          "text": "Ура, копія таки знайшлася... тепер спи спокійно!",
+          "audio": "/audio/voice/enemies/broken_backup_defeat.wav"
+        }
+      }
+    },
+    {
+      "id": "alert_storm",
+      "name": "Шторм Алертів",
+      "nameEn": "Alert Storm",
+      "tier": "elite",
+      "zone": "abandoned_camp",
+      "sprite": "/assets/enemies/alert_storm.png",
+      "hp": 175,
+      "attack": 22,
+      "defense": 6,
+      "speed": 102,
+      "xp": 135,
+      "aggroRadius": 280,
+      "attackRange": 110,
+      "cooldownMs": 1450,
+      "abilities": [
+        "Серія кілець моніторингу по снігу",
+        "Коротко прискорюється, коли HP падає нижче 40%",
+        "Ефективно гаситься Антистресом"
+      ],
+      "drops": [
+        { "itemId": "anti_stress", "chance": 0.65 },
+        { "itemId": "chest_silver", "chance": 0.6 },
+        { "itemId": "crystal", "chance": 0.9 },
+        { "itemId": "ssd", "chance": 0.35 }
+      ],
+      "voice": {
+        "spawn": {
+          "text": "Увага! Всі датчики одночасно загорілись червоним!",
+          "audio": "/audio/voice/enemies/alert_storm_spawn.wav"
+        },
+        "defeat": {
+          "text": "Дашборд знову зелений... яка приємна тиша!",
+          "audio": "/audio/voice/enemies/alert_storm_defeat.wav"
+        }
+      }
+    },
+    {
+      "id": "hackathon_crunch",
+      "name": "Хакатонний Кранч",
+      "nameEn": "Hackathon Crunch",
+      "tier": "elite",
+      "zone": "frozen_lake",
+      "sprite": "/assets/enemies/hackathon_crunch.png",
+      "hp": 185,
+      "attack": 21,
+      "defense": 7,
+      "speed": 112,
+      "xp": 145,
+      "aggroRadius": 270,
+      "attackRange": 66,
+      "cooldownMs": 1350,
+      "abilities": [
+        "Вибух нічного ентузіазму — серія швидких випадів",
+        "Тимчасовий щит «Останній пуш до демо»",
+        "Лишає теплі сліди кави, що прискорюють бій"
+      ],
+      "drops": [
+        { "itemId": "hackathon_badge", "chance": 0.3 },
+        { "itemId": "coffee", "chance": 0.75 },
+        { "itemId": "chest_silver", "chance": 0.5 },
+        { "itemId": "crystal", "chance": 0.95 }
+      ],
+      "voice": {
+        "spawn": {
+          "text": "До презентації залишилась година! Пишемо швидше!",
+          "audio": "/audio/voice/enemies/hackathon_crunch_spawn.wav"
+        },
+        "defeat": {
+          "text": "Демо зайшло на ура! Забирай заслужений бейдж!",
+          "audio": "/audio/voice/enemies/hackathon_crunch_defeat.wav"
+        }
+      }
+    },
+    {
+      "id": "senior_code_review",
+      "name": "Суворе Рев'ю",
+      "nameEn": "Strict Code Review",
+      "tier": "elite",
+      "zone": "ice_fortress",
+      "sprite": "/assets/enemies/senior_code_review.png",
+      "hp": 210,
+      "attack": 23,
+      "defense": 10,
+      "speed": 90,
+      "xp": 160,
+      "aggroRadius": 275,
+      "attackRange": 105,
+      "cooldownMs": 1600,
+      "abilities": [
+        "Ставить крижаний бар'єр «Changes Requested»",
+        "Кидає віяло зауважень щодо архітектури",
+        "Відкривається після кожної третьої атаки"
+      ],
+      "drops": [
+        { "itemId": "chest_gold", "chance": 0.35 },
+        { "itemId": "stack_overflow_book", "chance": 0.5 },
+        { "itemId": "crystal", "chance": 1.0 },
+        { "itemId": "mechanical_switch", "chance": 0.38 }
+      ],
+      "voice": {
+        "spawn": {
+          "text": "Гарна ідея... але перероби, будь ласка, оцю частину!",
+          "audio": "/audio/voice/enemies/senior_code_review_spawn.wav"
+        },
+        "defeat": {
+          "text": "Бездоганне рішення. Пишаюсь таким кодом!",
+          "audio": "/audio/voice/enemies/senior_code_review_defeat.wav"
+        }
+      }
+    },
+    {
+      "id": "prod_incident",
+      "name": "Прод-Інцидент",
+      "nameEn": "Production Incident",
+      "tier": "elite",
+      "zone": "birthday_clearing",
+      "sprite": "/assets/enemies/prod_incident.png",
+      "hp": 195,
+      "attack": 22,
+      "defense": 8,
+      "speed": 96,
+      "xp": 150,
+      "aggroRadius": 265,
+      "attackRange": 88,
+      "cooldownMs": 1550,
+      "abilities": [
+        "П'ятничний деплой: викликає 1 дрібного Критичного Бага",
+        "Стрибає на місце найбільшого шуму",
+        "Швидко слабшає під ударами Дебаг-Молота"
+      ],
+      "drops": [
+        { "itemId": "chest_gold", "chance": 0.3 },
+        { "itemId": "health_elixir", "chance": 0.45 },
+        { "itemId": "birthday_cake_slice", "chance": 0.4 },
+        { "itemId": "crystal", "chance": 0.95 }
+      ],
+      "voice": {
+        "spawn": {
+          "text": "Хто натиснув «викласти на прод» у п'ятницю ввечері?!",
+          "audio": "/audio/voice/enemies/prod_incident_spawn.wav"
+        },
+        "defeat": {
+          "text": "Хотфікс спрацював! Повертаємось до святкового торта!",
+          "audio": "/audio/voice/enemies/prod_incident_defeat.wav"
+        }
+      }
+    }
+  ],
+  "bosses": [
+    {
+      "id": "deadline",
+      "name": "Дедлайн",
+      "nameEn": "Deadline",
+      "tier": "boss",
+      "zone": "snowy_forest",
+      "sprite": "/assets/bosses/deadline.png",
+      "hp": 420,
+      "attack": 26,
+      "defense": 10,
+      "speed": 94,
+      "xp": 340,
+      "aggroRadius": 360,
+      "attackRange": 115,
+      "cooldownMs": 1600,
+      "abilities": [
+        "Цокання годинника — ритмічні ударні хвилі по снігу",
+        "Червона стрілка — швидкий ривок до цілі",
+        "Викликає пару дрібних Прокрастинацій"
+      ],
+      "phases": [
+        {
+          "name": "Ще встигну!",
+          "hpThreshold": 1.0,
+          "mechanics": [
+            "Розмірені ударні кільця годинника",
+            "Короткий ривок із помітним попередженням"
+          ]
+        },
+        {
+          "name": "Останні 5 хвилин!",
+          "hpThreshold": 0.5,
+          "mechanics": [
+            "Подвійне прискорення ритму хвиль",
+            "Викликає Прокрастинацію та кидає сторінки календаря"
+          ]
+        }
+      ],
+      "drops": [
+        { "itemId": "root_key", "chance": 1.0 },
+        { "itemId": "star", "chance": 1.0 },
+        { "itemId": "chest_gold", "chance": 0.75 },
+        { "itemId": "gift", "chance": 0.45 }
+      ],
+      "voice": {
+        "spawn": {
+          "text": "Тік-так, Максиме! Здача проєкту вже майже на порозі!",
+          "audio": "/audio/voice/enemies/deadline_spawn.wav"
+        },
+        "defeat": {
+          "text": "Ого... ти встиг раніше терміну! Навіть передихнути час є!",
+          "audio": "/audio/voice/enemies/deadline_defeat.wav"
+        }
+      }
+    },
+    {
+      "id": "legacy_monolith",
+      "name": "Легасі-Моноліт",
+      "nameEn": "Legacy Monolith",
+      "tier": "boss",
+      "zone": "abandoned_camp",
+      "sprite": "/assets/bosses/legacy_monolith.png",
+      "hp": 520,
+      "attack": 30,
+      "defense": 14,
+      "speed": 78,
+      "xp": 420,
+      "aggroRadius": 380,
+      "attackRange": 120,
+      "cooldownMs": 1800,
+      "abilities": [
+        "Залізні хвилі старого коду по підлозі",
+        "Хвиля «Без документації» сповільнює рух",
+        "Вразливий до Дебаг-Молота під час паузи"
+      ],
+      "phases": [
+        {
+          "name": "Стіна коду без документації",
+          "hpThreshold": 1.0,
+          "mechanics": [
+            "Повільні, але потужні хвилі землетрусу",
+            "Періодично створює нитки Легасі-Спагетті"
+          ]
+        },
+        {
+          "name": "Не чіпай, бо працює!",
+          "hpThreshold": 0.5,
+          "mechanics": [
+            "Тимчасовий щит захисту, що спадає після удару по вразливому ядру",
+            "Прискорює падіння уламків коду та викликає Критичний Баг"
+          ]
+        }
+      ],
+      "drops": [
+        { "itemId": "ice_key", "chance": 1.0 },
+        { "itemId": "chest_gold", "chance": 1.0 },
+        { "itemId": "star", "chance": 0.85 },
+        { "itemId": "backup_drive", "chance": 0.55 }
+      ],
+      "voice": {
+        "spawn": {
+          "text": "Мені десять років, жодного тесту — і спробуй мене розібрати!",
+          "audio": "/audio/voice/enemies/legacy_monolith_spawn.wav"
+        },
+        "defeat": {
+          "text": "Модулі розкладені акуратно... тепер я справді чиста архітектура!",
+          "audio": "/audio/voice/enemies/legacy_monolith_defeat.wav"
+        }
+      }
+    },
+    {
+      "id": "frost_tilt_engine",
+      "name": "Крижаний Лаг",
+      "nameEn": "Frost Lag King",
+      "tier": "boss",
+      "zone": "frozen_lake",
+      "sprite": "/assets/bosses/frost_tilt_engine.png",
+      "hp": 470,
+      "attack": 28,
+      "defense": 11,
+      "speed": 106,
+      "xp": 390,
+      "aggroRadius": 370,
+      "attackRange": 130,
+      "cooldownMs": 1500,
+      "abilities": [
+        "Крижаний ривок із відлунням високого пінгу",
+        "Снігові кола, що тимчасово пригальмовують",
+        "Фантомний клон «Перепідключення»"
+      ],
+      "phases": [
+        {
+          "name": "Стрибки пінгу",
+          "hpThreshold": 1.0,
+          "mechanics": [
+            "Короткі телепорти по колу крижаного озера",
+            "Візерункові постріли крижаних пакетів"
+          ]
+        },
+        {
+          "name": "Перепідключення сервера",
+          "hpThreshold": 0.45,
+          "mechanics": [
+            "З'являється фантомний дублікат — справжній яскравіше світиться",
+            "Швидка серія кілець заморозки перед короткою перервою"
+          ]
+        }
+      ],
+      "drops": [
+        { "itemId": "frost_board", "chance": 0.8 },
+        { "itemId": "star", "chance": 1.0 },
+        { "itemId": "chest_gold", "chance": 0.8 },
+        { "itemId": "hackathon_badge", "chance": 0.45 }
+      ],
+      "voice": {
+        "spawn": {
+          "text": "Втрачено зв'язок... жарт! Спробуй наздогнати мене на кризі!",
+          "audio": "/audio/voice/enemies/frost_tilt_engine_spawn.wav"
+        },
+        "defeat": {
+          "text": "Пінг нуль! Ідеальний матч — перемога твоя!",
+          "audio": "/audio/voice/enemies/frost_tilt_engine_defeat.wav"
+        }
+      }
+    },
+    {
+      "id": "session",
+      "name": "Сесія",
+      "nameEn": "Session",
+      "tier": "boss",
+      "zone": "ice_fortress",
+      "sprite": "/assets/bosses/session.png",
+      "hp": 760,
+      "attack": 34,
+      "defense": 15,
+      "speed": 96,
+      "xp": 800,
+      "aggroRadius": 420,
+      "attackRange": 150,
+      "cooldownMs": 1450,
+      "abilities": [
+        "Вихор залікових білетів по всій арені",
+        "Хвиля «Додаткові запитання» змушує тримати ритм ухилянь",
+        "Зміна фаз повністю змінює тактику бою"
+      ],
+      "phases": [
+        {
+          "name": "Лабораторні роботи",
+          "hpThreshold": 1.0,
+          "mechanics": [
+            "Розставляє крижані стоси завдань по арені",
+            "Викликає 1–2 Лабораторні Роботи для підтримки",
+            "Плавні хвилі, щоб розігрітися перед головним"
+          ]
+        },
+        {
+          "name": "Контрольні та екзамени",
+          "hpThreshold": 0.66,
+          "mechanics": [
+            "Серія екзаменаційних білетів по віяловій траєкторії",
+            "Тимчасовий щит «Усна відповідь», що знімається комбо атак",
+            "Прискорена перезарядка хвиль"
+          ]
+        },
+        {
+          "name": "Дедлайни й фінальний проєкт",
+          "hpThreshold": 0.33,
+          "mechanics": [
+            "Комбінований ритм годинникових хвиль і крижаних кіл",
+            "Викликає відлуння Критичного Бага та Код-Рев'ю",
+            "Після потужної атаки відкриває вікно для критичних ударів"
+          ]
+        }
+      ],
+      "drops": [
+        { "itemId": "chest_festive", "chance": 1.0 },
+        { "itemId": "golden_keyboard", "chance": 1.0 },
+        { "itemId": "peace_amulet", "chance": 1.0 },
+        { "itemId": "gift", "chance": 1.0 }
+      ],
+      "voice": {
+        "spawn": {
+          "text": "Вітаю у Крижаній Фортеці, Максиме! Подивимось, як ти впораєшся із Сесією!",
+          "audio": "/audio/voice/enemies/session_spawn.wav"
+        },
+        "defeat": {
+          "text": "Сесію закрито на відмінно! Вільний шлях до Святкової Галявини — з Днем народження!",
+          "audio": "/audio/voice/enemies/session_defeat.wav"
+        }
+      }
+    }
+  ]
+}

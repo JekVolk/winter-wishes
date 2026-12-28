@@ -1,0 +1,23 @@
+# Dependencies & build output
+node_modules/
+dist/
+dist-ssr/
+
+# Raw uncropped sprite source files (final transparent PNGs live in public/assets/*)
+public/assets/raw/
+
+# Temporary audit screenshots & caches
+docs/screenshots/audit/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Env & local IDE/OS files
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

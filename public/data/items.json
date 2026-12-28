@@ -1,0 +1,738 @@
+{
+  "version": "1.0.0",
+  "items": [
+    {
+      "id": "gift",
+      "name": "Подарунок",
+      "nameEn": "Gift",
+      "category": "wish",
+      "rarity": "epic",
+      "icon": "/assets/items/gift.png",
+      "stackable": true,
+      "maxStack": 20,
+      "description": "Святково загорнута коробка з теплою стрічкою. Відкриває одне унікальне незібране побажання для Максима.",
+      "effect": {
+        "type": "unlock_wish",
+        "count": 1,
+        "unique": true,
+        "xpBonus": 50
+      },
+      "dropZones": [
+        "snowy_forest",
+        "frozen_lake",
+        "abandoned_camp",
+        "ice_fortress",
+        "birthday_clearing"
+      ]
+    },
+    {
+      "id": "star",
+      "name": "Зірка",
+      "nameEn": "Star",
+      "category": "key",
+      "rarity": "rare",
+      "icon": "/assets/items/star.png",
+      "stackable": true,
+      "maxStack": 15,
+      "description": "Сяюча зимова зірка, що резонує з прихованими стежками. Відкриває секретні ділянки мапи.",
+      "effect": {
+        "type": "unlock_secret_area",
+        "charges": 1,
+        "revealRadiusBonus": 120
+      },
+      "dropZones": [
+        "snowy_forest",
+        "frozen_lake",
+        "abandoned_camp",
+        "ice_fortress",
+        "birthday_clearing"
+      ]
+    },
+    {
+      "id": "crystal",
+      "name": "Кристал",
+      "nameEn": "Crystal",
+      "category": "collectible",
+      "rarity": "common",
+      "icon": "/assets/items/crystal.png",
+      "stackable": true,
+      "maxStack": 99,
+      "description": "Чистий кристал знань, що іскриться синім світлом. Одразу додає досвід і наближає до нового рівня.",
+      "effect": {
+        "type": "grant_xp",
+        "amount": 35
+      },
+      "dropZones": [
+        "snowy_forest",
+        "frozen_lake",
+        "abandoned_camp",
+        "ice_fortress",
+        "birthday_clearing"
+      ]
+    },
+    {
+      "id": "coffee",
+      "name": "Кава",
+      "nameEn": "Coffee",
+      "category": "consumable",
+      "rarity": "common",
+      "icon": "/assets/items/coffee.png",
+      "stackable": true,
+      "maxStack": 10,
+      "description": "Ароматне гаряче еспресо, що повертає бадьорість серед снігів. Відновлює здоров'я та енергію.",
+      "effect": {
+        "type": "restore",
+        "hp": 35,
+        "energy": 45,
+        "removeDebuffs": [
+          "sleepy"
+        ]
+      },
+      "dropZones": [
+        "snowy_forest",
+        "frozen_lake",
+        "abandoned_camp",
+        "ice_fortress",
+        "birthday_clearing"
+      ]
+    },
+    {
+      "id": "debug_hammer",
+      "name": "Дебаг-Молот",
+      "nameEn": "Debug Hammer",
+      "category": "weapon",
+      "rarity": "rare",
+      "icon": "/assets/items/debug_hammer.png",
+      "stackable": false,
+      "maxStack": 1,
+      "description": "Надійний інструмент будь-якого розробника. Завдає відчутно більше шкоди багам, синтаксичним помилкам та іншим збоям коду.",
+      "effect": {
+        "type": "weapon_bonus",
+        "attackBonus": 10,
+        "bonusDamageMultiplier": 1.6,
+        "targetTags": [
+          "bug",
+          "critical_bug",
+          "syntax_error",
+          "merge_conflict",
+          "flaky_test",
+          "legacy_spaghetti"
+        ]
+      },
+      "dropZones": [
+        "abandoned_camp",
+        "ice_fortress"
+      ]
+    },
+    {
+      "id": "anti_stress",
+      "name": "Антистрес",
+      "nameEn": "Anti-Stress",
+      "category": "buff",
+      "rarity": "uncommon",
+      "icon": "/assets/items/anti_stress.png",
+      "stackable": true,
+      "maxStack": 8,
+      "description": "М'який зимовий антистрес-кубик. На певний час знімає і блокує негативні дебафи та гасить тільт.",
+      "effect": {
+        "type": "debuff_shield",
+        "cleanseAll": true,
+        "immunityDurationMs": 12000,
+        "blockedDebuffs": [
+          "slow",
+          "tilt",
+          "sleepy",
+          "distracted",
+          "jitter",
+          "cooldown_lock"
+        ]
+      },
+      "dropZones": [
+        "snowy_forest",
+        "frozen_lake",
+        "abandoned_camp",
+        "ice_fortress",
+        "birthday_clearing"
+      ]
+    },
+    {
+      "id": "ssd",
+      "name": "SSD-Прискорювач",
+      "nameEn": "SSD",
+      "category": "buff",
+      "rarity": "uncommon",
+      "icon": "/assets/items/ssd.png",
+      "stackable": true,
+      "maxStack": 6,
+      "description": "Швидкісний накопичувач із миттєвим відгуком. Тимчасово прискорює рух і завантаження навичок.",
+      "effect": {
+        "type": "speed_boost",
+        "moveSpeedMultiplier": 1.4,
+        "cooldownReduction": 0.15,
+        "durationMs": 10000
+      },
+      "dropZones": [
+        "frozen_lake",
+        "abandoned_camp",
+        "ice_fortress"
+      ]
+    },
+    {
+      "id": "stack_overflow_book",
+      "name": "Книга Stack Overflow",
+      "nameEn": "Stack Overflow Book",
+      "category": "consumable",
+      "rarity": "rare",
+      "icon": "/assets/items/stack_overflow_book.png",
+      "stackable": true,
+      "maxStack": 5,
+      "description": "Товстий довідник із перевіреними відповідями та зеленими галочками. Дає корисну підказку щодо найближчої цілі або боса.",
+      "effect": {
+        "type": "show_hint",
+        "hintScope": "nearest_objective_or_weakness",
+        "xpBonus": 25
+      },
+      "dropZones": [
+        "snowy_forest",
+        "abandoned_camp",
+        "ice_fortress"
+      ]
+    },
+    {
+      "id": "golden_keyboard",
+      "name": "Золота Клавіатура",
+      "nameEn": "Golden Keyboard",
+      "category": "collectible",
+      "rarity": "legendary",
+      "icon": "/assets/items/golden_keyboard.png",
+      "stackable": false,
+      "maxStack": 1,
+      "description": "Рідкісна механічна реліквія з ідеальним звуком кліків. Символ майстерності та прикраса святкової колекції Максима.",
+      "effect": {
+        "type": "passive_bonus",
+        "attackBonus": 6,
+        "critChanceBonus": 0.08,
+        "xpMultiplier": 1.15
+      },
+      "dropZones": [
+        "ice_fortress",
+        "birthday_clearing"
+      ]
+    },
+    {
+      "id": "peace_amulet",
+      "name": "Амулет Миру",
+      "nameEn": "Peace Amulet",
+      "category": "blessing",
+      "rarity": "mythic",
+      "icon": "/assets/items/peace_amulet.png",
+      "stackable": false,
+      "maxStack": 1,
+      "description": "Тихе, світле благословення, створене з найщирішого побажання. Зменшує вхідну шкоду та огортає спокійною теплою аурою.",
+      "effect": {
+        "type": "protective_aura",
+        "damageReduction": 0.25,
+        "calmAuraRadius": 140,
+        "enemyAttackReduction": 0.1,
+        "hpRegenPerSec": 1
+      },
+      "dropZones": [
+        "birthday_clearing"
+      ]
+    },
+    {
+      "id": "health_elixir",
+      "name": "Еліксир Здоров'я",
+      "nameEn": "Health Elixir",
+      "category": "consumable",
+      "rarity": "rare",
+      "icon": "/assets/items/health_elixir.png",
+      "stackable": true,
+      "maxStack": 5,
+      "description": "Чистий теплий еліксир відновлення сил. Повністю лікує, поновлює витривалість і дарує легкість руху.",
+      "effect": {
+        "type": "full_restore",
+        "hpPercent": 1.0,
+        "staminaPercent": 1.0,
+        "cleanseDebuffs": [
+          "sleepy",
+          "slow"
+        ]
+      },
+      "dropZones": [
+        "snowy_forest",
+        "frozen_lake",
+        "abandoned_camp",
+        "ice_fortress",
+        "birthday_clearing"
+      ]
+    },
+    {
+      "id": "family_hearth",
+      "name": "Вогник Родини",
+      "nameEn": "Family Hearth",
+      "category": "blessing",
+      "rarity": "legendary",
+      "icon": "/assets/items/family_hearth.png",
+      "stackable": false,
+      "maxStack": 1,
+      "description": "Оберіг домашнього затишку, що зігріває навіть у найхолодніший вечір. Поступово відновлює здоров'я біля табору та безпечних зон.",
+      "effect": {
+        "type": "camp_regen",
+        "hpPerSecInCamp": 6,
+        "energyPerSecInCamp": 8,
+        "safeZoneBonusRadius": 90
+      },
+      "dropZones": [
+        "abandoned_camp",
+        "birthday_clearing"
+      ]
+    },
+    {
+      "id": "love_compass",
+      "name": "Компас Тепла",
+      "nameEn": "Love Compass",
+      "category": "equipment",
+      "rarity": "epic",
+      "icon": "/assets/items/love_compass.png",
+      "stackable": false,
+      "maxStack": 1,
+      "description": "Стрілка цього компаса завжди тягнеться туди, де чекають щирі слова. Показує напрямок до найближчого схованого подарунка або теплої події.",
+      "effect": {
+        "type": "tracker",
+        "revealTargets": [
+          "gift",
+          "heart_event",
+          "secret_area"
+        ],
+        "maxDistance": 9999
+      },
+      "dropZones": [
+        "snowy_forest",
+        "birthday_clearing"
+      ]
+    },
+    {
+      "id": "backup_drive",
+      "name": "Диск Бекапу",
+      "nameEn": "Backup Drive",
+      "category": "equipment",
+      "rarity": "epic",
+      "icon": "/assets/items/backup_drive.png",
+      "stackable": true,
+      "maxStack": 6,
+      "description": "Зовнішній диск із перевіреною резервною копією. Один раз рятує від поразки, миттєво повертаючи героя до безпечної точки.",
+      "effect": {
+        "type": "auto_revive",
+        "charges": 1,
+        "rollbackToCheckpoint": true,
+        "reviveHpPercent": 0.7,
+        "invulnerabilityMs": 2500
+      },
+      "dropZones": [
+        "abandoned_camp",
+        "ice_fortress"
+      ]
+    },
+    {
+      "id": "root_key",
+      "name": "Root-Ключ",
+      "nameEn": "Root Key",
+      "category": "key",
+      "rarity": "rare",
+      "icon": "/assets/items/root_key.png",
+      "stackable": false,
+      "maxStack": 1,
+      "description": "Масивний ключ із гравіюванням суперкористувача. Відчиняє ворота Покинутого Табору та серверні шлюзи.",
+      "effect": {
+        "type": "unlock_gate",
+        "gateIds": [
+          "abandoned_camp_gate",
+          "server_room_gate"
+        ]
+      },
+      "dropZones": [
+        "snowy_forest",
+        "frozen_lake"
+      ]
+    },
+    {
+      "id": "hackathon_badge",
+      "name": "Бейдж Переможця",
+      "nameEn": "Hackathon Badge",
+      "category": "buff",
+      "rarity": "epic",
+      "icon": "/assets/items/hackathon_badge.png",
+      "stackable": false,
+      "maxStack": 1,
+      "description": "Пам'ятний бейдж за блискучий пітч і зібраний прототип. Помітно підвищує здобуття досвіду та шанс критичного удару.",
+      "effect": {
+        "type": "passive_bonus",
+        "xpMultiplier": 1.25,
+        "critChanceBonus": 0.12,
+        "critDamageBonus": 0.25
+      },
+      "dropZones": [
+        "frozen_lake",
+        "ice_fortress"
+      ]
+    },
+    {
+      "id": "mechanical_switch",
+      "name": "Тактильний Свіч",
+      "nameEn": "Mechanical Switch",
+      "category": "equipment",
+      "rarity": "uncommon",
+      "icon": "/assets/items/mechanical_switch.png",
+      "stackable": true,
+      "maxStack": 5,
+      "description": "Чіткий тактильний перемикач, від якого кожна дія відчувається миттєвою. Підвищує швидкість атак.",
+      "effect": {
+        "type": "attack_speed_boost",
+        "attackSpeedMultiplier": 1.2,
+        "durationMs": 15000,
+        "stackBonus": 0.04
+      },
+      "dropZones": [
+        "abandoned_camp",
+        "ice_fortress",
+        "birthday_clearing"
+      ]
+    },
+    {
+      "id": "energy_tea",
+      "name": "Зимовий Чай",
+      "nameEn": "Winter Tea",
+      "category": "consumable",
+      "rarity": "common",
+      "icon": "/assets/items/energy_tea.png",
+      "stackable": true,
+      "maxStack": 10,
+      "description": "Духмяний чай із чебрецем, лимоном і медом. М'яко зігріває та стабільно відновлює витривалість.",
+      "effect": {
+        "type": "regen_over_time",
+        "hpPerSec": 4,
+        "staminaPerSec": 10,
+        "warmthBonus": 25,
+        "durationMs": 8000
+      },
+      "dropZones": [
+        "snowy_forest",
+        "frozen_lake",
+        "abandoned_camp",
+        "birthday_clearing"
+      ]
+    },
+    {
+      "id": "frost_board",
+      "name": "Снігоборд \"Комета\"",
+      "nameEn": "Comet Snow-Board",
+      "category": "equipment",
+      "rarity": "rare",
+      "icon": "/assets/items/frost_board.png",
+      "stackable": false,
+      "maxStack": 1,
+      "description": "Легкий снігоборд для стрімкого ковзання снігом і кригою. Значно прискорює пересування на зимових поверхнях.",
+      "effect": {
+        "type": "terrain_speed_boost",
+        "terrains": [
+          "snow",
+          "ice"
+        ],
+        "moveSpeedMultiplier": 1.35,
+        "slipReduction": 0.5
+      },
+      "dropZones": [
+        "snowy_forest",
+        "frozen_lake"
+      ]
+    },
+    {
+      "id": "lantern",
+      "name": "Бурштиновий Ліхтар",
+      "nameEn": "Amber Lantern",
+      "category": "equipment",
+      "rarity": "uncommon",
+      "icon": "/assets/items/lantern.png",
+      "stackable": false,
+      "maxStack": 1,
+      "description": "Теплий ліхтар із м'яким бурштиновим сяйвом. Розширює радіус розсіювання туману війни та відганяє втому.",
+      "effect": {
+        "type": "vision_boost",
+        "fogRevealRadiusBonus": 180,
+        "lightColor": "#FFB347",
+        "sleepDebuffReduction": 0.5
+      },
+      "dropZones": [
+        "snowy_forest",
+        "abandoned_camp"
+      ]
+    },
+    {
+      "id": "ice_key",
+      "name": "Крижаний Ключ",
+      "nameEn": "Ice Key",
+      "category": "key",
+      "rarity": "epic",
+      "icon": "/assets/items/ice_key.png",
+      "stackable": false,
+      "maxStack": 1,
+      "description": "Витончений ключ із незламної криги. Відмикає головну браму Крижаної Фортеці, де чекає Сесія.",
+      "effect": {
+        "type": "unlock_gate",
+        "gateIds": [
+          "ice_fortress_gate"
+        ]
+      },
+      "dropZones": [
+        "frozen_lake",
+        "abandoned_camp"
+      ]
+    },
+    {
+      "id": "chest_bronze",
+      "name": "Бронзова Скриня",
+      "nameEn": "Bronze Chest",
+      "category": "collectible",
+      "rarity": "common",
+      "icon": "/assets/items/chest_bronze.png",
+      "stackable": true,
+      "maxStack": 5,
+      "description": "Невелика дорожня скриня з корисними припасами для початку пригоди: чаєм, кавою та кристалами.",
+      "effect": {
+        "type": "open_loot",
+        "guaranteed": [
+          {
+            "itemId": "crystal",
+            "min": 2,
+            "max": 4
+          }
+        ],
+        "pool": [
+          {
+            "itemId": "coffee",
+            "chance": 0.7
+          },
+          {
+            "itemId": "energy_tea",
+            "chance": 0.75
+          },
+          {
+            "itemId": "anti_stress",
+            "chance": 0.3
+          }
+        ]
+      },
+      "dropZones": [
+        "snowy_forest",
+        "frozen_lake"
+      ]
+    },
+    {
+      "id": "chest_silver",
+      "name": "Срібна Скриня",
+      "nameEn": "Silver Chest",
+      "category": "collectible",
+      "rarity": "uncommon",
+      "icon": "/assets/items/chest_silver.png",
+      "stackable": true,
+      "maxStack": 5,
+      "description": "Акуратна срібна скриня з підсиленнями, запасом досвіду та шансом знайти рідкісні гаджети.",
+      "effect": {
+        "type": "open_loot",
+        "guaranteed": [
+          {
+            "itemId": "crystal",
+            "min": 4,
+            "max": 7
+          },
+          {
+            "itemId": "anti_stress",
+            "min": 1,
+            "max": 1
+          }
+        ],
+        "pool": [
+          {
+            "itemId": "ssd",
+            "chance": 0.55
+          },
+          {
+            "itemId": "health_elixir",
+            "chance": 0.5
+          },
+          {
+            "itemId": "stack_overflow_book",
+            "chance": 0.35
+          },
+          {
+            "itemId": "mechanical_switch",
+            "chance": 0.35
+          }
+        ]
+      },
+      "dropZones": [
+        "frozen_lake",
+        "abandoned_camp",
+        "ice_fortress"
+      ]
+    },
+    {
+      "id": "chest_gold",
+      "name": "Золота Скриня",
+      "nameEn": "Gold Chest",
+      "category": "collectible",
+      "rarity": "rare",
+      "icon": "/assets/items/chest_gold.png",
+      "stackable": true,
+      "maxStack": 3,
+      "description": "Коштовна скриня за серйозні перемоги. Містить сильні артефакти, кристали та підказки до секретів.",
+      "effect": {
+        "type": "open_loot",
+        "guaranteed": [
+          {
+            "itemId": "crystal",
+            "min": 8,
+            "max": 12
+          },
+          {
+            "itemId": "health_elixir",
+            "min": 1,
+            "max": 1
+          }
+        ],
+        "pool": [
+          {
+            "itemId": "star",
+            "chance": 0.6
+          },
+          {
+            "itemId": "backup_drive",
+            "chance": 0.3
+          },
+          {
+            "itemId": "debug_hammer",
+            "chance": 0.25
+          },
+          {
+            "itemId": "golden_keyboard",
+            "chance": 0.12
+          }
+        ]
+      },
+      "dropZones": [
+        "abandoned_camp",
+        "ice_fortress"
+      ]
+    },
+    {
+      "id": "chest_festive",
+      "name": "Святкова Скриня",
+      "nameEn": "Festive Chest",
+      "category": "wish",
+      "rarity": "legendary",
+      "icon": "/assets/items/chest_festive.png",
+      "stackable": true,
+      "maxStack": 3,
+      "description": "Особлива іменинна скриня зі сніжним конфеті! Гарантовано приховує подарунок-побажання та святкові смаколики.",
+      "effect": {
+        "type": "open_loot",
+        "guaranteed": [
+          {
+            "itemId": "gift",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "itemId": "birthday_cake_slice",
+            "min": 1,
+            "max": 2
+          }
+        ],
+        "pool": [
+          {
+            "itemId": "star",
+            "chance": 0.75
+          },
+          {
+            "itemId": "health_elixir",
+            "chance": 0.65
+          },
+          {
+            "itemId": "golden_keyboard",
+            "chance": 0.2
+          }
+        ]
+      },
+      "dropZones": [
+        "birthday_clearing",
+        "ice_fortress"
+      ]
+    },
+    {
+      "id": "birthday_cake_slice",
+      "name": "Шматок Святкового Торта",
+      "nameEn": "Birthday Cake Slice",
+      "category": "buff",
+      "rarity": "rare",
+      "icon": "/assets/items/birthday_cake_slice.png",
+      "stackable": true,
+      "maxStack": 6,
+      "description": "Смачний шматочок торта з іскристою свічкою. Дарує святковий настрій, відновлює сили та підсилює всі характеристики.",
+      "effect": {
+        "type": "celebration_buff",
+        "hp": 60,
+        "attackMultiplier": 1.15,
+        "moveSpeedMultiplier": 1.15,
+        "xpMultiplier": 1.2,
+        "durationMs": 20000
+      },
+      "dropZones": [
+        "birthday_clearing"
+      ]
+    },
+    {
+      "id": "hotkey_scroll",
+      "name": "Шпаргалка Гарячих Клавіш",
+      "nameEn": "Hotkey Cheat Sheet",
+      "category": "buff",
+      "rarity": "uncommon",
+      "icon": "/assets/items/hotkey_scroll.png",
+      "stackable": true,
+      "maxStack": 5,
+      "description": "Охайна картка зі зручними комбінаціями клавіш. На деякий час скорочує перезарядку всіх прийомів.",
+      "effect": {
+        "type": "cooldown_reduction_buff",
+        "cooldownMultiplier": 0.7,
+        "durationMs": 12000
+      },
+      "dropZones": [
+        "snowy_forest",
+        "abandoned_camp",
+        "ice_fortress"
+      ]
+    },
+    {
+      "id": "warm_scarf",
+      "name": "В'язаний Шарф",
+      "nameEn": "Warm Knitted Scarf",
+      "category": "equipment",
+      "rarity": "uncommon",
+      "icon": "/assets/items/warm_scarf.png",
+      "stackable": false,
+      "maxStack": 1,
+      "description": "М'який зимовий шарф, зв'язаний із турботою. Захищає від холодного вітру, зменшує ефект сповільнення та додає трохи захисту.",
+      "effect": {
+        "type": "passive_bonus",
+        "defenseBonus": 4,
+        "slowResistance": 0.4,
+        "warmthBonus": 20
+      },
+      "dropZones": [
+        "snowy_forest",
+        "frozen_lake",
+        "birthday_clearing"
+      ]
+    }
+  ]
+}

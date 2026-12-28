@@ -1,0 +1,18 @@
+{
+  "name": "Winter Wishes: Пригода для Максима",
+  "short_name": "Winter Wishes",
+  "description": "Зимова 2D RPG-пригода з 220 озвученими побажаннями для Максима.",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f1d2c",
+  "theme_color": "#0f1d2c",
+  "lang": "uk",
+  "icons": [
+    {
+      "src": "./assets/items/gift.png",
+      "sizes": "128x128",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "version": "1.0.0",
+  "npcs": [
+    {
+      "id": "npc_guide",
+      "name": "Степан",
+      "role": "Лісовий Ментор",
+      "zone": "snowy_forest",
+      "position": { "x": 14, "y": 18 },
+      "sprite": "/assets/npcs/npc_guide.png",
+      "voicePreset": "mentor_warm",
+      "questIds": ["q_lost_gifts", "q_frozen_path"],
+      "dialogues": [
+        {
+          "id": "npc_guide_greeting",
+          "trigger": "greeting",
+          "text": "З днем народження, Максиме! Снігова віхола сьогодні трохи розкидала святкові подарунки лісом, але нічого — добра дорога завжди починається з першого сліду на снігу.",
+          "audio": "/audio/voice/npcs/npc_guide_greeting.wav"
+        },
+        {
+          "id": "npc_guide_offer_gifts",
+          "trigger": "quest_offer:q_lost_gifts",
+          "text": "Допоможи знайти десять загублених подарунків поміж сосен і заметів. Кожна коробочка несе чиєсь тепле побажання, а разом вони запалять дорогу до Крижаного Озера.",
+          "audio": "/audio/voice/npcs/npc_guide_offer_gifts.wav"
+        },
+        {
+          "id": "npc_guide_progress_gifts",
+          "trigger": "quest_progress:q_lost_gifts",
+          "text": "Тримай очі широко відкритими біля ліхтарів і стежок — подарунки відблискують золотим теплом на синьому снігу.",
+          "audio": "/audio/voice/npcs/npc_guide_progress_gifts.wav"
+        },
+        {
+          "id": "npc_guide_complete_gifts",
+          "trigger": "quest_complete:q_lost_gifts",
+          "text": "Блискуче впорався! Сніг аж засвітився тепліше. Тепер прохід на Крижане Озеро відкрито — рушаймо, там уже чекає наступна стежка.",
+          "audio": "/audio/voice/npcs/npc_guide_complete_gifts.wav"
+        },
+        {
+          "id": "npc_guide_offer_path",
+          "trigger": "quest_offer:q_frozen_path",
+          "text": "На озері крига міцна й дзеркальна, але вечірній серпанок густий. Запали три крижані ліхтарі, щоб прокласти безпечну стежку до Покинутого Табору.",
+          "audio": "/audio/voice/npcs/npc_guide_offer_path.wav"
+        }
+      ]
+    },
+    {
+      "id": "npc_sysadmin",
+      "name": "Олег",
+      "role": "Хранитель Серверної",
+      "zone": "abandoned_camp",
+      "position": { "x": 16, "y": 21 },
+      "sprite": "/assets/npcs/npc_sysadmin.png",
+      "voicePreset": "sysadmin_dry",
+      "questIds": ["q_backup_protocol", "q_bug_hunter"],
+      "dialogues": [
+        {
+          "id": "npc_sysadmin_greeting",
+          "trigger": "greeting",
+          "text": "О, живий продакшн завітав! З днем народження, Максиме! Бажаю аптайму дев'яносто дев'ять і дев'ять, і щоб єдиним алерт-повідомленням сьогодні було: «Час на торт».",
+          "audio": "/audio/voice/npcs/npc_sysadmin_greeting.wav"
+        },
+        {
+          "id": "npc_sysadmin_ambient",
+          "trigger": "ambient",
+          "text": "Знаєш, у чому схожі зима й резервне копіювання? І те, і те найкраще перевіряти до того, як раптово вимкнуть світло й попросять «відкатити все на вчора».",
+          "audio": "/audio/voice/npcs/npc_sysadmin_ambient.wav"
+        },
+        {
+          "id": "npc_sysadmin_offer_backup",
+          "trigger": "quest_offer:q_backup_protocol",
+          "text": "Віхола рознесла три резервні диски табором. Збереш їх і піднімеш живлення біля серверного багаття — віддам тобі Root-ключ від Крижаної Фортеці.",
+          "audio": "/audio/voice/npcs/npc_sysadmin_offer_backup.wav"
+        },
+        {
+          "id": "npc_sysadmin_offer_bugs",
+          "trigger": "quest_offer:q_bug_hunter",
+          "text": "І ще одне: біля старих наметів розвелося п'ять нахабних багів. Приглуши їх, і я вручу свій легендарний Дебаг-молот — лагодити настрій і код в один удар.",
+          "audio": "/audio/voice/npcs/npc_sysadmin_offer_bugs.wav"
+        },
+        {
+          "id": "npc_sysadmin_complete_backup",
+          "trigger": "quest_complete:q_backup_protocol",
+          "text": "Бекап пройшов без жодної помилки, хеш-суми зійшлися! Тримай Root-ключ, друже — і не забудь: справжні герої не пушать у п'ятницю ввечері.",
+          "audio": "/audio/voice/npcs/npc_sysadmin_complete_backup.wav"
+        }
+      ]
+    },
+    {
+      "id": "npc_student",
+      "name": "Аліна",
+      "role": "Староста Курсу",
+      "zone": "frozen_lake",
+      "position": { "x": 22, "y": 15 },
+      "sprite": "/assets/npcs/npc_student.png",
+      "voicePreset": "student_bright",
+      "questIds": ["q_study_notes", "q_research_sprint"],
+      "dialogues": [
+        {
+          "id": "npc_student_greeting",
+          "trigger": "greeting",
+          "text": "Максиме, з днем народження! Навіть крига тут блищить охайніше, ніж мій ідеальний звіт до лабораторної. Нехай усі твої дипломи, курсові та лаби закриваються легко й із задоволенням!",
+          "audio": "/audio/voice/npcs/npc_student_greeting.wav"
+        },
+        {
+          "id": "npc_student_offer_notes",
+          "trigger": "quest_offer:q_study_notes",
+          "text": "Поки я милувалася відображенням сосен у льоду, вітер здув чотири конспекти-шпаргалки з нашої бібліотеки Stack Overflow. Допоможеш зібрати їх до приходу викладача? Поділюся зіркою й гарячою кавою!",
+          "audio": "/audio/voice/npcs/npc_student_offer_notes.wav"
+        },
+        {
+          "id": "npc_student_ambient",
+          "trigger": "ambient",
+          "text": "Секрет виживання на кафедрі простий: структурований список літератури, трохи сну й друг, який надішле робочий приклад за годину до пари.",
+          "audio": "/audio/voice/npcs/npc_student_ambient.wav"
+        },
+        {
+          "id": "npc_student_offer_research",
+          "trigger": "quest_offer:q_research_sprint",
+          "text": "Якщо маєш хвилинку, перевір три наукові маяки на озері — потрібні заміри товщини криги для нашого спільного дослідження. Обіцяю, у списку авторів ти будеш першим!",
+          "audio": "/audio/voice/npcs/npc_student_offer_research.wav"
+        },
+        {
+          "id": "npc_student_complete_research",
+          "trigger": "quest_complete:q_research_sprint",
+          "text": "Ого, дані чисті, мов гірський кришталь! Із такою точністю захист пройде на сто балів ще до першого питання комісії.",
+          "audio": "/audio/voice/npcs/npc_student_complete_research.wav"
+        }
+      ]
+    },
+    {
+      "id": "npc_gamer",
+      "name": "Тарас",
+      "role": "Мандрівник-Геймер",
+      "zone": "abandoned_camp",
+      "position": { "x": 31, "y": 14 },
+      "sprite": "/assets/npcs/npc_gamer.png",
+      "voicePreset": "gamer_energetic",
+      "questIds": ["q_treasure_hunter", "q_gamer_loot"],
+      "dialogues": [
+        {
+          "id": "npc_gamer_greeting",
+          "trigger": "greeting",
+          "text": "Йоу, Максиме! Гі-гі, з апдейтом нового рівня життя тебе! Бажаю стабільних ста двадцяти FPS у реальності, низького пінгу в подорожах і топового ко-опу з вірними друзями!",
+          "audio": "/audio/voice/npcs/npc_gamer_greeting.wav"
+        },
+        {
+          "id": "npc_gamer_offer_chests",
+          "trigger": "quest_offer:q_treasure_hunter",
+          "text": "Я засканував мапу: навколо розкидано щонайменше п'ять скринь із рідкісним лутом. Знайди їх усі — насиплю цілу жменю кристалів!",
+          "audio": "/audio/voice/npcs/npc_gamer_offer_chests.wav"
+        },
+        {
+          "id": "npc_gamer_ambient",
+          "trigger": "ambient",
+          "text": "Цей зимовий рендер — просто топ: м'які тіні, синій сніг замість білого аркуша, жодного мила на горизонті. Поважаю розробників!",
+          "audio": "/audio/voice/npcs/npc_gamer_ambient.wav"
+        },
+        {
+          "id": "npc_gamer_offer_secret",
+          "trigger": "quest_offer:q_gamer_loot",
+          "text": "Шепочу по секрету: за старими соснами є прихована скриня, яку не бачить навіть звичайний гравець. Якщо ти майстер пасхалок — забери її лут!",
+          "audio": "/audio/voice/npcs/npc_gamer_offer_secret.wav"
+        },
+        {
+          "id": "npc_gamer_complete_secret",
+          "trigger": "quest_complete:q_gamer_loot",
+          "text": "Красава! Це справжній ачівмент рівня «Легендарний». Тримай золоту клавіатуру — на ній навіть сніжинки набираються без жодного міскліку.",
+          "audio": "/audio/voice/npcs/npc_gamer_complete_secret.wav"
+        }
+      ]
+    },
+    {
+      "id": "npc_mentor",
+      "name": "Софія",
+      "role": "Координаторка Хакатону",
+      "zone": "ice_fortress",
+      "position": { "x": 18, "y": 29 },
+      "sprite": "/assets/npcs/npc_mentor.png",
+      "voicePreset": "coach_confident",
+      "questIds": ["q_hackathon_pitch", "q_session_trial"],
+      "dialogues": [
+        {
+          "id": "npc_mentor_greeting",
+          "trigger": "greeting",
+          "text": "Ласкаво просимо до Крижаної Фортеці, Максиме! З днем народження! Твій талант поєднувати спокій, гумор і сміливі ідеї — це вже готовий переможний пітч.",
+          "audio": "/audio/voice/npcs/npc_mentor_greeting.wav"
+        },
+        {
+          "id": "npc_mentor_offer_pitch",
+          "trigger": "quest_offer:q_hackathon_pitch",
+          "text": "Перед фіналом журі чекає твій виступ. Збери три значки хакатону в залах фортеці й активуй сцену — і Крижаний ключ твій!",
+          "audio": "/audio/voice/npcs/npc_mentor_offer_pitch.wav"
+        },
+        {
+          "id": "npc_mentor_complete_pitch",
+          "trigger": "quest_complete:q_hackathon_pitch",
+          "text": "Блискуча презентація! Журі аплодує стоячи, а таймер навіть не встиг мигнути червоним. Тримай Крижаний ключ — ти заслужив перше місце!",
+          "audio": "/audio/voice/npcs/npc_mentor_complete_pitch.wav"
+        },
+        {
+          "id": "npc_mentor_offer_session",
+          "trigger": "quest_offer:q_session_trial",
+          "text": "Попереду останнє інтелектуальне випробування — зустріч із Сесією в головній залі. Вір у себе, дихай рівно, і ця вершина стане твоєю перемогою.",
+          "audio": "/audio/voice/npcs/npc_mentor_offer_session.wav"
+        },
+        {
+          "id": "npc_mentor_complete_session",
+          "trigger": "quest_complete:q_session_trial",
+          "text": "Браво! Сесія закрита достроково й із відзнакою. Попереду тебе вже чекає тепле світло Святкової Галявини!",
+          "audio": "/audio/voice/npcs/npc_mentor_complete_session.wav"
+        }
+      ]
+    },
+    {
+      "id": "npc_hearth",
+      "name": "Бабуся Одарка",
+      "role": "Хранителька Тепла",
+      "zone": "snowy_forest",
+      "position": { "x": 28, "y": 24 },
+      "sprite": "/assets/npcs/npc_hearth.png",
+      "voicePreset": "elder_warm",
+      "questIds": ["q_hearth_lanterns"],
+      "dialogues": [
+        {
+          "id": "npc_hearth_greeting",
+          "trigger": "greeting",
+          "text": "Ходи сюди, синку, погрій долоні біля ліхтаря. З днем народження тебе, Максиме! Найперше бажаю тобі мирного неба, міцного здоров'я й тихої радості в серці щодня.",
+          "audio": "/audio/voice/npcs/npc_hearth_greeting.wav"
+        },
+        {
+          "id": "npc_hearth_offer_lanterns",
+          "trigger": "quest_offer:q_hearth_lanterns",
+          "text": "Допоможи запалити чотири ліхтарики добра довкола узлісся. Кожен несе побажання миру, здоров'я, родинного тепла та любові — нехай вони осяють шлях до свята.",
+          "audio": "/audio/voice/npcs/npc_hearth_offer_lanterns.wav"
+        },
+        {
+          "id": "npc_hearth_ambient",
+          "trigger": "ambient",
+          "text": "Скільки б снігу не випало, справжнє тепло завжди бережеться в людських голосах, у підтримці близьких і в доброті, яку ти даруєш іншим.",
+          "audio": "/audio/voice/npcs/npc_hearth_ambient.wav"
+        },
+        {
+          "id": "npc_hearth_complete_lanterns",
+          "trigger": "quest_complete:q_hearth_lanterns",
+          "text": "Яке лагідне світло розлилося над лісом… Тримай Амулет миру, Максиме. Нехай поруч із тобою завжди будуть ті, хто любить, цінує й зігріває.",
+          "audio": "/audio/voice/npcs/npc_hearth_complete_lanterns.wav"
+        }
+      ]
+    },
+    {
+      "id": "npc_birthday",
+      "name": "Гість Свята",
+      "role": "Ведучий Святкової Галявини",
+      "zone": "birthday_clearing",
+      "position": { "x": 20, "y": 14 },
+      "sprite": "/assets/npcs/npc_birthday.png",
+      "voicePreset": "narrator_celebration",
+      "questIds": ["q_final_preparation"],
+      "dialogues": [
+        {
+          "id": "npc_birthday_greeting",
+          "trigger": "greeting",
+          "text": "Максиме, уся зимова пригода зібралася в одну мить! Коли принесеш подарунки, зірки та три ключові реліквії — Святкова Галявина засвітиться для тебе золотим сяйвом.",
+          "audio": "/audio/voice/npcs/npc_birthday_greeting.wav"
+        },
+        {
+          "id": "npc_birthday_offer_final",
+          "trigger": "quest_offer:q_final_preparation",
+          "text": "Залишився фінальний штрих: двадцять подарунків, п'ять зірок і три ключі — Root-ключ, Крижаний ключ і Амулет миру. Щойно збереш усе, відчинимо браму свята!",
+          "audio": "/audio/voice/npcs/npc_birthday_offer_final.wav"
+        },
+        {
+          "id": "npc_birthday_complete_final",
+          "trigger": "quest_complete:q_final_preparation",
+          "text": "Усі вогні горять, салюти злітають над снігом, і всі друзі зібралися разом. Ласкаво просимо на твою Святкову Галявину, Максиме!",
+          "audio": "/audio/voice/npcs/npc_birthday_complete_final.wav"
+        },
+        {
+          "id": "npc_birthday_celebration",
+          "trigger": "celebration",
+          "text": "Нехай новий рік твого життя буде сповнений миру, міцного здоров'я, щирого кохання, родинного тепла, легких іспитів, гучних перемог і затишних вечорів!",
+          "audio": "/audio/voice/npcs/npc_birthday_celebration.wav"
+        }
+      ]
+    }
+  ]
+}

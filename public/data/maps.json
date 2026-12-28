@@ -1,0 +1,1206 @@
+{
+  "version": "1.0.0",
+  "world": {
+    "tileSize": 32,
+    "zones": [
+      {
+        "id": "snowy_forest",
+        "name": "Засніжений Ліс",
+        "nameEn": "Snowy Forest",
+        "sizeTiles": {
+          "width": 48,
+          "height": 36
+        },
+        "unlockCondition": {
+          "type": "default",
+          "unlocked": true
+        },
+        "connections": [
+          {
+            "targetZone": "frozen_lake",
+            "from": {
+              "x": 46,
+              "y": 18
+            },
+            "to": {
+              "x": 3,
+              "y": 19
+            },
+            "requiredQuest": "q_lost_gifts"
+          },
+          {
+            "targetZone": "birthday_clearing",
+            "from": {
+              "x": 24,
+              "y": 2
+            },
+            "to": {
+              "x": 20,
+              "y": 29
+            },
+            "requiredQuest": "q_final_preparation"
+          }
+        ],
+        "spawnPoint": {
+          "x": 8,
+          "y": 18
+        },
+        "fogOfWar": {
+          "enabled": true,
+          "revealRadius": 8,
+          "softFeatherPx": 48
+        },
+        "spawns": {
+          "enemies": [
+            {
+              "id": "critical_bug",
+              "position": {
+                "x": 34,
+                "y": 12
+              },
+              "count": 1
+            },
+            {
+              "id": "syntax_error",
+              "position": {
+                "x": 39,
+                "y": 26
+              },
+              "count": 2
+            }
+          ],
+          "gifts": [
+            {
+              "id": "gift_sf_01",
+              "itemId": "gift",
+              "position": {
+                "x": 11,
+                "y": 12
+              }
+            },
+            {
+              "id": "gift_sf_02",
+              "itemId": "gift",
+              "position": {
+                "x": 17,
+                "y": 9
+              }
+            },
+            {
+              "id": "gift_sf_03",
+              "itemId": "gift",
+              "position": {
+                "x": 22,
+                "y": 15
+              }
+            },
+            {
+              "id": "gift_sf_04",
+              "itemId": "gift",
+              "position": {
+                "x": 12,
+                "y": 25
+              }
+            },
+            {
+              "id": "gift_sf_05",
+              "itemId": "gift",
+              "position": {
+                "x": 19,
+                "y": 28
+              }
+            },
+            {
+              "id": "gift_sf_06",
+              "itemId": "gift",
+              "position": {
+                "x": 26,
+                "y": 11
+              }
+            },
+            {
+              "id": "gift_sf_07",
+              "itemId": "gift",
+              "position": {
+                "x": 31,
+                "y": 20
+              }
+            },
+            {
+              "id": "gift_sf_08",
+              "itemId": "gift",
+              "position": {
+                "x": 36,
+                "y": 8
+              }
+            },
+            {
+              "id": "gift_sf_09",
+              "itemId": "gift",
+              "position": {
+                "x": 40,
+                "y": 17
+              }
+            },
+            {
+              "id": "gift_sf_10",
+              "itemId": "gift",
+              "position": {
+                "x": 42,
+                "y": 29
+              }
+            },
+            {
+              "id": "gift_sf_11",
+              "itemId": "gift",
+              "position": {
+                "x": 29,
+                "y": 31
+              }
+            }
+          ],
+          "chests": [
+            {
+              "id": "chest_sf_01",
+              "itemId": "chest_bronze",
+              "position": {
+                "x": 15,
+                "y": 30
+              },
+              "loot": [
+                {
+                  "id": "crystal",
+                  "count": 2
+                },
+                {
+                  "id": "coffee",
+                  "count": 1
+                }
+              ]
+            }
+          ],
+          "secretPassages": [
+            {
+              "id": "sp_sf_cabin_path",
+              "position": {
+                "x": 25,
+                "y": 22
+              },
+              "leadsTo": {
+                "x": 29,
+                "y": 28
+              },
+              "hint": "Сліди ведуть крізь тиху соснову арку до ліхтариків бабусі Одарки."
+            }
+          ],
+          "landmarks": [
+            {
+              "id": "mentor_camp_sign",
+              "name": "Вказівник Степана",
+              "position": {
+                "x": 14,
+                "y": 17
+              }
+            },
+            {
+              "id": "hearth_cabin",
+              "name": "Хатинка Тепла",
+              "position": {
+                "x": 28,
+                "y": 22
+              }
+            },
+            {
+              "id": "peace_lantern_01",
+              "type": "peace_lantern",
+              "position": {
+                "x": 24,
+                "y": 24
+              }
+            },
+            {
+              "id": "peace_lantern_02",
+              "type": "peace_lantern",
+              "position": {
+                "x": 32,
+                "y": 23
+              }
+            },
+            {
+              "id": "peace_lantern_03",
+              "type": "peace_lantern",
+              "position": {
+                "x": 26,
+                "y": 29
+              }
+            },
+            {
+              "id": "peace_lantern_04",
+              "type": "peace_lantern",
+              "position": {
+                "x": 33,
+                "y": 28
+              }
+            },
+            {
+              "id": "birthday_portal_gate",
+              "name": "Брама до Святкової Галявини",
+              "position": {
+                "x": 24,
+                "y": 3
+              }
+            }
+          ]
+        },
+        "audio": {
+          "music": "/audio/music/snowy_forest_theme.mp3",
+          "ambience": "/audio/effects/wind_pines_soft.wav"
+        },
+        "visualProfile": {
+          "snowAlbedo": "#CFDCE8",
+          "shadowTint": "#4E6A8F",
+          "warmLightColor": "#FFB55A",
+          "surfaceRoughness": {
+            "powderSnow": 0.88,
+            "packedPath": 0.65,
+            "glossyIce": 0.14
+          },
+          "ambientParticles": {
+            "snowfallDensity": 0.55,
+            "windVector": {
+              "x": -0.35,
+              "y": 0.9
+            },
+            "glints": 0.25,
+            "sparks": 0.18
+          },
+          "aoIntensity": 0.58,
+          "sssEdgeTint": "#D9EEFA",
+          "colorGrading": {
+            "toneMapping": "ACESFilmic",
+            "exposure": 1.0,
+            "coolShadows": "#2F4A6D",
+            "warmHighlights": "#FFD093"
+          },
+          "renderingNotes": {
+            "terrainNoise": "FBM multi-octave snow drifts",
+            "footprintNormals": true,
+            "softShadows": "PCF",
+            "volumetricCones": "lightweight_lantern_billboards",
+            "planarReflection": false
+          }
+        }
+      },
+      {
+        "id": "frozen_lake",
+        "name": "Крижане Озеро",
+        "nameEn": "Frozen Lake",
+        "sizeTiles": {
+          "width": 52,
+          "height": 38
+        },
+        "unlockCondition": {
+          "type": "quest_complete",
+          "questId": "q_lost_gifts"
+        },
+        "connections": [
+          {
+            "targetZone": "snowy_forest",
+            "from": {
+              "x": 2,
+              "y": 19
+            },
+            "to": {
+              "x": 45,
+              "y": 18
+            }
+          },
+          {
+            "targetZone": "abandoned_camp",
+            "from": {
+              "x": 26,
+              "y": 2
+            },
+            "to": {
+              "x": 24,
+              "y": 37
+            },
+            "requiredQuest": "q_frozen_path"
+          }
+        ],
+        "spawnPoint": {
+          "x": 5,
+          "y": 19
+        },
+        "fogOfWar": {
+          "enabled": true,
+          "revealRadius": 9,
+          "softFeatherPx": 56
+        },
+        "spawns": {
+          "enemies": [
+            {
+              "id": "dns_glitch",
+              "position": {
+                "x": 28,
+                "y": 22
+              },
+              "count": 2
+            },
+            {
+              "id": "syntax_error",
+              "position": {
+                "x": 38,
+                "y": 11
+              },
+              "count": 2
+            }
+          ],
+          "gifts": [
+            {
+              "id": "gift_fl_01",
+              "itemId": "gift",
+              "position": {
+                "x": 11,
+                "y": 13
+              }
+            },
+            {
+              "id": "gift_fl_02",
+              "itemId": "gift",
+              "position": {
+                "x": 18,
+                "y": 27
+              }
+            },
+            {
+              "id": "gift_fl_03",
+              "itemId": "gift",
+              "position": {
+                "x": 30,
+                "y": 8
+              }
+            },
+            {
+              "id": "gift_fl_04",
+              "itemId": "gift",
+              "position": {
+                "x": 41,
+                "y": 24
+              }
+            },
+            {
+              "id": "gift_fl_05",
+              "itemId": "gift",
+              "position": {
+                "x": 45,
+                "y": 14
+              }
+            }
+          ],
+          "chests": [
+            {
+              "id": "chest_fl_01",
+              "itemId": "chest_silver",
+              "position": {
+                "x": 44,
+                "y": 31
+              },
+              "loot": [
+                {
+                  "id": "crystal",
+                  "count": 3
+                },
+                {
+                  "id": "gift",
+                  "count": 1
+                }
+              ]
+            }
+          ],
+          "secretPassages": [
+            {
+              "id": "sp_fl_ice_shelf",
+              "position": {
+                "x": 35,
+                "y": 32
+              },
+              "leadsTo": {
+                "x": 43,
+                "y": 30
+              },
+              "hint": "Смуга прозорої криги обходить тріщини прямісінько до скрині."
+            }
+          ],
+          "landmarks": [
+            {
+              "id": "ice_beacon_01",
+              "type": "ice_beacon",
+              "position": {
+                "x": 14,
+                "y": 18
+              }
+            },
+            {
+              "id": "ice_beacon_02",
+              "type": "ice_beacon",
+              "position": {
+                "x": 26,
+                "y": 19
+              }
+            },
+            {
+              "id": "ice_beacon_03",
+              "type": "ice_beacon",
+              "position": {
+                "x": 36,
+                "y": 13
+              }
+            },
+            {
+              "id": "lake_north_gate",
+              "name": "Північний берег",
+              "position": {
+                "x": 26,
+                "y": 4
+              }
+            },
+            {
+              "id": "research_beacon_01",
+              "type": "research_beacon",
+              "position": {
+                "x": 19,
+                "y": 10
+              }
+            },
+            {
+              "id": "research_beacon_02",
+              "type": "research_beacon",
+              "position": {
+                "x": 32,
+                "y": 27
+              }
+            },
+            {
+              "id": "research_beacon_03",
+              "type": "research_beacon",
+              "position": {
+                "x": 42,
+                "y": 19
+              }
+            },
+            {
+              "id": "study_notes_01",
+              "itemId": "stack_overflow_book",
+              "position": {
+                "x": 16,
+                "y": 12
+              }
+            },
+            {
+              "id": "study_notes_02",
+              "itemId": "stack_overflow_book",
+              "position": {
+                "x": 24,
+                "y": 24
+              }
+            },
+            {
+              "id": "study_notes_03",
+              "itemId": "stack_overflow_book",
+              "position": {
+                "x": 34,
+                "y": 16
+              }
+            },
+            {
+              "id": "study_notes_04",
+              "itemId": "stack_overflow_book",
+              "position": {
+                "x": 39,
+                "y": 9
+              }
+            }
+          ]
+        },
+        "audio": {
+          "music": "/audio/music/frozen_lake_theme.mp3",
+          "ambience": "/audio/effects/ice_resonance_wind.wav"
+        },
+        "visualProfile": {
+          "snowAlbedo": "#C9DAE8",
+          "shadowTint": "#426288",
+          "warmLightColor": "#FFC06E",
+          "surfaceRoughness": {
+            "powderSnow": 0.84,
+            "packedPath": 0.58,
+            "glossyIce": 0.08
+          },
+          "ambientParticles": {
+            "snowfallDensity": 0.42,
+            "windVector": {
+              "x": -0.6,
+              "y": 0.72
+            },
+            "glints": 0.62,
+            "sparks": 0.1
+          },
+          "aoIntensity": 0.48,
+          "sssEdgeTint": "#CBE9FA",
+          "colorGrading": {
+            "toneMapping": "ACESFilmic",
+            "exposure": 1.05,
+            "coolShadows": "#244369",
+            "warmHighlights": "#FFE0B0"
+          },
+          "renderingNotes": {
+            "terrainNoise": "subtle frosted ridge FBM",
+            "footprintNormals": true,
+            "softShadows": "PCF",
+            "volumetricCones": "beacon_light_haze",
+            "planarReflection": {
+              "enabled": true,
+              "resolutionScale": 0.5,
+              "tint": "#A8C6E0"
+            }
+          }
+        }
+      },
+      {
+        "id": "abandoned_camp",
+        "name": "Покинутий Табір",
+        "nameEn": "Abandoned Camp",
+        "sizeTiles": {
+          "width": 50,
+          "height": 40
+        },
+        "unlockCondition": {
+          "type": "quest_complete",
+          "questId": "q_frozen_path"
+        },
+        "connections": [
+          {
+            "targetZone": "frozen_lake",
+            "from": {
+              "x": 24,
+              "y": 38
+            },
+            "to": {
+              "x": 26,
+              "y": 3
+            }
+          },
+          {
+            "targetZone": "ice_fortress",
+            "from": {
+              "x": 48,
+              "y": 19
+            },
+            "to": {
+              "x": 4,
+              "y": 22
+            },
+            "requiredQuest": "q_backup_protocol"
+          }
+        ],
+        "spawnPoint": {
+          "x": 24,
+          "y": 35
+        },
+        "fogOfWar": {
+          "enabled": true,
+          "revealRadius": 7,
+          "softFeatherPx": 52
+        },
+        "spawns": {
+          "enemies": [
+            {
+              "id": "critical_bug",
+              "position": {
+                "x": 12,
+                "y": 14
+              },
+              "count": 2
+            },
+            {
+              "id": "critical_bug",
+              "position": {
+                "x": 28,
+                "y": 25
+              },
+              "count": 2
+            },
+            {
+              "id": "critical_bug",
+              "position": {
+                "x": 38,
+                "y": 17
+              },
+              "count": 2
+            },
+            {
+              "id": "high_ping",
+              "position": {
+                "x": 42,
+                "y": 28
+              },
+              "count": 1
+            }
+          ],
+          "gifts": [
+            {
+              "id": "gift_ac_01",
+              "itemId": "gift",
+              "position": {
+                "x": 9,
+                "y": 27
+              }
+            },
+            {
+              "id": "gift_ac_02",
+              "itemId": "gift",
+              "position": {
+                "x": 18,
+                "y": 10
+              }
+            },
+            {
+              "id": "gift_ac_03",
+              "itemId": "gift",
+              "position": {
+                "x": 29,
+                "y": 31
+              }
+            },
+            {
+              "id": "gift_ac_04",
+              "itemId": "gift",
+              "position": {
+                "x": 41,
+                "y": 12
+              }
+            },
+            {
+              "id": "gift_ac_05",
+              "itemId": "gift",
+              "position": {
+                "x": 44,
+                "y": 33
+              }
+            }
+          ],
+          "chests": [
+            {
+              "id": "chest_ac_01",
+              "itemId": "chest_bronze",
+              "position": {
+                "x": 8,
+                "y": 9
+              },
+              "loot": [
+                {
+                  "id": "crystal",
+                  "count": 3
+                }
+              ]
+            },
+            {
+              "id": "chest_ac_02",
+              "itemId": "chest_silver",
+              "position": {
+                "x": 36,
+                "y": 34
+              },
+              "loot": [
+                {
+                  "id": "crystal",
+                  "count": 2
+                },
+                {
+                  "id": "coffee",
+                  "count": 1
+                }
+              ]
+            },
+            {
+              "id": "secret_gamer_chest",
+              "itemId": "chest_gold",
+              "position": {
+                "x": 45,
+                "y": 6
+              },
+              "secret": true,
+              "loot": [
+                {
+                  "id": "golden_keyboard",
+                  "count": 1
+                },
+                {
+                  "id": "crystal",
+                  "count": 5
+                }
+              ]
+            }
+          ],
+          "secretPassages": [
+            {
+              "id": "sp_ac_gamer_pines",
+              "position": {
+                "x": 40,
+                "y": 8
+              },
+              "leadsTo": {
+                "x": 44,
+                "y": 6
+              },
+              "hint": "Серед сосен чутно тихе клацання механічної клавіатури — там секретна скриня!"
+            }
+          ],
+          "landmarks": [
+            {
+              "id": "server_shrine",
+              "name": "Серверне багаття Олега",
+              "position": {
+                "x": 18,
+                "y": 21
+              }
+            },
+            {
+              "id": "backup_drive_01",
+              "itemId": "backup_drive",
+              "position": {
+                "x": 10,
+                "y": 19
+              }
+            },
+            {
+              "id": "backup_drive_02",
+              "itemId": "backup_drive",
+              "position": {
+                "x": 25,
+                "y": 9
+              }
+            },
+            {
+              "id": "backup_drive_03",
+              "itemId": "backup_drive",
+              "position": {
+                "x": 39,
+                "y": 26
+              }
+            },
+            {
+              "id": "gamer_tent",
+              "name": "Намет Тараса",
+              "position": {
+                "x": 32,
+                "y": 13
+              }
+            }
+          ]
+        },
+        "audio": {
+          "music": "/audio/music/abandoned_camp_theme.mp3",
+          "ambience": "/audio/effects/campfire_and_blizzard.wav"
+        },
+        "visualProfile": {
+          "snowAlbedo": "#C6D7E6",
+          "shadowTint": "#3C5578",
+          "warmLightColor": "#FF9A40",
+          "surfaceRoughness": {
+            "powderSnow": 0.86,
+            "packedPath": 0.68,
+            "glossyIce": 0.15
+          },
+          "ambientParticles": {
+            "snowfallDensity": 0.7,
+            "windVector": {
+              "x": -0.85,
+              "y": 1.05
+            },
+            "glints": 0.22,
+            "sparks": 0.48
+          },
+          "aoIntensity": 0.66,
+          "sssEdgeTint": "#C8DFEE",
+          "colorGrading": {
+            "toneMapping": "ACESFilmic",
+            "exposure": 0.96,
+            "coolShadows": "#233A59",
+            "warmHighlights": "#FFB873"
+          },
+          "renderingNotes": {
+            "terrainNoise": "wind-swept deep drift FBM",
+            "footprintNormals": true,
+            "softShadows": "PCF",
+            "volumetricCones": "campfire_and_server_glow",
+            "planarReflection": false
+          }
+        }
+      },
+      {
+        "id": "ice_fortress",
+        "name": "Крижана Фортеця",
+        "nameEn": "Ice Fortress",
+        "sizeTiles": {
+          "width": 56,
+          "height": 44
+        },
+        "unlockCondition": {
+          "type": "quest_complete",
+          "questId": "q_backup_protocol"
+        },
+        "connections": [
+          {
+            "targetZone": "abandoned_camp",
+            "from": {
+              "x": 2,
+              "y": 22
+            },
+            "to": {
+              "x": 47,
+              "y": 19
+            }
+          },
+          {
+            "targetZone": "birthday_clearing",
+            "from": {
+              "x": 52,
+              "y": 10
+            },
+            "to": {
+              "x": 20,
+              "y": 29
+            },
+            "requiredQuest": "q_final_preparation"
+          }
+        ],
+        "spawnPoint": {
+          "x": 6,
+          "y": 22
+        },
+        "fogOfWar": {
+          "enabled": true,
+          "revealRadius": 8,
+          "softFeatherPx": 56
+        },
+        "spawns": {
+          "enemies": [
+            {
+              "id": "prod_incident",
+              "position": {
+                "x": 22,
+                "y": 18
+              },
+              "count": 2
+            },
+            {
+              "id": "hackathon_crunch",
+              "position": {
+                "x": 35,
+                "y": 26
+              },
+              "count": 1
+            },
+            {
+              "id": "deadline",
+              "position": {
+                "x": 41,
+                "y": 14
+              },
+              "count": 1
+            },
+            {
+              "id": "session",
+              "position": {
+                "x": 46,
+                "y": 22
+              },
+              "count": 1,
+              "isBoss": true
+            }
+          ],
+          "gifts": [
+            {
+              "id": "gift_if_01",
+              "itemId": "gift",
+              "position": {
+                "x": 14,
+                "y": 11
+              }
+            },
+            {
+              "id": "gift_if_02",
+              "itemId": "gift",
+              "position": {
+                "x": 26,
+                "y": 36
+              }
+            },
+            {
+              "id": "gift_if_03",
+              "itemId": "gift",
+              "position": {
+                "x": 34,
+                "y": 9
+              }
+            },
+            {
+              "id": "gift_if_04",
+              "itemId": "gift",
+              "position": {
+                "x": 48,
+                "y": 34
+              }
+            }
+          ],
+          "chests": [
+            {
+              "id": "chest_if_01",
+              "itemId": "chest_silver",
+              "position": {
+                "x": 15,
+                "y": 35
+              },
+              "loot": [
+                {
+                  "id": "crystal",
+                  "count": 4
+                }
+              ]
+            },
+            {
+              "id": "chest_if_02",
+              "itemId": "chest_festive",
+              "position": {
+                "x": 50,
+                "y": 36
+              },
+              "loot": [
+                {
+                  "id": "crystal",
+                  "count": 4
+                },
+                {
+                  "id": "gift",
+                  "count": 1
+                }
+              ]
+            }
+          ],
+          "secretPassages": [
+            {
+              "id": "sp_if_gallery",
+              "position": {
+                "x": 29,
+                "y": 7
+              },
+              "leadsTo": {
+                "x": 42,
+                "y": 7
+              },
+              "hint": "Тиха крижана галерея веде позаду вартових до сцени хакатону."
+            }
+          ],
+          "landmarks": [
+            {
+              "id": "hackathon_stage",
+              "name": "Сцена хакатону",
+              "position": {
+                "x": 28,
+                "y": 20
+              }
+            },
+            {
+              "id": "pitch_deck_01",
+              "itemId": "hackathon_badge",
+              "position": {
+                "x": 16,
+                "y": 14
+              }
+            },
+            {
+              "id": "pitch_deck_02",
+              "itemId": "hackathon_badge",
+              "position": {
+                "x": 23,
+                "y": 31
+              }
+            },
+            {
+              "id": "pitch_deck_03",
+              "itemId": "hackathon_badge",
+              "position": {
+                "x": 37,
+                "y": 12
+              }
+            },
+            {
+              "id": "session_throne",
+              "name": "Головна зала Session",
+              "position": {
+                "x": 46,
+                "y": 22
+              }
+            }
+          ]
+        },
+        "audio": {
+          "music": "/audio/music/ice_fortress_theme.mp3",
+          "ambience": "/audio/effects/crystal_hall_echo.wav"
+        },
+        "visualProfile": {
+          "snowAlbedo": "#CEDCEB",
+          "shadowTint": "#354E7A",
+          "warmLightColor": "#FFB04F",
+          "surfaceRoughness": {
+            "powderSnow": 0.82,
+            "packedPath": 0.62,
+            "glossyIce": 0.1
+          },
+          "ambientParticles": {
+            "snowfallDensity": 0.64,
+            "windVector": {
+              "x": 0.5,
+              "y": 1.1
+            },
+            "glints": 0.72,
+            "sparks": 0.42
+          },
+          "aoIntensity": 0.7,
+          "sssEdgeTint": "#CFE6FA",
+          "colorGrading": {
+            "toneMapping": "ACESFilmic",
+            "exposure": 1.02,
+            "coolShadows": "#1E345A",
+            "warmHighlights": "#FFCC85"
+          },
+          "renderingNotes": {
+            "terrainNoise": "carved ice terrace FBM",
+            "footprintNormals": true,
+            "softShadows": "PCSS_fallback_PCF",
+            "volumetricCones": "fortress_torch_beams",
+            "planarReflection": {
+              "enabled": true,
+              "resolutionScale": 0.5,
+              "tint": "#9BBCE0"
+            }
+          }
+        }
+      },
+      {
+        "id": "birthday_clearing",
+        "name": "Святкова Галявина",
+        "nameEn": "Birthday Clearing",
+        "sizeTiles": {
+          "width": 40,
+          "height": 32
+        },
+        "unlockCondition": {
+          "type": "quest_complete",
+          "questId": "q_final_preparation"
+        },
+        "connections": [
+          {
+            "targetZone": "snowy_forest",
+            "from": {
+              "x": 20,
+              "y": 30
+            },
+            "to": {
+              "x": 24,
+              "y": 4
+            }
+          }
+        ],
+        "spawnPoint": {
+          "x": 20,
+          "y": 27
+        },
+        "fogOfWar": {
+          "enabled": false,
+          "revealRadius": 24,
+          "softFeatherPx": 64
+        },
+        "spawns": {
+          "enemies": [],
+          "gifts": [],
+          "chests": [],
+          "secretPassages": [],
+          "landmarks": [
+            {
+              "id": "birthday_table",
+              "name": "Святковий стіл Максима",
+              "position": {
+                "x": 20,
+                "y": 15
+              }
+            },
+            {
+              "id": "golden_tree",
+              "name": "Ялинка теплих побажань",
+              "position": {
+                "x": 20,
+                "y": 9
+              }
+            },
+            {
+              "id": "fireworks_circle",
+              "name": "Коло феєрверків",
+              "position": {
+                "x": 20,
+                "y": 20
+              }
+            },
+            {
+              "id": "memory_lantern_arch",
+              "name": "Арка ліхтариків",
+              "position": {
+                "x": 20,
+                "y": 25
+              }
+            }
+          ]
+        },
+        "audio": {
+          "music": "/audio/music/birthday_celebration.mp3",
+          "ambience": "/audio/effects/cozy_crackling_fire_snow.wav"
+        },
+        "visualProfile": {
+          "snowAlbedo": "#D9E5F0",
+          "shadowTint": "#4F6490",
+          "warmLightColor": "#FFD166",
+          "surfaceRoughness": {
+            "powderSnow": 0.85,
+            "packedPath": 0.64,
+            "glossyIce": 0.12
+          },
+          "ambientParticles": {
+            "snowfallDensity": 0.32,
+            "windVector": {
+              "x": -0.15,
+              "y": 0.45
+            },
+            "glints": 0.58,
+            "sparks": 0.85
+          },
+          "aoIntensity": 0.5,
+          "sssEdgeTint": "#FFE9C7",
+          "colorGrading": {
+            "toneMapping": "ACESFilmic",
+            "exposure": 1.08,
+            "coolShadows": "#31466E",
+            "warmHighlights": "#FFE2A6"
+          },
+          "renderingNotes": {
+            "terrainNoise": "soft rounded clearing FBM",
+            "footprintNormals": true,
+            "softShadows": "PCF",
+            "volumetricCones": "golden_festoon_and_fireworks",
+            "planarReflection": false
+          }
+        }
+      }
+    ]
+  }
+}

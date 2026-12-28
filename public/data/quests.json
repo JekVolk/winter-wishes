@@ -1,0 +1,412 @@
+{
+  "version": "1.0.0",
+  "quests": [
+    {
+      "id": "q_lost_gifts",
+      "title": "Загублені подарунки",
+      "type": "main",
+      "zone": "snowy_forest",
+      "giverNpcId": "npc_guide",
+      "description": "Зимова хуртовина розкидала святкові подарунки поміж засніжених сосен. Збери десять подарунків для Максима, щоб запалити стежку до Крижаного Озера.",
+      "objectives": [
+        {
+          "id": "obj_collect_gifts_10",
+          "type": "collect",
+          "target": "gift",
+          "count": 10,
+          "label": "Знайти 10 подарунків у Засніженому Лісі та околицях"
+        }
+      ],
+      "rewards": {
+        "items": [
+          { "id": "star", "count": 1 },
+          { "id": "coffee", "count": 1 }
+        ],
+        "xp": 150,
+        "unlocksZone": "frozen_lake"
+      },
+      "prerequisites": [],
+      "startText": "Почни з малого й теплого: знайди десять загублених подарунків серед засніжених ялинок, і дорога на Крижане Озеро відчиниться.",
+      "startAudio": "/audio/voice/story/q_lost_gifts_start.wav",
+      "completeText": "Десять подарунків знайдено! Кожен із них зігрів ліс новими вогниками — тепер шлях до Крижаного Озера відкрито.",
+      "completeAudio": "/audio/voice/story/q_lost_gifts_complete.wav"
+    },
+    {
+      "id": "q_frozen_path",
+      "title": "Крижана стежка",
+      "type": "main",
+      "zone": "frozen_lake",
+      "giverNpcId": "npc_guide",
+      "description": "Щоб безпечно перетнути дзеркальне Крижане Озеро й дістатися Покинутого Табору, запали три дороговказні ліхтарі та вийди до північної брами.",
+      "objectives": [
+        {
+          "id": "obj_light_lake_beacons",
+          "type": "interact",
+          "target": "ice_beacon",
+          "count": 3,
+          "label": "Запалити 3 дороговказні ліхтарі на Крижаному Озері"
+        },
+        {
+          "id": "obj_reach_north_gate",
+          "type": "reach",
+          "target": "lake_north_gate",
+          "count": 1,
+          "label": "Дістатися північного берега й відкрити перехід до табору"
+        }
+      ],
+      "rewards": {
+        "items": [
+          { "id": "star", "count": 1 },
+          { "id": "crystal", "count": 3 }
+        ],
+        "xp": 220,
+        "unlocksZone": "abandoned_camp"
+      },
+      "prerequisites": ["q_lost_gifts"],
+      "startText": "Крига під ногами сяє, як дзеркало. Запали три дороговказні ліхтарі, щоб упевнено перетнути озеро та відкрити дорогу до табору.",
+      "startAudio": "/audio/voice/story/q_frozen_path_start.wav",
+      "completeText": "Крижану стежку прокладено! Північні вогні сяють рівним золотом, а дорога до Покинутого Табору вільна.",
+      "completeAudio": "/audio/voice/story/q_frozen_path_complete.wav"
+    },
+    {
+      "id": "q_backup_protocol",
+      "title": "Протокол резервної копії",
+      "type": "main",
+      "zone": "abandoned_camp",
+      "giverNpcId": "npc_sysadmin",
+      "description": "Олег просить відновити роботу табірної серверної: знайди три загублені резервні диски та перезапусти головний термінал біля багаття, щоб отримати Root-ключ.",
+      "objectives": [
+        {
+          "id": "obj_collect_backups",
+          "type": "collect",
+          "target": "backup_drive",
+          "count": 3,
+          "label": "Зібрати 3 резервні диски в Покинутому Таборі"
+        },
+        {
+          "id": "obj_restore_server_shrine",
+          "type": "interact",
+          "target": "server_shrine",
+          "count": 1,
+          "label": "Відновити аптайм серверного термінала"
+        }
+      ],
+      "rewards": {
+        "items": [
+          { "id": "root_key", "count": 1 },
+          { "id": "crystal", "count": 4 }
+        ],
+        "xp": 300,
+        "unlocksZone": "ice_fortress"
+      },
+      "prerequisites": ["q_frozen_path"],
+      "startText": "Хуртовина розсипала три бекап-диски по табору. Збереш їх і піднімеш сервер біля вогнища — відкриєш Крижану Фортецю й отримаєш Root-ключ!",
+      "startAudio": "/audio/voice/story/q_backup_protocol_start.wav",
+      "completeText": "Аптайм відновлено! Усі дані цілі, Root-ключ у твоїй кишені, а велична брама Крижаної Фортеці відчинена.",
+      "completeAudio": "/audio/voice/story/q_backup_protocol_complete.wav"
+    },
+    {
+      "id": "q_hackathon_pitch",
+      "title": "Переможний пітч на хакатоні",
+      "type": "main",
+      "zone": "ice_fortress",
+      "giverNpcId": "npc_mentor",
+      "description": "Софія готує сцену зимового хакатону. Відшукай три загублені картки пітч-слайдів у залах фортеці та виступи біля головної трибуни, щоб здобути Крижаний ключ.",
+      "objectives": [
+        {
+          "id": "obj_collect_pitch_slides",
+          "type": "collect",
+          "target": "hackathon_badge",
+          "count": 3,
+          "label": "Зібрати 3 значки хакатону"
+        },
+        {
+          "id": "obj_deliver_pitch",
+          "type": "interact",
+          "target": "hackathon_stage",
+          "count": 1,
+          "label": "Провести виступ на сцені хакатону"
+        }
+      ],
+      "rewards": {
+        "items": [
+          { "id": "ice_key", "count": 1 },
+          { "id": "star", "count": 1 }
+        ],
+        "xp": 340,
+        "unlocksZone": null
+      },
+      "prerequisites": ["q_backup_protocol"],
+      "startText": "Збери три слайди для свого пітчу й виходь на сцену фортеці. Журі вже зачекалося на свіжі ідеї та впевнену подачу!",
+      "startAudio": "/audio/voice/story/q_hackathon_pitch_start.wav",
+      "completeText": "Чиста перемога! Твоя ідея підкорила всю залу, і Крижаний ключ урочисто переходить до тебе.",
+      "completeAudio": "/audio/voice/story/q_hackathon_pitch_complete.wav"
+    },
+    {
+      "id": "q_session_trial",
+      "title": "Останнє випробування з Session",
+      "type": "main",
+      "zone": "ice_fortress",
+      "giverNpcId": "npc_mentor",
+      "description": "У тронній залі Крижаної Фортеці чекає фінальний іспит — зустріч із самою Session. Переможи її спокоєм, знаннями та Дебаг-молотом, щоб прокласти шлях до свята.",
+      "objectives": [
+        {
+          "id": "obj_defeat_session",
+          "type": "defeat",
+          "target": "session",
+          "count": 1,
+          "label": "Подолати боса Session у головній залі"
+        }
+      ],
+      "rewards": {
+        "items": [
+          { "id": "star", "count": 2 },
+          { "id": "crystal", "count": 5 }
+        ],
+        "xp": 500,
+        "unlocksZone": null
+      },
+      "prerequisites": ["q_hackathon_pitch"],
+      "startText": "Настав час фінального випробування! Зустрінь Session у головній залі фортеці й покажи, що наполегливість сильніша за будь-які дедлайни.",
+      "startAudio": "/audio/voice/story/q_session_trial_start.wav",
+      "completeText": "Session здалася під натиском твоєї впевненості! Попереду лишився останній крок до Святкової Галявини.",
+      "completeAudio": "/audio/voice/story/q_session_trial_complete.wav"
+    },
+    {
+      "id": "q_final_preparation",
+      "title": "Останні приготування",
+      "type": "main",
+      "zone": "birthday_clearing",
+      "giverNpcId": "npc_birthday",
+      "description": "Збери всі символи пригоди: двадцять подарунків, п'ять зірок і три ключові реліквії (Root-ключ, Крижаний ключ та Амулет миру), щоб відкрити Святкову Галявину для Максима.",
+      "objectives": [
+        {
+          "id": "obj_final_gifts",
+          "type": "collect",
+          "target": "gift",
+          "count": 20,
+          "label": "Зібрати 20 святкових подарунків"
+        },
+        {
+          "id": "obj_final_stars",
+          "type": "collect",
+          "target": "star",
+          "count": 5,
+          "label": "Зібрати 5 зірок"
+        },
+        {
+          "id": "obj_final_root_key",
+          "type": "collect",
+          "target": "root_key",
+          "count": 1,
+          "label": "Отримати Root-ключ"
+        },
+        {
+          "id": "obj_final_ice_key",
+          "type": "collect",
+          "target": "ice_key",
+          "count": 1,
+          "label": "Отримати Крижаний ключ"
+        },
+        {
+          "id": "obj_final_peace_amulet",
+          "type": "collect",
+          "target": "peace_amulet",
+          "count": 1,
+          "label": "Отримати Амулет миру"
+        }
+      ],
+      "rewards": {
+        "items": [
+          { "id": "birthday_cake_slice", "count": 1 }
+        ],
+        "xp": 600,
+        "unlocksZone": "birthday_clearing"
+      },
+      "prerequisites": ["q_session_trial", "q_hearth_lanterns"],
+      "startText": "Коли двадцять подарунків, п'ять зірок і три ключові реліквії зійдуться разом, брама Святкової Галявини відчиниться для тебе, Максиме!",
+      "startAudio": "/audio/voice/story/q_final_preparation_start.wav",
+      "completeText": "Усе готово! Золоті ліхтарі спалахують, лунає святкова музика — ласкаво просимо на твою Святкову Галявину!",
+      "completeAudio": "/audio/voice/story/q_final_preparation_complete.wav"
+    },
+    {
+      "id": "q_bug_hunter",
+      "title": "Мисливець на багів",
+      "type": "side",
+      "zone": "abandoned_camp",
+      "giverNpcId": "npc_sysadmin",
+      "description": "Покинутий Табір заполонили спритні баги. Подолай п'ятьох багів, щоб Олег віддав тобі фірмовий Дебаг-молот.",
+      "objectives": [
+        {
+          "id": "obj_defeat_bugs",
+          "type": "defeat",
+          "target": "critical_bug",
+          "count": 5,
+          "label": "Перемогти 5 критичних багів"
+        }
+      ],
+      "rewards": {
+        "items": [
+          { "id": "debug_hammer", "count": 1 }
+        ],
+        "xp": 200,
+        "unlocksZone": null
+      },
+      "prerequisites": ["q_frozen_path"],
+      "startText": "Баги знову прорвалися в табір повз тести! Почисти п'ять штук — отримаєш мій найкращий Дебаг-молот.",
+      "startAudio": "/audio/voice/story/q_bug_hunter_start.wav",
+      "completeText": "Жодного багу в логах! Тримай Дебаг-молот — проти нього не встоїть навіть найхитріший глітч.",
+      "completeAudio": "/audio/voice/story/q_bug_hunter_complete.wav"
+    },
+    {
+      "id": "q_treasure_hunter",
+      "title": "Шукач скарбів",
+      "type": "side",
+      "zone": "abandoned_camp",
+      "giverNpcId": "npc_gamer",
+      "description": "Тарас помітив на мапі старі скрині мандрівників. Знайди й відкрий п'ять скринь у будь-яких куточках зимового світу, щоб отримати кристали.",
+      "objectives": [
+        {
+          "id": "obj_open_chests",
+          "type": "open_chest",
+          "target": "chest",
+          "count": 5,
+          "label": "Знайти та відкрити 5 скринь"
+        }
+      ],
+      "rewards": {
+        "items": [
+          { "id": "crystal", "count": 10 }
+        ],
+        "xp": 240,
+        "unlocksZone": null
+      },
+      "prerequisites": ["q_frozen_path"],
+      "startText": "Озброюйся інтуїцією лутера! П'ять скринь чекають на тебе по всій мапі — приходь за жменею кристалів.",
+      "startAudio": "/audio/voice/story/q_treasure_hunter_start.wav",
+      "completeText": "Оце так фарм! Усі п'ять скринь відкриті, і твій рюкзак сяє новенькими кристалами.",
+      "completeAudio": "/audio/voice/story/q_treasure_hunter_complete.wav"
+    },
+    {
+      "id": "q_study_notes",
+      "title": "Зниклі конспекти",
+      "type": "side",
+      "zone": "frozen_lake",
+      "giverNpcId": "npc_student",
+      "description": "Вітер розніс чотири аркуші з конспектами Аліни по берегах Крижаного Озера. Допоможи зібрати їх, щоб врятувати лабораторну роботу.",
+      "objectives": [
+        {
+          "id": "obj_collect_notes",
+          "type": "collect",
+          "target": "stack_overflow_book",
+          "count": 4,
+          "label": "Зібрати 4 довідники-конспекти біля озера"
+        }
+      ],
+      "rewards": {
+        "items": [
+          { "id": "star", "count": 1 },
+          { "id": "coffee", "count": 2 }
+        ],
+        "xp": 180,
+        "unlocksZone": null
+      },
+      "prerequisites": ["q_lost_gifts"],
+      "startText": "Мої найкращі конспекти до лаби полетіли прямо на кригу! Допоможеш знайти чотири сторінки, поки не здуло остаточно?",
+      "startAudio": "/audio/voice/story/q_study_notes_start.wav",
+      "completeText": "Ура, всі формули й графіки на місці! Тримай зірочку й дві порції гарячого какао за швидкий порятунок.",
+      "completeAudio": "/audio/voice/story/q_study_notes_complete.wav"
+    },
+    {
+      "id": "q_research_sprint",
+      "title": "Дослідницький спринт",
+      "type": "side",
+      "zone": "frozen_lake",
+      "giverNpcId": "npc_student",
+      "description": "Аліна готує наукову частину диплому про зимові відбитки й льодовикові лінзи. Відскануй три дослідницькі маяки на поверхні озера.",
+      "objectives": [
+        {
+          "id": "obj_scan_research_beacons",
+          "type": "interact",
+          "target": "research_beacon",
+          "count": 3,
+          "label": "Зняти показники з 3 наукових маяків"
+        }
+      ],
+      "rewards": {
+        "items": [
+          { "id": "crystal", "count": 5 },
+          { "id": "star", "count": 1 }
+        ],
+        "xp": 210,
+        "unlocksZone": null
+      },
+      "prerequisites": ["q_study_notes"],
+      "startText": "Потрібні точні заміри з трьох наукових маяків на озері. Із твоїми даними наш диплом засяє краще за північне сяйво!",
+      "startAudio": "/audio/voice/story/q_research_sprint_start.wav",
+      "completeText": "Усі заміри зійшлися до сотих! Дякую, співавторе — це буде найкрутіший захист року.",
+      "completeAudio": "/audio/voice/story/q_research_sprint_complete.wav"
+    },
+    {
+      "id": "q_gamer_loot",
+      "title": "Секретна скриня за соснами",
+      "type": "side",
+      "zone": "abandoned_camp",
+      "giverNpcId": "npc_gamer",
+      "description": "Тарас згадував про приховану скриню за сніговою завісою сосен. Віднайди таємний прохід і відкрий легендарний трофей.",
+      "objectives": [
+        {
+          "id": "obj_open_secret_chest",
+          "type": "open_chest",
+          "target": "secret_gamer_chest",
+          "count": 1,
+          "label": "Знайти та відкрити секретну скриню геймера"
+        }
+      ],
+      "rewards": {
+        "items": [
+          { "id": "golden_keyboard", "count": 1 },
+          { "id": "crystal", "count": 6 }
+        ],
+        "xp": 260,
+        "unlocksZone": null
+      },
+      "prerequisites": ["q_treasure_hunter"],
+      "startText": "За густими соснами на північному сході захована секретка. Знайдеш прохід — отримаєш легендарну золоту клавіатуру!",
+      "startAudio": "/audio/voice/story/q_gamer_loot_start.wav",
+      "completeText": "От це знахідка! Ти офіційно розблокував таємне досягнення й топ-лут цієї зими.",
+      "completeAudio": "/audio/voice/story/q_gamer_loot_complete.wav"
+    },
+    {
+      "id": "q_hearth_lanterns",
+      "title": "Ліхтарики миру й тепла",
+      "type": "side",
+      "zone": "snowy_forest",
+      "giverNpcId": "npc_hearth",
+      "description": "Допоможи Бабусі Одарці запалити чотири тихі ліхтарики навколо лісової хатинки — на честь миру, міцного здоров'я, родинного затишку та любові. Вона подарує тобі Амулет миру.",
+      "objectives": [
+        {
+          "id": "obj_light_peace_lanterns",
+          "type": "interact",
+          "target": "peace_lantern",
+          "count": 4,
+          "label": "Запалити 4 ліхтарики миру й родинного тепла"
+        }
+      ],
+      "rewards": {
+        "items": [
+          { "id": "peace_amulet", "count": 1 },
+          { "id": "lantern", "count": 1 },
+          { "id": "warm_scarf", "count": 1 }
+        ],
+        "xp": 250,
+        "unlocksZone": null
+      },
+      "prerequisites": ["q_lost_gifts"],
+      "startText": "Запали, синку, чотири тихі ліхтарики біля узлісся — нехай їхнє м'яке золото береже мир, здоров'я й тепло для всіх дорогих тобі людей.",
+      "startAudio": "/audio/voice/story/q_hearth_lanterns_start.wav",
+      "completeText": "Ось і засвітився наш затишний берег. Тримай Амулет миру — нехай у твоєму житті завжди панують світло, любов і спокій.",
+      "completeAudio": "/audio/voice/story/q_hearth_lanterns_complete.wav"
+    }
+  ]
+}
